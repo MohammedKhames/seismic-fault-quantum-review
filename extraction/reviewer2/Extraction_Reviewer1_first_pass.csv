@@ -1,0 +1,54 @@
+record_id,strand,Architecture family,C1 Baselines trained under the same protocol (stated),C2 Training repeated (seeds/trials/folds) with variability reported,C3 Statistical test or confidence interval on the difference,C4 Field data with expert/manual labels used for evaluation,C5 Metrics on a survey not used for training,"C6 Public benchmark (FaultSeg3D, Thebe, F3, Kerry)",C7 Authors release their own code,C8 Ablation of the proposed component,C9 Computational cost reported,Domain,Input dimension,Q1 Run on a real quantum processor/annealer,"Q2 Noise studied (noise model, shots, robustness)",Q3 Gradient method stated,Q4 Classical control with matched parameters,Q5 Training repeated or k-fold cross-validation,Q6 Statistical test or confidence interval,Q7 Named public dataset,Q8 Authors release their own code,Task
+R0032,A,U-Net variant (attention/residual),not stated,no,no,no,no,yes,no,yes,no,,2D,,,,,,,,,
+R0065,A,U-Net variant (attention/residual),yes,no,no,yes,no,yes,yes,yes,yes,,2D,,,,,,,,,
+R0071,A,several (CNN vs Transformer),yes,yes,no,yes,no,yes,yes,no,yes,,2D,,,,,,,,,
+R0095,A,U-Net (plain),not stated,no,no,no,same-survey hold-out only,yes,no,no,no,,3D,,,,,,,,,
+R0160,A,U-Net (plain),not stated,no,no,no,no,yes,no,no,no,,3D,,,,,,,,,
+R0171,A,CNN-Transformer hybrid,not stated,no,no,no,no,yes,no,yes,yes,,3D,,,,,,,,,
+R0185,A,U-Net (plain),not stated,no,no,yes,yes,yes,no,no,yes,,3D,,,,,,,,,
+R0195,A,U-Net variant (lightweight),not stated,no,no,no,no,yes,no,no,yes,,3D,,,,,,,,,
+R0216,A,CNN-Transformer hybrid,not stated,no,no,no,no,yes,no,yes,yes,,3D,,,,,,,,,
+R0270,A,CNN multitask,not stated,no,no,no,no,yes,no,yes,no,,3D,,,,,,,,,
+R0277,A,foundation model,not stated,no,no,no,no,yes,yes,no,no,,2D,,,,,,,,,
+R0297,A,U-Net variant (attention/residual),not stated,no,no,no,no,yes,yes,yes,yes,,3D,,,,,,,,,
+R0322,A,U-Net variant (attention/residual),not stated,no,no,no,no,no,no,no,yes,,2D,,,,,,,,,
+R0324,A,plain CNN,yes,no,no,no,no,yes,no,yes,yes,,3D (from text),,,,,,,,,
+R0346,A,U-Net variant (attention/residual),yes,yes,no,no,no,yes,no,yes,yes,,3D (from text),,,,,,,,,
+R0349,A,CNN-Transformer hybrid,not stated,no,no,no,no,yes,no,yes,no,,3D (from text),,,,,,,,,
+R0351,A,U-Net variant (attention/residual),not stated,no,no,no,no,yes,no,no,yes,,3D (from text),,,,,,,,,
+R0375,A,plain CNN,not stated,no,no,yes,no,no,no,no,no,,3D,,,,,,,,,
+R0442,B,,,,,,,,,,,remote sensing,,no (simulator),no,no,no,no,yes,yes,no,classification
+R0463,B,,,,,,,,,,,medical,,no (simulator),yes,no,no,yes,no,yes,yes,classification
+R0553,B,,,,,,,,,,,remote sensing,,no (simulator),no,no,no,no,no,yes,no,classification
+R0604,B,,,,,,,,,,,remote sensing,,yes,yes,no,no,yes,yes,no,no,generation / restoration
+R0679,B,,,,,,,,,,,remote sensing,,no (simulator),no,no,yes,yes,no,yes,yes,classification
+R0720,B,,,,,,,,,,,remote sensing,,no (simulator),no,no,no,no,no,yes,no,classification
+R0738,B,,,,,,,,,,,remote sensing,,no (simulator),no,no,no,no,no,no,no,classification
+R0788,B,,,,,,,,,,,remote sensing (from text),,yes,no,no,no,no,no,no,no,segmentation
+R0879,B,,,,,,,,,,,medical,,no (simulator),no,no,no,no,no,yes,no,classification
+R0926,B,,,,,,,,,,,medical (from text),,no (simulator),yes,yes,no,no,no,yes,yes,classification
+R0935,B,,,,,,,,,,,remote sensing,,no (simulator),no,no,no,yes,no,yes,no,generation / restoration
+R1017,B,,,,,,,,,,,remote sensing,,yes,yes,no,no,no,no,no,no,classification
+R1117,B,,,,,,,,,,,remote sensing,,no (simulator),no,yes,no,no,no,no,no,classification
+R1134,B,,,,,,,,,,,remote sensing,,no (simulator),yes,no,no,no,no,yes,no,classification
+R1176,B,,,,,,,,,,,remote sensing,,no (simulator),no,no,no,no,no,no,no,segmentation
+R1177,B,,,,,,,,,,,remote sensing,,no (simulator),no,no,no,no,no,no,no,segmentation
+R1206,B,,,,,,,,,,,industrial inspection,,no (simulator),yes,no,no,no,no,no,no,classification
+R1207,B,,,,,,,,,,,industrial inspection,,no (simulator),no,no,no,no,no,no,no,classification
+R1224,B,,,,,,,,,,,medical,,no (simulator),yes,no,no,no,no,yes,no,segmentation
+R1247,B,,,,,,,,,,,remote sensing,,no (simulator),yes,no,no,no,no,yes,no,classification
+R1375,B,,,,,,,,,,,industrial inspection,,no (simulator),yes,yes,no,no,no,no,no,classification
+R1387,B,,,,,,,,,,,medical,,no (simulator),yes,no,no,no,yes,yes,no,segmentation
+R1448,B,,,,,,,,,,,remote sensing,,no (simulator),no,no,no,yes,no,yes,no,classification
+R1554,B,,,,,,,,,,,medical,,no (simulator),yes,no,yes,yes,no,no,yes,classification
+R1610,B,,,,,,,,,,,medical,,no (simulator),no,no,no,no,no,yes,no,classification
+R1616,B,,,,,,,,,,,remote sensing,,no (simulator),no,no,no,no,no,no,no,regression
+R1675,B,,,,,,,,,,,remote sensing,,no (simulator),no,no,no,yes,yes,yes,yes,classification
+R1727,B,,,,,,,,,,,remote sensing,,no (simulator),yes,no,yes,no,yes,yes,no,classification
+R1737,B,,,,,,,,,,,remote sensing,,no (simulator),yes,no,no,no,no,yes,yes,classification
+R1814,B,,,,,,,,,,,remote sensing,,no (simulator),yes,no,no,no,no,no,no,classification
+R1935,B,,,,,,,,,,,industrial inspection,,no (simulator),yes,yes,yes,yes,no,yes,no,classification
+R1948,B,,,,,,,,,,,remote sensing,,no (simulator),yes,no,no,no,no,yes,no,classification
+R1966,B,,,,,,,,,,,remote sensing,,yes,yes,yes,no,no,no,no,no,classification
+R2026,B,,,,,,,,,,,industrial inspection,,no (simulator),no,yes,no,no,no,no,no,classification
+R2036,B,,,,,,,,,,,medical,,no (simulator),no,yes,no,yes,yes,no,no,segmentation

@@ -1,0 +1,6 @@
+Round 1 (calibration), 407 records, completed 29 Nov 2026.
+Agreement on include/exclude: 49% (kappa = -0.02).
+Cause: two systematic misreadings of the instructions, not record-level disagreement:
+ - Strand A: 43 classical deep-learning fault studies excluded as XB2 (no quantum model), although strand A includes classical methods.
+ - Strand B: 137 medical and remote-sensing studies excluded as XB5 (outside domain), although both domains are inside the protocol.
+Action: instructions rewritten with a separate sheet and code list per strand; new blind 10% sample drawn excluding round-1 records (round 2).

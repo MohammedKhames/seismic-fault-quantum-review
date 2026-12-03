@@ -1,0 +1,11 @@
+strand,database,date_run,query_version,records_found,records_exported,notes
+A,Scopus,2026-11-23,v3,304,304,"Articles 200, conference papers 104; years 2023:53 2024:70 2025:96 2026:83 2027(in press):2; all with abstracts; 291 with DOI"
+A,Web of Science,2026-11-23,v3,,,Not accessible through the first author's EKB account; replaced by OpenAlex
+A,IEEE Xplore,2026-11-23,v3,,,"Not accessible through the first author's EKB account (institution not listed); IEEE journals and conference proceedings indexed in Scopus are covered there, and citation searching is used to catch omissions"
+A,OpenAlex,2026-11-23,v3,201,201,"title_and_abstract.search with the same boolean concepts (no wildcards; OpenAlex stems), years 2023-2027, English, types article/review/book-chapter (openalex_A.py); 154 with abstract"
+A,arXiv,2026-11-23,v3,51,51,"arXiv API, abs: fields, submitted 2023-01-01 to 2026-11-23 (arxiv_A.py); preprints, reported separately"
+B,Scopus,2026-11-23,v3,1173,1173,"Articles 628, conference papers 545; years 2023:127 2024:213 2025:384 2026:434 2027(in press):15; all with abstracts; 1150 with DOI"
+B,Web of Science,2026-11-23,v3,,,Not accessible through the first author's EKB account; replaced by OpenAlex
+B,IEEE Xplore,2026-11-23,v3,,,"Not accessible through the first author's EKB account (institution not listed); IEEE journals and conference proceedings indexed in Scopus are covered there, and citation searching is used to catch omissions"
+B,OpenAlex,2026-11-23,v3,815,815,"same concepts, no wildcards, 2023-2027, English, article/review/book-chapter (openalex_B.py); 674 with abstract"
+B,arXiv,2026-11-23,v3,270,270,"arXiv API abs: fields, 2023-01-01 to 2026-11-23 (arxiv_B.py); preprints, reported separately"

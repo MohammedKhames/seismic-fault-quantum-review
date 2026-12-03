@@ -1,0 +1,594 @@
+record_id,strand,status,source,doi,title
+R0002,A,not open access,,10.1109/tgrs.2023.3275951,3-D Seismic Fault Detection Using Recurrent Convolutional Neural Networks With Compound Loss
+R0003,A,retrieved,manual download (A_Multi-Task_Learning_Method_for_Relative_Geologic_Time_Horizons_and_Faults_With_Prior_Information_and_Transformer.pdf),10.1109/tgrs.2023.3264593,"A Multi-Task Learning Method for Relative Geologic Time, Horizons, and Faults With Prior Information and Transformer"
+R0004,A,not open access,,10.1007/s11004-022-10027-9,A Three-Dimensional Geological Structure Modeling Framework and Its Application in Machine Learning
+R0008,A,not open access,,10.1109/tgrs.2023.3267616,Algorithm for Intelligent Recognition Low-Grade Seismic Faults Using Codec Target Edges
+R0009,A,not open access,,10.1080/08123985.2023.2177530,An optimized patch-point based approach for seismic fault interpretation using CNN
+R0011,A,retrieved,manual download (applsci-13-11300.pdf),10.3390/app132011300,"Application of a Pre-Trained CNN Model for Fault Interpretation in the Structurally Complex Browse Basin, Australia"
+R0012,A,retrieved,manual download (ijepe.20231204.11.pdf),10.11648/j.ijepe.20231204.11,Artificial Intelligence Minor Fault Identification Technology and Its Application in BD1 Area
+R0014,A,not open access,,10.1190/int-2023-0016.1,Automatic 3D fault detection and characterization — A comparison between seismic attribute methods and deep learning
+R0015,A,retrieved,manual download (AutomaticIdentificationofSeismicFaultsviatheIntegrationofResNet-50ResidualBlocksandConvolutionalAttentionModules.pdf),10.1007/s11770-023-1014-2,Automatic identification of seismic faults via integrating Residual Network-50 residual blocks and convolutional block attention modules
+R0016,A,retrieved,manual download (fulltext251652023.pdf),10.1109/iccubea58933.2023.10392122,CNN Based Automatic Fault Detection in 3D Seismic Images
+R0017,A,retrieved,https://doi.org/10.25103/jestr.165.25,10.25103/jestr.165.25,CNN based Automatic Fault Detection in 3D Seismic Images
+R0025,A,retrieved,manual download (remotesensing-15-01039.pdf),10.3390/rs15041039,Fault Detection via 2.5D Transformer U-Net with Seismic Data Pre-Processing
+R0026,A,retrieved,manual download (electronics-12-02562.pdf),10.3390/electronics12122562,Fault Identification of U-Net Based on Enhanced Feature Fusion and Attention Mechanism
+R0028,A,not open access,,10.1007/s11227-023-05173-8,Fault detection in seismic data using graph convolutional network
+R0029,A,not open access,,10.1190/geo2021-0824.1,Fault detection using a convolutional neural network trained with point-spread function-convolution-based samples
+R0030,A,not open access,,10.3997/2214-4609.202310144,Fault segmentation of seismic dataset based on supervised convolutional neural network (CNN) using VGG16 U-NET model
+R0031,A,retrieved,http://journal.imgg.ru/web/m-e2023-1-5.pdf,10.30730/gtrz.2023.7.1.086-094,Fault surface tracing automation using computer vision algorithms
+R0032,A,retrieved,manual download (1-s2.0-S0266352X23001696-main.pdf),10.1016/j.compgeo.2023.105412,Fault-Seg-Net: A method for seismic fault segmentation based on multi-scale feature fusion with imbalanced classification
+R0033,A,retrieved,https://www.frontiersin.org/articles/10.3389/feart.2023.1091803/pdf,10.3389/feart.2023.1091803,Fault2SeisGAN: A method for the expansion of fault datasets based on generative adversarial networks
+R0034,A,"open access, download blocked",,,FaultSeg Swin-UNETR: Transformer-Based Self-Supervised Pretraining Model for Fault Recognition
+R0036,A,not open access,,10.1190/geo2022-0549.1,Frequency adaptive fault detection by feature pyramid network with wavelet transform
+R0038,A,retrieved,manual download (remotesensing-15-00265-v2.pdf),10.3390/rs15010265,Generating Paired Seismic Training Data with Cycle-Consistent Adversarial Networks
+R0040,A,not open access,,10.3997/2214-4609.202320197,Horizon and fault CNN identification technique for coal field 3D seismic data
+R0042,A,not open access,,10.2118/214147-ms,Integrated Subtle Fault Prediction Technique Based on Seismic Conditioning and Deep Learning
+R0045,A,not open access,,10.1109/tgrs.2023.3299378,MTL-FaultNet: Seismic Data Reconstruction Assisted Multitask Deep Learning 3-D Fault Interpretation
+R0048,A,not open access,,10.3997/2214-4609.202377008,New Approach to Automatic Fault Extraction by Utilizing LSTM Neural Networks
+R0049,A,not open access,,10.1190/image2023-3912216.1,Novelapplication of machine learning assisted fault interpretation to delineate earthquake risk from salt water disposal in the Midland Basin
+R0050,A,retrieved,https://ph01.tci-thaijo.org/index.php/bestjournal/article/download/253131/171844 (third pass),,Performance Analysis of SegFormer for Fault Prediction
+R0053,A,not open access,,10.3997/2214-4609.202332053,Revisiting Induced Seismicity in Groningen Field Using 3D CNN
+R0054,A,not open access,,10.1109/igarss52108.2023.10283015,SEISLABEL: AN AI-ASSISTED ANNOTATION TOOL FOR SEISMIC DATA LABELING
+R0056,A,retrieved,https://ieeexplore.ieee.org/ielx7/6287639/6514899/10301494.pdf,10.1109/access.2023.3328630,Seismic Fault Identification Based on Multi-Scale Dense Convolution and Improved Long Short-Term Memory Network
+R0057,A,not open access,,10.1109/aiccsa59173.2023.10479325,Seismic Fault Segmentation Using Unsupervised Domain Adaptation
+R0060,A,not open access,,10.3997/2214-4609.202372012,Structural Analysis for Potential CO2 Storage using Artificial Intelligence Seismic Interpretation
+R0063,A,retrieved,manual download (chapter extracted from the full proceedings volume),10.1007/978-3-031-45389-2_1,Transformer Model for Fault Detection from Brazilian Pre-salt Seismic Data
+R0064,A,retrieved,https://www.frontiersin.org/articles/10.3389/feart.2023.1047626/pdf,10.3389/feart.2023.1047626,Transformer assisted dual U-net for seismic fault detection
+R0065,A,retrieved,manual download (Understanding_the_Effect_of_Different_Prior_Knowledge_on_CNN_Fault_Interpreter.pdf),10.1109/access.2023.3244683,Understanding the Effect of Different Prior Knowledge on CNN Fault Interpreter
+R0067,A,not open access,,10.3997/2214-4609.2023101093,Using 3D CNN Fault Segmentation to Improve Structural Knowledge in Groningen Field
+R0068,A,not open access,,10.1190/image2024-4093532.1,"3D Pre-trained Transformers for seismic fault detection, image denoising and dense horizon interpretation"
+R0069,A,retrieved,manual download (1-s2.0-S0957417424004822-main.pdf),10.1016/j.eswa.2024.123617,3D seismic Fault Detection via Contrastive-Reconstruction Representation Learning
+R0070,A,retrieved,manual download (3654522.3654573.pdf),10.1145/3654522.3654573,3D-Xception-UNet: An Improved Lightweight U-Net Variant for 3D Seismic Fault Segmentation
+R0071,A,retrieved,manual download (A_Comparative_Study_of_Vision_Transformer_and_Convolutional_Neural_Network_Models_in_Geological_Fault_Detection.pdf),10.1109/access.2024.3433612,A Comparative Study of Vision Transformer and Convolutional Neural Network Models in Geological Fault Detection
+R0073,A,retrieved,manual download (1-s2.0-S0926985124000600-main.pdf),10.1016/j.jappgeo.2024.105344,A method for intelligent identification of faults in seismic using an attention-based ES-UNet network with model re-training learning
+R0074,A,retrieved,manual download (1-s2.0-S1568494624006689-main.pdf),10.1016/j.asoc.2024.111894,A method for seismic fault identification based on self-training with high-stability pseudo-labels
+R0075,A,not open access,,10.2118/223476-ms,AI Seismic Interpretation: Improving Our Understanding of the Subsurface
+R0076,A,not open access,,10.2118/221972-ms,"AI-Assisted Subtle Faults Characterization Based on the Integrated Seismic Diffraction Imaging and its Application in M Oilfield, Middle East"
+R0078,A,not open access,,10.1111/1365-2478.13606,An approach of 2D convolutional neural network–based seismic data fault interpretation with linear annotation and pixel thinking
+R0079,A,retrieved,manual download (chapter extracted from the full proceedings volume),10.1007/978-981-97-0272-5_20,Application of Artificial Intelligence Fracture Detection in Hechuan Area
+R0081,A,not open access,,10.1190/image2024-4091604.1,Application of intelligent fault identification and sealing evaluation technology in Lukeqin area
+R0083,A,not open access,,10.1007/s12145-024-01319-1,Automatic 3D fault segmentation based on multi-scale feature fusion model with compound loss function
+R0084,A,not open access,,10.1109/tgrs.2024.3402739,"Automatic Seismic Fault Interpretation With the Aid of Data-, Physics-, and Math-Assisted Synthetic Data Generation"
+R0085,A,not open access,,10.1190/image2024-4089465.1,Automatic low-order weak faults detection from carbonate reservoir based on deep learning and ant tracking
+R0086,A,not open access,,10.1007/s11600-023-01200-7,Automatic seismic fault identification based on an improved U-Net network
+R0087,A,not open access,,10.3997/2214-4609.202410275,CNN-based intracratonic strike-slip fault detection by generating a realistic seismic training data set
+R0088,A,not open access,,10.3997/2214-4609.202420194,Comparing modern deep learning with traditional methods for seismic fault interpretation
+R0089,A,not open access,,10.1190/image2024-4099839.1,"Complex structure pattern and its control on reservoir distribution in the Apsheron ridge of South Caspian Basin, insights from integrated study of OBN seismic"
+R0091,A,not open access,,10.1190/image2024-4100353.1,Convolution Neural Networks fault interpretation in the Brazilian Pre-salt
+R0095,A,retrieved,manual download (1-s2.0-S0264817224000187-main.pdf),10.1016/j.marpetgeo.2024.106706,Data augmentation for 3D seismic fault interpretation using deep learning
+R0098,A,not open access,,10.3997/2214-4609.202439103,Enhanced Seismic Interpretation based on Machine-Learning Approach: Smeaheia Carbon Storage Field
+R0099,A,not open access,,10.1109/tgrs.2024.3471924,Enhancing Deep Learning for Seismic Interpretation With Constraints From Seismic Attributes: A Fault Detection Case Study
+R0101,A,not open access,,10.1111/1365-2478.13549,Enhancing the seismic response of faults by using a deep learning-based method
+R0103,A,not open access,,10.1109/tgrs.2024.3436066,Fast Global Self-Attention for Seismic Image Fault Identification
+R0104,A,retrieved,manual download (Febriarta_2024_IOP_Conf._Ser.%3A_Earth_Environ._Sci._1437_012013.pdf),10.1088/1755-1315/1437/1/012013,Fault Delineation On Syntetic Seismic 3D Data Using Artificial Intelligence
+R0105,A,retrieved,manual download (Fault_Detection_From_a_Large_Perspective_With_Transformers2024.pdf),10.1109/tgrs.2024.3470536,Fault Detection From a Large Perspective With Transformers
+R0106,A,not open access,,10.1109/lgrs.2024.3404505,Fault Identification Based on W-Net in 3-D Seismic Images
+R0108,A,not open access,,10.3997/2214-4609.2024101675,Fault Recognition Method Based on Steerable Pyramid and ResU-Net
+R0110,A,not open access,,10.1190/int-2023-0120.1,Fault transformer: An automatic fault detection algorithm on seismic images using a transformer enhanced neural network
+R0111,A,retrieved,manual download (1-s2.0-S0952197623015002-main.pdf),10.1016/j.engappai.2023.107316,Fault-Seg-LNet: A method for seismic fault identification based on lightweight and dynamic scalable network
+R0112,A,not open access,,10.1007/s00521-023-09265-7,Fault-attri-attention: a method for fault identification based on seismic attributes attention
+R0114,A,retrieved,manual download (2024_geophysics_fault3dnnet-a-lightweight-3d-seismic-fault-detection-network-with-bidirectional-decoding.pdf),10.1190/geo2023-0712.1,Fault3DNnet: A lightweight 3D seismic fault detection network with bidirectional decoding
+R0115,A,retrieved,https://arxiv.org/pdf/2309.02930,10.1190/geo2023-0550.1,FaultSSL: Seismic fault detection via semisupervised learning
+R0116,A,not open access,,10.1190/geo2022-0778.1,FaultSeg3D plus: A comprehensive study on evaluating and improving CNN-based seismic fault segmentation
+R0117,A,not open access,,10.1190/image2024-4093825.1,Geologically constrained and machine learning-guided seismic fault interpretation
+R0118,A,not open access,,10.1190/tle43120828.1,Geoscientist-driven machine learning-assisted fault interpretation: A case study from Atlanta Field to demonstrate the impact of fault labeling on the fault prediction cube
+R0119,A,retrieved,https://arxiv.org/pdf/2404.10170v1 (third pass),10.1109/cvprw63382.2024.00033,High-Resolution Detection of Earth Structural Heterogeneities from Seismic Amplitudes using Convolutional Neural Networks with Attention layers
+R0121,A,retrieved,https://arxiv.org/pdf/2310.17974v1,10.3390/rs16050922,Improving Seismic Fault Recognition with Self-Supervised Pre-Training: A Study of 3D Transformer-Based with Multi-Scale Decoding and Fusion
+R0122,A,retrieved,manual download (2024_IMAGE_Data_Fusion_From_Multiple_Angle_Stacks.pdf),10.1190/image2024-4083103.1,Improving fault resolution from multiple angle stacks by latent feature analysis with deep learning
+R0123,A,not open access,,10.3997/2214-4609.2024101559,Integrated Machine Learning Approaches for Accelerated Understanding of Sand Injectites-Fault Relationships in Exploration and CO2 Storage
+R0124,A,not open access,,10.1190/int-2023-0046.1,"Integration of deep-learning fault segmentation, horizontal transverse isotropy analysis, and ambient microseismic methods to enhance fracture prediction in the Crisol Anticline, Colombia"
+R0128,A,not open access,,10.3997/2214-4609.202410873,MultiRes-Unet3D: An improved convolutional neural network faults recognition method Introduction
+R0129,A,retrieved,manual download (1-s2.0-S0926985124000120-main.pdf),10.1016/j.jappgeo.2024.105296,MultiURNet for 3D seismic fault attributes fusion detection combined with PCA
+R0133,A,retrieved,manual download (Journal of Geophysical Research  Machine Learning and Computation - 2024 - Zu - ResACEUnet  An Improved Transformer U.pdf),10.1029/2024jh000232,ResACEUnet: An Improved Transformer Unet Model for 3D Seismic Fault Detection
+R0134,A,retrieved,manual download (chapter extracted from the full proceedings volume),10.1007/978-981-97-0483-5_53,Research and Application of Intelligent Fault Detection Method Based on Multi-scale Fusion and Enhancement
+R0138,A,not open access,,10.3997/2214-4609.202410948,Seismic Fault Recognition Method Based on Neural Architecture Search
+R0139,A,retrieved,https://arxiv.org/pdf/2407.14121,10.1109/icsp62129.2024.10846297,Seismic Fault SAM: Adapting SAM with Lightweight Modules and 2.5D Strategy for Fault Detection
+R0140,A,not open access,,10.1111/1365-2478.13245,Seismic data augmentation for automatic fault picking using deep learning
+R0146,A,not open access,,10.1190/image2024-4090715.1,Strike-slip fault skeletonization based on deep learning cascade ant tracking method
+R0148,A,not open access,,10.1190/geo2024-0007.1,Synthesizing a realistic seismic training data set incorporating prior geologic patterns and seismic imaging features for supervised convolutional neural network-based intracratonic strike-slip fault detection
+R0149,A,retrieved,manual download (chapter extracted from the full proceedings volume),10.1007/978-981-99-7011-7_9,The Fault Detection Method of the Seismic Image Based on Semantic Segmentation
+R0150,A,not open access,,10.1109/mvipit65697.2024.00036,Three-Dimensional Seismic Fault Identification Method Based on an Improved U-Net Model
+R0153,A,retrieved,manual download (39_-_Laya-Krishna.pdf),10.3997/2214-4609.202471039,"Unravel Complex Strike-Slip System in Frontier Collision Margin of Banggai-Sula Basin, Eastern Indonesia: A Machine-Learning Augmentation for 3D Seismic Interpretation"
+R0154,A,not open access,,10.1109/tgrs.2024.3464869,Unveiling the Subsurface Faults in Indian Krishna Godavari Basin: A Domain Adaptation Approach
+R0156,A,not open access,,10.1109/tgrs.2024.3370037,Visual Attention-Guided Learning With Incomplete Labels for Seismic Fault Interpretation
+R0157,A,not open access,,10.1109/tgrs.2025.3531493,3-D Seismic Fault Detection Using Fault Orthogonal Annotation and Barely Supervised Learning
+R0158,A,not open access,,10.3997/2214-4609.202539029,3D Fault Imaging Enhanced by Frequency-Dependent CNN models and Fault Network analysis: A Barents Sea example
+R0159,A,not open access,,10.3997/2214-4609.202510730,3D Fault Imaging Enhanced by Frequency-Dependent CNN models and Fault Network analysis: A Barents Sea example
+R0160,A,retrieved,manual download (1-s2.0-S1474706525002190-main.pdf),10.1016/j.pce.2025.104069,"3D U-Net assisted fault probability prediction from seismic volume in Dibrugarh oil field, upper Assam shelf, NE India"
+R0161,A,retrieved,manual download (feart-13-1635344.pdf),10.3389/feart.2025.1635344,3D fault detection method using TransVNet
+R0162,A,not open access,,10.1007/s11600-025-01712-4,3D seismic fault identification using two-branch network with a lightweight attention mechanism
+R0164,A,retrieved,https://arxiv.org/pdf/2505.08585,,"A Large-scale Benchmark on Geological Fault Delineation Models: Domain Shift, Training Dynamics, Generalizability, Evaluation and Inferential Behavior"
+R0165,A,not open access,,10.3997/2214-4609.202510031,A New Paradigm of Rapid Seismic Interpretation Powered by Pretrained Seismic Foundation Models
+R0168,A,not open access,,10.1111/1365-2478.13655,A hybrid network for three-dimensional seismic fault segmentation based on nested residual attention and self-attention mechanism
+R0169,A,not open access,,10.3997/2214-4609.2025101298,A lightweight multi-scale deformable attention network for seismic fault detection
+R0170,A,not open access,,10.3997/2214-4609.202532025,A new approach to multi-scale characterization of the 3D seismic fault zone architecture using Deep Learning
+R0171,A,retrieved,manual download (1-s2.0-S0957417425022602-main.pdf),10.1016/j.eswa.2025.128641,A pretraining and fine-tuning framework for 3D fault detection based on global-local feature learning
+R0173,A,retrieved,manual download (AG-Net3D_Embedding_Attention_Gate_Into_U-Net_for_3D_Seismic_Data_Fault_Detection.pdf),10.1109/access.2025.3596339,AG-Net3D: Embedding Attention Gate Into U-Net for 3D Seismic Data Fault Detection
+R0175,A,not open access,,10.2118/228830-stu,"AI-Driven Reservoir Characterization for CO2 Storage: Integrating CNNs for Seismic Interpretation, Machine Learning, and Statistical Validation for Uncertainty Quantification, Risk Mitigation, and Storage Optimization in the Cauvery Basin"
+R0176,A,retrieved,manual download (electronics-14-03078.pdf),10.3390/electronics14153078,Advancing 3D Seismic Fault Identification with SwiftSeis-AWNet: A Lightweight Architecture Featuring Attention-Weighted Multi-Scale Semantics and Detail Infusion
+R0177,A,not open access,,10.3997/2214-4609.2025101106,Advancing Fault Detection Reliability: The Role of Deliberate Input Alteration
+R0178,A,not open access,,10.2118/225091-ms,Agile Structural Modelling: Using AI Towards Fully Automated Seismic Interpretation
+R0179,A,retrieved,https://www.nature.com/articles/s41598-025-23044-5_reference.pdf,10.1038/s41598-025-23044-5,An end-to-end fault interpretation method driven by visual foundation model with domain adaptation fine-tuning
+R0180,A,retrieved,manual download (1-s2.0-S0952197625010607-main.pdf),10.1016/j.engappai.2025.111059,An intelligent three-dimensional fault detection method based on multitask learning and multi-scale feature fusion
+R0181,A,not open access,,10.52202/084777-0022,"Application of Deep Learning Based Seismic Fault Interpretation Method in the Southern Area of Halahatang, Tarim Basin, NW China"
+R0182,A,not open access,,10.2118/227700-ms,"Application of Machine Learning for Accelerating the Fault Interpretation in the Structurally Complex Area: A Case Study of the Sirte Basin, Libya"
+R0183,A,"open access, download blocked",,10.1111/1365-2478.13664,Applications of deep learning-based resolution-enhanced seismic data in fault identification
+R0184,A,retrieved,manual download (1-s2.0-S0926985125000886-main.pdf),10.1016/j.jappgeo.2025.105707,AttentionFaultFormer: An attention-enhanced 3D CNN & transformer model for seismic fault detection
+R0185,A,retrieved,manual download (1-s2.0-S2590197425000461-main.pdf),10.1016/j.acags.2025.100264,Automated fault network extraction in complex tectonic regimes: A hybrid machine learning and structural attributes approach
+R0186,A,retrieved,manual download (1-s2.0-S2590197425000680-main.pdf),10.1016/j.acags.2025.100286,Automating fault detection in seismic data: integrating image processing with deep learning
+R0189,A,retrieved,manual download (1-s2.0-S2949891025000156-main.pdf),10.1016/j.geoen.2025.213657,Buried-hill seismic fault identification based on an anisotropic feature-enhanced transfer learning method
+R0191,A,retrieved,https://www.researchsquare.com/article/rs-3804214/latest.pdf,10.1007/s11600-024-01420-5,Characterization of fault-karst reservoirs based on deep learning and attribute fusion
+R0192,A,"open access, download blocked",,10.1144/petgeo2024-040,"Comparative study of CNN-based and conventional fault interpretation methods: a study of the deep-water Orange Basin, South Africa"
+R0193,A,retrieved,manual download (1-s2.0-S0926985125003374-main.pdf),10.1016/j.jappgeo.2025.105956,ConSeisDiff: A conditional diffusion approach to mitigate synthetic-real disparities in seismic fault detection
+R0195,A,retrieved,manual download (1-s2.0-S1750583625001690-main.pdf),10.1016/j.ijggc.2025.104471,De-risking overburden and caprocks for CO2 storage using machine-learning seismic fault attributes
+R0205,A,not open access,,10.2523/iptc-24864-ea,Fast AI Fault Prediction Using Sparsely Interpreted Labels
+R0208,A,retrieved,manual download (applsci-15-10152-v2.pdf),10.3390/app151810152,Fault Identification of Seismic Data Based on SEU-Net Approach
+R0209,A,retrieved,manual download (Energy Science   Engineering - 2025 - Luo - Fault Recognition Method and Application Based on Generative Adversarial.pdf),10.1002/ese3.70086,Fault Recognition Method and Application Based on Generative Adversarial Network
+R0211,A,retrieved,manual download (1-s2.0-S0191814125001014-main.pdf),10.1016/j.jsg.2025.105426,Fault detection based on U-Net and GNN integration
+R0212,A,not open access,,10.3997/2214-4609.202532014,Fault geometric characterization: Insights from Deep Learning applied to high resolution 3D seismic data
+R0214,A,not open access,,10.1109/tgrs.2025.3557022,Fault-GSA: High Generalization 3-D Fault Detection Method Based on Sparse Annotations
+R0215,A,not open access,,10.1109/tgrs.2024.3512547,FaultCDR: A Cross-Disentangled Representation Learning Method for 3-D Fault Detection
+R0216,A,retrieved,manual download (Journal of Geophysical Research  Machine Learning and Computation - 2025 - Li - FaultVitNet  A Vision Transformer Ass.pdf),10.1029/2024jh000488,FaultVitNet: A Vision Transformer Assisted Network for 3D Fault Segmentation
+R0217,A,not open access,,10.2118/229664-ms,Frequency-Dependent Fault Identification by Convolutional Neural Networks with Uncertainty Analysis
+R0220,A,not open access,,10.1109/lgrs.2025.3631082,GIP-Net: Multiscale Seismic Fault Detection Using MVMD and Global Information Processing
+R0221,A,not open access,,10.2118/227196-ms,Geological Insights and Machine Learning for Seismic Interpretation: Deriving Subsurface Complexity in Fold and Thrust Belt of Pakistan
+R0222,A,not open access,,10.1109/ntci67886.2025.11308242,"Identification Method of Strike-Slip Faults Based on Convolutional Neural Network: A Case Study in the Ordos Basin, China"
+R0224,A,retrieved,manual download (processes-13-02971.pdf),10.3390/pr13092971,Innovative Application of High-Precision Seismic Interpretation Technology in Coalbed Methane Exploration
+R0226,A,not open access,,10.3997/2214-4609.2025642025,Integrated workflow for joint fault and horizon extraction driven by machine learning
+R0227,A,retrieved,https://www.nature.com/articles/s41598-025-26889-y.pdf,10.1038/s41598-025-26889-y,Integrating multiple seismic attributes for fault detection using a new hybrid machine learning
+R0228,A,retrieved,https://www.scirp.org/pdf/jamp_1724471.pdf,10.4236/jamp.2025.1312234,Interactive Identification of Seismic Faults with the Segment Anything Model
+R0229,A,retrieved,manual download (Journal of Geophysical Research  Machine Learning and Computation - 2025 - Tang - LightGEUnet  A Lightweight U80%.pdf),10.1029/2025jh000933,LightGEUnet: A Lightweight U-Net for 3D Seismic Fault Detection
+R0230,A,not open access,,10.1109/lgrs.2025.3571279,LightUNetFault3D: A Lightweight U-Net for 3-D Seismic Fault Detection
+R0231,A,retrieved,manual download (processes-13-01976.pdf),10.3390/pr13071976,MS-Unet: A Multi-Scale Feature Fusion U-Net for 3D Seismic Fault Detection
+R0235,A,not open access,,10.2118/227546-ms,PRISM: A Pre-Trained Foundation Model for Rapid Seismic Interpretation
+R0240,A,not open access,,10.1007/978-981-96-4918-1_33,Research on Ultra-Deep Strike-Slip Fault Detection Method Based on Label Improved Deep Learning
+R0241,A,not open access,,10.2118/227850-ms,Residual Denoising Diffusion Model for Seismic Fault Recognition Under Data Imbalance
+R0242,A,not open access,,10.1007/s12145-025-01971-1,SCAFaultNet: application of a hybrid attention network based on multi-scale feature fusion in seismic fault identification
+R0244,A,retrieved,manual download (applsci-15-12153.pdf),10.3390/app152212153,STA-Fault3D: A Lightweight 3D Seismic Fault Detection Network Based on Spatial–Temporal Asymmetric Convolution Set
+R0246,A,not open access,,10.1190/tle44020096.1,SeisBERT: A pretrained seismic image representation model for seismic data interpretation
+R0247,A,not open access,,10.1109/tgrs.2025.3612429,Seismic Fault Delineation and Parameter Interpretation Using Dual U-Shaped Domain Fusion-Net
+R0248,A,not open access,,10.1111/1365-2478.70048,Seismic Fault Detection Using Dual-Attention Multi-Scale Fusion Networks With Deep Supervision
+R0249,A,not open access,,10.2118/225053-ms,Seismic Fracture Characterization Using Vector High Fidelity (VHF) Signal Enhancement Technique and Machine Learning (ML) Fault Prediction: An Example from Cambrian Ara/Birba Dolomite Oil Discoveries in the Sultanate of Oman
+R0250,A,not open access,,10.1109/tgrs.2025.3526814,Seismic Reflector Dip Integrated Spatial–Spectral UFormer for Fault Detection
+R0252,A,retrieved,manual download (1-s2.0-S2352854025000221-main.pdf),10.1016/j.ngib.2025.03.006,Seismic fault identification of deep fault-karst carbonate reservoir using transfer learning
+R0253,A,retrieved,manual download (1-s2.0-S0098300425001499-main.pdf),10.1016/j.cageo.2025.105999,Seismicity-constrained fault detection and characterization with a multitask machine learning model
+R0258,A,not open access,,10.1109/icassp49660.2025.10889010,Structural Similarity-Aware Cross-domain Transformer for Improved Seismic Fault Detection
+R0259,A,retrieved,manual download (lithosphere_2024_240.pdf),10.2113/2025/lithosphere_2024_240,Synthetic Training Data Optimization for Enhanced Fault Detection in Seismic Images
+R0260,A,retrieved,manual download (1-s2.0-S0098300425000299-main.pdf),10.1016/j.cageo.2025.105879,Synthetic seismic data generation with pix2pix for enhanced fault detection model training
+R0263,A,not open access,,10.3997/2214-4609.202510665,The new fault detection approach based on ResU-Net deep learning network: Applications of Bohai K Oilfield
+R0266,A,retrieved,manual download (FAIA250865.pdf),10.3233/faia250865,TopSUMseg: A Topology-Aware Swin Transformer-Mamba Framework for 3D Seismic Fault Image Segmentation
+R0267,A,not open access,,10.3997/2214-4609.202539040,Towards the development of fully assisted fault interpretations leveraged by cutting-edge attributes and cloud computing
+R0268,A,not open access,,10.3997/2214-4609.2025101084,"Using geological knowledge to guide Machine Learning: Seismic fault interpretation of Puffin field, UK"
+R0270,A,retrieved,https://www.researchsquare.com/article/rs-7622248/latest.pdf,10.1007/s12145-026-02103-z,3-D Seismic fault identification using dual-decoder network with multi-feature fusion
+R0271,A,retrieved,manual download (1-s2.0-S1474034626008621-main.pdf),10.1016/j.aei.2026.105170,3D CSFM: Cross-domain adaptation of visual foundation models for 3D seismic fault segmentation
+R0272,A,retrieved,manual download (1-s2.0-S0926985126003150-main.pdf),10.1016/j.jappgeo.2026.106406,3D seismic fault detection via volume-level contrastive pre-training
+R0274,A,retrieved,manual download (A_Fault_Network_Synthesis_Optimization_Model_for_Automatic_Generation_of_Seismic_Fault_Datasets_With_Diverse_Geologic.pdf),10.1109/tgrs.2026.3699734,A Fault Network Synthesis Optimization Model for Automatic Generation of Seismic Fault Datasets With Diverse Geological Patterns
+R0275,A,not open access,,10.1109/icsp69961.2026.11540634,A Method for Seismic Fault Detection Based on MSDS-Attention U-Net
+R0276,A,not open access,,10.3997/2214-4609.202639043,A Multi-Network Workflow for High Confidence Structural Interpretation and Well Planning
+R0277,A,retrieved,https://arxiv.org/pdf/2611.20745,,A Seismic Foundation Model for Dense Feature Extraction
+R0278,A,retrieved,manual download (1-s2.0-S0191814126001872-main.pdf),10.1016/j.jsg.2026.105801,A dual geological constraint deep learning method for fault identification using ResU-Net
+R0279,A,retrieved,manual download (1-s2.0-S0952197626021196-main.pdf),10.1016/j.engappai.2026.115835,A gradient-prior-guided background feature modulation attention U-shaped network for seismic fault detection
+R0285,A,retrieved,https://arxiv.org/pdf/2610.09871,,An AI-assisted conditioning and geological interpretation workflow for usage in implicit geological modeling
+R0287,A,not open access,,10.1109/epdmc67535.2026.11496537,Application of CNN-Based Seismic Data Interpretation: A Deep Learning Framework for Earthquake Zone and Fault Structure Prediction
+R0288,A,not open access,,10.1007/978-981-92-2017-5_12,Application of Deep Learning Fault Detection and 3D Fault Structure Modeling in the Tarim Basin
+R0292,A,not open access,,10.1007/978-981-95-8232-7_56,Auto Fault Detection Based on Swin Transformer and Mask R-CNN
+R0294,A,retrieved,https://www.nature.com/articles/s41598-026-66912-4.pdf,10.1038/s41598-026-66912-4,"Automated seismic fault mapping using convolutional neural networks for the Berenice Field, Western Desert, Egypt"
+R0297,A,retrieved,manual download (1-s2.0-S0926985126002260-main.pdf),10.1016/j.jappgeo.2026.106317,CFN: A Coarse-to-Fine 3D FaultSeg Network with directional modeling
+R0299,A,retrieved,manual download (1-s2.0-S3117651826006137-main.pdf),10.1016/j.jgp.2026.09.002,Coal seam fault identification based on improved U-Net
+R0300,A,retrieved,manual download (1-s2.0-S0926985125003945-main.pdf),10.1016/j.jappgeo.2025.106013,Collaborative characterization of sub-salt carbonate fractures using LightGEUnet and seismic frequency division: A case study of the Eastern Amu Darya Right Bank
+R0301,A,retrieved,https://journal.prclibya.com/article/501/pdf,10.68482/prj.2026.26.001,"Comparison of Seismic Attribute Techniques for Fault Detection with Machine Learning Workflows: A Case Study from the Sirte Basin, Libya"
+R0302,A,retrieved,manual download (jse026030008.pdf),10.36922/jse026030008,Computational efficiency of deep learning-based seismic fault interpretation considering context window and input resolution
+R0303,A,retrieved,https://arxiv.org/pdf/2608.13889,,Consensus-gated Multi-Agent Neural Architecture Search for Seismic Fault Segmentation
+R0307,A,retrieved,manual download (1-s2.0-S0098300425002110-main.pdf),10.1016/j.cageo.2025.106061,DISTANCE TRANSFORM LOSS: Boundary-aware segmentation of seismic data
+R0309,A,retrieved,manual download (article_jse0261800791_db24a8.pdf),10.36922/jse026180079,Deep learning for three-dimensional seismic fault prediction using convolutional neural networks
+R0310,A,not open access,,10.3997/1365-2397.fb2026013,Derisking structural interpretation and well planning with a multi-network AI fault workflow
+R0311,A,retrieved,manual download (1-s2.0-S0191814125002445-main.pdf),10.1016/j.jsg.2025.105569,Detailed 3D characterization of fault geometric attributes: Insights from deep learning-based fault imaging in seismic data
+R0313,A,not open access,,10.1109/tgrs.2025.3647236,Domain Adaptation and Data Augmentation to Improve the Diversity and Realism of Geophysical Datasets for Deep Learning
+R0315,A,retrieved,manual download (Effects of seismic filters on pretrained CNN models for fault det.pdf),10.55730/1300-0985.2013,"Effects of seismic filters on pretrained CNN models for fault detection: application to the Delft 3D seismic volume, the Netherlands"
+R0316,A,not open access,,10.1190/tle-2026-1083,"Enhancing fault delineation in highly structured carbonate reservoirs using PSF-convolved synthetic data, deep learning, and seismic preconditioning"
+R0317,A,retrieved,manual download (1-s2.0-S0926985125003957-main.pdf),10.1016/j.jappgeo.2025.106014,Enhancing seismic fault segmentation for geological and engineering applications using the Boundary Deformable Convolutional Network
+R0320,A,retrieved,https://www.researchsquare.com/article/rs-8540420/latest.pdf,10.1038/s41598-026-54829-x,Fault detection in seismic data using a true 3D global attention convolutional network with self-supervised denoising pretext training
+R0322,A,retrieved,manual download (jse025360067.pdf),10.36922/jse025360067,Fault identification and enhancement using residual U-Net: Application to field seismic data
+R0323,A,retrieved,manual download (Chinese-language article),10.19606/j.cnki.jmst.2025107,Fault identification method based on WT-U-Net network and seismic images; [基于 WT-U-Net 网络与地震图像的断层识别方法]
+R0324,A,retrieved,manual download (1-s2.0-S1995822626002530-main.pdf),10.1016/j.petsci.2026.04.045,Fault intelligent identification of seismic data using two-stage method based on coherent attribute
+R0325,A,retrieved,https://api-journal.accscience.com/journal/JSE/online_first/jse026090040/article_jse0260900401_5c113d.pdf,10.36922/jse026090040,Fault prediction method for coalfields based on an SVD–ResCBAM–U-Net framework
+R0328,A,retrieved,manual download (1-s2.0-S0950705126019118-main.pdf),10.1016/j.knosys.2026.117185,Fault-SAM: An interactive cross-domain foundation model for 3D seismic fault segmentation
+R0329,A,retrieved,https://arxiv.org/pdf/2610.10788,,Fault-conditioned Seismic Image Generation using Denoising Diffusion Probabilistic Modeling and Neural Style Transfer
+R0330,A,retrieved,manual download (gxag041.pdf),10.1093/jge/gxag041,FaultEdgeFormer: an edge enhanced transformer model for 3D seismic fault detection
+R0331,A,retrieved,manual download (1-s2.0-S0926985126004234-main.pdf),10.1016/j.jappgeo.2026.106514,FaultUKAN: A Kolmogorov–Arnold network-enhanced U-Net for seismic fault detection
+R0333,A,not open access,,10.1190/tle-2026-1091,From Deep Learning to Geomechanics: Resolving Structural Trends Using Grid-Based Rose Diagrams
+R0334,A,retrieved,manual download (1-s2.0-S0950705126015856-main.pdf),10.1016/j.knosys.2026.116859,GenSeg-Seismic: A task-guided generation-segmentation framework for 3D seismic fault detection
+R0335,A,retrieved,manual download (1-s2.0-S0098300426000300-main.pdf),10.1016/j.cageo.2026.106133,Generation of random geological models using multi-randomization for machine learning
+R0337,A,retrieved,https://api-journal.accscience.com/uploads/file/20260422/31dc7af0b8e7a64ec8bf4d68ea058190.pdf,10.36922/jse025510127,GeoSSL: A geology-aware self-supervised framework for fault detection in 3D seismic data
+R0338,A,retrieved,manual download (1-s2.0-S1995822626003390-main.pdf),10.1016/j.petsci.2026.05.047,Geological fault identification via multi-knowledge causally embedding graph representation applied in underground gas storage
+R0341,A,not open access,,10.1007/978-981-95-8269-3_11,High-Precision Seismic Prediction Technology for Micro-Faults to Support Shale Gas Horizontal Well Drilling
+R0342,A,not open access,,10.1190/int-2025-1008,ISF-UNet: A lightweight 3D seismic fault segmentation network with inception depthwise convolution and channel attention fusion
+R0343,A,retrieved,https://www.nature.com/articles/s41598-026-56041-3_reference.pdf,10.1038/s41598-026-56041-3,"Improving seismic fault detection through fault-balanced patch extraction and deep learning networks (UNet, Efficient-UNet, and VGG19-UNet)"
+R0344,A,not open access,,10.2523/iptc-25208-ms,Integrated Deep Learning Workflow for Enhanced Seismic Fault Predictionand Slip Analysis in CO2 Storage Reservoir Assessment
+R0346,A,retrieved,manual download (1-s2.0-S0952197625037030-main.pdf),10.1016/j.engappai.2025.113671,Intelligent fault detection in seismic data using U-shaped residual network-temporal-spatial attention mechanism with fourier forward-inverse transform constraints
+R0349,A,retrieved,manual download (gxag059.pdf),10.1093/jge/gxag059,Low-grade fault detection via vision transformer and U-net fusion model
+R0351,A,retrieved,manual download (1-s2.0-S3117577526000114-main.pdf),10.1016/j.marger.2026.207664,MSDA-UNet: A lightweight multi-scale deformable attention network for seismic fault interpretation
+R0355,A,not open access,,10.1007/978-981-95-8269-3_32,Manual Tagging-Guided Interactive AI Fault Detection
+R0356,A,retrieved,manual download (1-s2.0-S0926985126004416-main.pdf),10.1016/j.jappgeo.2026.106532,Multi-dimensional kernel two-stage deep-learning high-precision seismic fault recognition method
+R0359,A,not retrieved,downloaded file was the journal cover only,10.1016/s1995-8226(26)00679-5,OFC
+R0362,A,not open access,,10.1109/tgrs.2025.3623694,Physics-Informed Neural Networks for 3-D Seismic Fault Segmentation With Topological and Geological Priors
+R0365,A,not open access,,10.3997/1365-2397.fb2026060,Regression-based 3D Convolutional Neural Network for Fault Throw Estimation
+R0368,A,retrieved,manual download (applsci-16-10138-v2.pdf),10.3390/app162010138,Research on Identification Method of Gypsum Salt Layer and Subsalt Faults Based on Transformer Enhanced U-Net++ Network
+R0372,A,retrieved,manual download (applsci-16-10233-v3.pdf),10.3390/app162010233,Seismic Overthrust Fault Detection via Weakly Supervised Active Learning
+R0374,A,not open access,,10.1190/geo-2024-0527,Seismic data augmentation with realistic geostatistical features and synthetic multiples for deep learning and seismic interpretation tasks
+R0375,A,retrieved,manual download (1-s2.0-S1995822626003444-main.pdf),10.1016/j.petsci.2026.05.052,"Seismic lithofacies classification and fault detection using self-organizing maps and convolutional neural networks in the Penobscot field, Scotian Shelf, Eastern Canada"
+R0376,A,retrieved,manual download (1-s2.0-S1750583626001659-main.pdf),10.1016/j.ijggc.2026.104733,Seismic-scale fault characterization for geologic carbon storage using legacy data and machine learning
+R0377,A,not open access,,10.1111/1365-2478.70210,Small-Scale Strike-Slip Fault Identification Method Based on Deep Learning
+R0378,A,not open access,,10.1007/s12145-026-02317-1,Spatio-channel adaptive domain adversarial network for seismic fault identification
+R0381,A,retrieved,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2026.1930523/pdf,10.3389/feart.2026.1930523,Structure-constrained UMamba3D for seismic fault segmentation and application in the Sichuan Basin
+R0384,A,retrieved,manual download (1-s2.0-S0098300426001226-main.pdf),10.1016/j.cageo.2026.106225,URAL: Uncertainty-driven Region-based Active Learning for data-efficient fault interpretation
+R0385,A,not open access,,10.1007/s10596-026-10482-x,"Unveiling the subsurface fault complexities using a convolutional network: a study from the Upper Assam foreland basin, NE India"
+R0386,A,retrieved,https://www.nature.com/articles/s41598-025-33312-z_reference.pdf,10.1038/s41598-025-33312-z,Wavelet-convolutional neural network for fault prediction in coal mine seismic data
+R0387,A,retrieved,manual download (1-s2.0-S1474706526005334-main.pdf),10.1016/j.pce.2026.104800,An attribute-guided 3D U-Net-based paradigm for joint fault and horizon prediction in seismic volume
+R0390,A+B,not open access,,10.2118/227685-ms,Seismic Fault Detection Using Quantum Machine Learning
+R0396,B,retrieved,manual download (1-s2.0-S2772442523001181-main.pdf),10.1016/j.health.2023.100251,A Hybrid Generative Adversarial network with Quantum U-NET for 3D spine X-ray image registration
+R0400,B,retrieved,manual download (atmosphere-14-00944-v2.pdf),10.3390/atmos14060944,A Quantum Machine Learning Approach to Spatiotemporal Emission Modelling
+R0401,B,retrieved,https://arxiv.org/pdf/2310.20154,,A Quantum Optimization Method for Geometric Constrained Image Segmentation
+R0404,B,not open access,,10.1109/icacrs58579.2023.10405110,A Study on Brain Tumor in Various Fields using Machine Learning
+R0410,B,not open access,,10.1109/igarss52108.2023.10281523,Adiabatic Quantum Kitchen Sinks with Parallel Annealing for Remote Sensing Regression Problems
+R0413,B,retrieved,manual download (s10278-023-00886-x.pdf),10.1007/s10278-023-00886-x,An Explainable MRI-Radiomic Quantum Neural Network to Differentiate Between Large Brain Metastases and High-Grade Glioma Using Quantum Annealing for Feature Selection
+R0422,B,retrieved,https://ieeexplore.ieee.org/ielx7/6287639/6514899/10237183.pdf,10.1109/access.2023.3311346,Automated Detection of Retinopathy of Prematurity Using Quantum Machine Learning and Deep Learning Techniques
+R0423,B,retrieved,manual download (1-s2.0-S0306456522002182-main.pdf),10.1016/j.jtherbio.2022.103404,Automated segmentation and classification of hand thermal images in rheumatoid arthritis using machine learning algorithms: A comparison with quantum machine learning technique
+R0428,B,retrieved,manual download (chapter extracted from the full proceedings volume),10.1007/978-3-031-39117-0_46,City Scale Seismic-Damage Prediction of Buildings Using Quantum Neural Network
+R0433,B,retrieved,https://arxiv.org/pdf/2307.07281,10.1109/igarss52108.2023.10282416,Cloud Detection in Multispectral Satellite Images Using Support Vector Machines with Quantum Kernels
+R0435,B,retrieved,manual download (IOTA2_Quantum_IGARSS2023-2.pdf),10.1109/igarss52108.2023.10281429,Comparison of Quantum Neural Network Algorithms For Earth Observation Data Classification
+R0437,B,retrieved,manual download (Computational_Framework_of_Inverted_Fuzz.pdf),10.4018/ijehmc.321149,Computational Framework of Inverted Fuzzy C-Means and Quantum Convolutional Neural Network Towards Accurate Detection of Ovarian Tumors
+R0442,B,retrieved,https://arxiv.org/pdf/2302.08270,10.1109/jstars.2023.3304122,Detecting Clouds in Multispectral Satellite Images Using Quantum-Kernel Support Vector Machines
+R0443,B,not open access,,10.1117/12.2650132,Detection of brain cancer using quantum-classical CNN based method
+R0444,B,not open access,,10.1007/s00521-023-08717-4,Detection of brain space-occupying lesions using quantum machine learning
+R0450,B,retrieved,manual download (chapter extracted from the full proceedings volume),10.1007/978-981-99-0085-5_39,Empirical Analysis of Hybrid Classical Variational Quantum Neural Networks for Target Classification from SAR Data
+R0459,B,retrieved,https://www.osti.gov/servlets/purl/2469831,10.3390/e25111503,Generalized Quantum Convolution for Multidimensional Data
+R0463,B,retrieved,https://deustoteka.deusto.es/bitstreams/e574575f-5479-49ba-b711-ee05dc00c500/download,10.3390/jimaging9070128,Hybrid Classical–Quantum Transfer Learning for Cardiomegaly Detection in Chest X-rays
+R0470,B,retrieved,manual download (iitis_csgroup_cnes_camk_igarss2023_final.pdf),10.1109/igarss52108.2023.10282125,Hyper-Spectral Image Classification Using Adiabatic Quantum Computation
+R0488,B,retrieved,https://ieeexplore.ieee.org/ielx7/8859/4357975/10229198.pdf,10.1109/lgrs.2023.3308105,On Quantum Hyperparameters Selection in Hybrid Classifiers for Earth Observation Data
+R0508,B,not open access,,10.1109/qce57702.2023.10234,Quantum Kernels for Difficult Visual Discrimination
+R0509,B,retrieved,manual download (DSP2023-94.pdf),10.1109/dsp58604.2023.10167979,Quantum Machine Learning for Optical and SAR Classification
+R0510,B,retrieved,https://arxiv.org/pdf/2311.07626,10.2760/46796,Quantum Machine Learning for Remote Sensing: Exploring potential and challenges
+R0513,B,retrieved,earlier run,10.55708/js0212004,Quantum Machine Learning on Remote Sensing Data Classification
+R0518,B,retrieved,https://ieeexplore.ieee.org/ielx7/4609443/4609444/10253962.pdf,10.1109/jstars.2023.3316306,"Quantum Transfer Learning for Real-World, Small, and High-Dimensional Remotely Sensed Datasets"
+R0523,B,not open access,,10.1007/s10044-022-01113-z,Quantum convolutional neural network for image classification
+R0530,B,retrieved,manual download (IG23_AbstractTemplate_Akbari Asanjan et al_final.pdf),10.1109/igarss52108.2023.10282464,Quantum-Assisted Variational Segmentation for Image-to-Image Wildfire Detection Using Satellite Data
+R0535,B,retrieved,manual download (chapter extracted from the full proceedings volume),10.1007/978-3-031-43247-7_32,Quantumedics: Brain Tumor Diagnosis and Analysis Based on Quantum Computing and Convolutional Neural Network
+R0542,B,retrieved,manual download (sensors-23-05316-v3.pdf),10.3390/s23115316,Remora Namib Beetle Optimization Enabled Deep Learning for Severity of COVID-19 Lung Infection Identification and Classification Using CT Images
+R0543,B,retrieved,manual download (sensors-23-08010-v2.pdf),10.3390/s23188010,Remote Sensing Image Scene Classification in Hybrid Classical–Quantum Transferring CNN with Small Samples
+R0550,B,retrieved,https://zenodo.org/records/7883219/files/ICIRSEM14%20IJMRT.pdf,10.5281/zenodo.7883218,Storm Chasing Using Quantum Machine Learning
+R0552,B,not open access,,10.4015/s1016237222500442,TAYLOR-IIWO: TAYLOR IMPROVED INVASIVE WEED OPTIMIZATION-ENABLED DEEP QUANTUM NEURAL NETWORK FOR BRAIN TUMOR SEGMENTATION AND CLASSIFICATION
+R0553,B,retrieved,manual download (Texture_Based_LULC_Classification_of_Images_Using_QSVM.pdf),10.1109/igarss52108.2023.10283087,Texture Based LULC Classification of Images Using QSVM
+R0557,B,"open access, download blocked",,10.1109/jurse57346.2023.10144213,Urban Land Cover Classification from Sentinel-2 Images with Quantum-Classical Network
+R0558,B,retrieved,https://arxiv.org/pdf/2303.05860 (re-downloaded: first file came from a mistyped arXiv id),,Variational Quantum Neural Networks (VQNNS) in Image Classification
+R0559,B,retrieved,https://ijeer.forexjournal.co.in/papers-pdf/ijeer-110445.pdf,10.37391/ijeer.110445,Vertebra Segmentation Based Vertebral Compression Fracture Determination from Reconstructed Spine X-Ray Images
+R0560,B,retrieved,manual download (IEEE_IGARSS_Quantum_Segmentation_2024-Final_RG.pdf),10.1109/igarss53475.2024.10642188,A CNN Architecture Tailored For Quantum Feature Map-Based Radar Sounder Signal Segmentation
+R0564,B,retrieved,manual download (manuscript.pdf),10.1109/m2garss57310.2024.10537440,A Hybrid Quantum-Classical CNN Architecture for Semantic Segmentation of Radar Sounder Data
+R0566,B,retrieved,https://arxiv.org/pdf/2404.02447,10.1007/978-981-97-1841-2_2,A Novel Approach to Breast Cancer Histopathological Image Classification Using Cross-colour Space Feature Fusion and Quantum–Classical Stack Ensemble Method
+R0572,B,retrieved,https://ieeexplore.ieee.org/ielx7/4609443/4609444/10329968.pdf,10.1109/jstars.2023.3336926,A Single-Step Multiclass SVM Based on Quantum Annealing for Remote Sensing Data Classification
+R0584,B,retrieved,manual download (IEEE_BigData24_Quantum_Machine_Learning.pdf),10.1109/bigdata62323.2024.10825181,Assessment of Quantum ML Applicability for Climate Actions: Comparison of the Variational Quantum Classifier and the Quantum Support Vector Classifier with Classical ML Models
+R0587,B,not open access,,10.3997/2214-4609.202439105,Automatic NMO Correction Using Quantum Computing
+R0590,B,not open access,,10.1109/igarss53475.2024.10641968,Binary Classification of Remotely Sensed Images Using SVD Based GLCM Features in Quantum Framework
+R0602,B,not open access,,,Classification of Spine Images using Hybrid Quantum Neural Network Classifier
+R0604,B,retrieved,manual download (1-s2.0-S0167739X24001572-main.pdf),10.1016/j.future.2024.04.027,Comparing Adiabatic Quantum Computers for satellite images feature extraction
+R0607,B,"open access, download blocked",,10.1109/icmi60790.2024.10586099,Cropland Quantum Learning: A Hybrid Quantum-Classical Neural Network for Cropland Classification
+R0610,B,not open access,,10.1109/icisc62624.2024.00010,Design and Analysis for Advancements in Brain Tumor Detection Model by using Machine Learning Techniques
+R0612,B,not open access,,10.1109/igarss53475.2024.10641442,Detection of Bare Soil in Hyperspectral Images Using Quantum-Kernel Support Vector Machines
+R0613,B,retrieved,manual download (DevelopmentofaModelforDetectionofBrainTumorUsingDeepLearning.pdf),10.1109/nigercon62786.2024.10927075,Development of a Model for Detection of Brain Tumor Using Deep Learning
+R0617,B,retrieved,manual download (EQCNN_Enhanced_Remote_Sensing_Imagery_Classification_with_Circuit-Based_Error-Corrected_Quantum_Convolutional_Neural_.pdf),10.1109/dicta63115.2024.00109,EQCNN: Enhanced Remote Sensing Imagery Classification with Circuit-Based Error-Corrected Quantum Convolutional Neural Networks
+R0637,B,retrieved,manual download (Exploring_Quantum_Machine_Learning_for_Enhanced_Skin_Lesion_Classification_A_Comparative_Study_of_Implementation_Meth.pdf),10.1109/access.2024.3434681,Exploring Quantum Machine Learning for Enhanced Skin Lesion Classification: A Comparative Study of Implementation Methods
+R0638,B,not open access,,10.52202/078362-0034,Exploring Quantum Machine Learning for Remote Sensing-Based Land Cover Classification: Case Test in Portugal
+R0641,B,retrieved,manual download (FCMwithSpatialConstraintMulti-KernelDistance-BasedSegmentationandOptimizedDeepLearningforFloodDetection.pdf),10.1142/s0219467824500414,FCM with Spatial Constraint Multi-Kernel Distance-Based Segmentation and Optimized Deep Learning for Flood Detection
+R0656,B,retrieved,https://ieeexplore.ieee.org/ielx7/5962385/6104215/10254235.pdf,10.1109/tnnls.2023.3312170,Hybrid Quantum-Classical Convolutional Neural Network Model for Image Classification
+R0663,B,retrieved,manual download (1-s2.0-S1746809424003689-main.pdf),10.1016/j.bspc.2024.106310,Hybrid deep learning enabled breast cancer detection using mammogram images
+R0668,B,not open access,,10.1109/sam60225.2024.10636692,HyperQUEEN-MF: Hyperspectral Quantum Deep Network with Multi-Scale Feature Fusion for Quantum Image Super-Resolution
+R0669,B,not open access,,10.1109/acet61898.2024.10730182,Hyperspectral Image Classification Using Quantum Machine Learning
+R0672,B,not open access,,10.1109/iisa62523.2024.10786643,Image Fusion and Quantum Machine Learning for Remote Sensing Applications
+R0673,B,not open access,,10.1007/s11128-024-04512-9,Implementation and analysis of quantum-classical hybrid interactive image segmentation algorithm based on quantum annealer
+R0678,B,retrieved,https://ieeexplore.ieee.org/ielx7/4609443/4609444/10381792.pdf,10.1109/jstars.2024.3350385,Kernel Approximation on a Quantum Annealer for Remote Sensing Regression Tasks
+R0679,B,retrieved,manual download (Land_Cover_Classification_From_Sentinel-2_Images_With_Quantum-Classical_Convolutional_Neural_Networks (1).pdf),10.1109/jstars.2024.3411670,Land Cover Classification From Sentinel-2 Images With Quantum-Classical Convolutional Neural Networks
+R0683,B,retrieved,https://arxiv.org/pdf/2403.08584,10.1109/tqe.2024.3475875,Local Binary and Multiclass SVMs Trained on a Quantum Annealer
+R0689,B,not open access,,10.1007/s11042-023-16980-9,Medical image segmentation using an optimized three-tier quantum convolutional neural network trained with hybrid optimization approach
+R0691,B,retrieved,manual download (microwave-remote-sensing-with-hybrid-quantum-receiver.pdf),10.1021/acsnano.4c07131,Microwave Remote Sensing with Hybrid Quantum Receiver
+R0693,B,retrieved,manual download (1-s2.0-S1093968726016403-main.pdf),10.1111/mice.13084,Multiclass seismic damage detection of buildings using quantum convolutional neural network
+R0694,B,retrieved,manual download (rajendiran-selvarani-monica-subashini-2024-multilevel-thermoplastic-waste-segregation-using-archimedes-henry-gas.pdf),10.1177/09544062241240395,Multilevel-thermoplastic waste segregation using Archimedes Henry gas solubility trained deep quantum network
+R0695,B,retrieved,manual download (BDCC-08-00075.pdf),10.3390/bdcc8070075,Multimodal Quanvolutional and Convolutional Neural Networks for Multi-Class Image Classification
+R0699,B,retrieved,https://arxiv.org/pdf/2410.08677,,On the impact of key design aspects in simulated Hybrid Quantum Neural Networks for Earth Observation
+R0700,B,retrieved,https://elib.dlr.de/203287/1/a97-dutta%20final.pdf (third pass),,On the potentials of Tensor-based Quantum Machine Learning for SAR land-cover classification
+R0702,B,retrieved,manual download (1-s2.0-S1568494624009499-main.pdf),10.1016/j.asoc.2024.112175,Optimal quantum circuit generation for pixel segmentation in multiband images
+R0704,B,retrieved,manual download (1-s2.0-S0957417423031810-main.pdf),10.1016/j.eswa.2023.122679,Optimization enabled Deep Quantum Neural Network for weed classification and density estimation
+R0705,B,retrieved,manual download (algorithms-17-00082-v2.pdf),10.3390/a17020082,Optimizing Multidimensional Pooling for Variational Quantum Algorithms
+R0711,B,not open access,,10.1109/dasa63652.2024.10836311,Precision in Dermatology: Combining U-Net and Quantum Neural Networks for Melanoma Diagnosis
+R0714,B,retrieved,https://arxiv.org/pdf/2311.12912,10.1109/mcg.2024.3455012,Q-Seg: Quantum Annealing-Based Unsupervised Image Segmentation
+R0718,B,retrieved,https://arxiv.org/pdf/2402.01235,10.1109/igarss53475.2024.10642235,Qspecklefilter: A Quantum Machine Learning Approach for SAR Speckle Filtering
+R0720,B,retrieved,manual download (RandomForestarticleV2.pdf),10.1109/igarss53475.2024.10641196,Quantum Algorithm for the Analysis of Temporal Sequences of Satellite Images
+R0722,B,not open access,,10.1109/ingarss61818.2024.10984401,Quantum Annealing based SVM Outperforms Classical SVM in Cloud Feature Remote Sensing Image Classification
+R0723,B,retrieved,manual download (manuscript (1).pdf),10.1109/m2garss57310.2024.10537465,Quantum Annealing for Semantic Segmentation in Remote Sensing: Potential and Limitations
+R0738,B,retrieved,manual download (Quantum_Image_Fusion_Methods_for_Remote_Sensing.pdf),10.1109/aero58975.2024.10521113,Quantum Image Fusion Methods for Remote Sensing
+R0740,B,retrieved,https://galaxiauniverse.com/index.php/QFJ/article/download/352/307 (third pass),,Quantum Machine Learning Models for High-Dimensional Data Classification
+R0747,B,retrieved,https://arxiv.org/pdf/2404.17613,10.1109/qce60285.2024.00039,Quantum Patch-Based Autoencoder for Anomaly Segmentation
+R0755,B,not open access,,10.1109/tqcebt59414.2024.10545133,Quantum vs. Classical: A Rigorous Comparative Study on Neural Networks for Advanced Satellite Image Classification
+R0757,B,retrieved,https://arxiv.org/pdf/2312.14448,10.1109/tnse.2024.3435444,Quantum-Assisted Joint Caching and Power Allocation for Integrated Satellite-Terrestrial Networks
+R0759,B,retrieved,manual download (chapter extracted from the full proceedings volume),10.1007/978-3-031-69986-3_34,Quantum-DL Integration for Precise Remote Sensing Image Classification
+R0761,B,retrieved,https://healthinformaticsjournal.com/index.php/IJMI/article/download/1161/1072 (third pass),,Quantum-Enhanced Deep Learning Framework (QDLF): A Hybrid Approach for Advanced Skin Cancer Detection and Image Classification
+R0763,B,retrieved,https://arxiv.org/pdf/2411.15086,,Quantum-enhanced unsupervised image segmentation for medical images analysis
+R0766,B,retrieved,https://arxiv.org/pdf/2405.14405,10.1109/qce60285.2024.00059,Qubit-Efficient Variational Quantum Algorithms for Image Segmentation
+R0771,B,retrieved,manual download (BB54FF29-EFF8-4196-B7C3-1C0D47ECFE67.pdf),10.1117/12.3034036,Remote Sensing Classification using Quantum Image Processing
+R0772,B,retrieved,manual download (120031_1_5.0181855.pdf),10.1063/5.0181855,Remote sensing of urbanization using machine learning and variational quantum regression
+R0776,B,retrieved,manual download (s13222-024-00464-7.pdf),10.1007/s13222-024-00464-7,Satellite Image Representations for Quantum Classifiers
+R0780,B,not open access,,10.1007/s10489-023-05192-1,Shallow quantum neural networks (SQNNs) with application to crack identification
+R0788,B,retrieved,http://arxiv.org/pdf/2305.17954,10.1049/rsn2.12523,Synthetic aperture radar image segmentation with quantum annealing
+R0792,B,retrieved,https://ijisae.org/index.php/IJISAE/article/download/5185/3905 (third pass),,The Use of Machine Learning for the Detection and Analysis of Brain Cancer in Imaging
+R0793,B,not open access,,10.1109/apuavd64488.2024.10765849,The use of neural networks and quantum algorithms for the classification images from UAV
+R0801,B,retrieved,https://elib.dlr.de/204201/1/Urban_Land_Cover_Classification_with_Efficient_Hybrid_Quantum_Machine_Learning_Model_Final.pdf,10.1109/cec60901.2024.10611843,Urban Land Cover Classification with Efficient Hybrid Quantum Machine Learning Model
+R0802,B,not open access,,10.1109/igarss53475.2024.10640823,Utility of Quantum Kernel Machines in Remote Sensing Applications
+R0807,B,retrieved,manual download (WhatcouldbeachievedwithaMillionQubitsQuantumAnnealerinremoteSensing.pdf),10.1109/igarss53475.2024.10642960,What Could be Achieved with a Million Qubits Quantum Annealer in Remote Sensing?
+R0812,B,not open access,,10.1109/qai63978.2025.00074,A Comparative Study of Classical and Quantum Machine Learning Techniques for Industrial Defect Classification
+R0820,B,not open access,,10.1109/indiscon66021.2025.11252366,"A Hybrid Classical-Quantum Deep Learning Framework for MRI-Guided Alzheimer's Disease Classification, Comparative Analysis & Explainable AI for Medical Interpretation"
+R0824,B,not open access,,10.1109/icoct64433.2025.11118754,A Hybrid Quantum Deep Learning Framework for Rice Yield Prediction using Optical Remote Sensing Data
+R0827,B,retrieved,manual download (QuanvolutionsCBMS.pdf),10.1109/cbms65348.2025.00065,A Hybrid Quantum-Classical Model for Breast Cancer Diagnosis with Quanvolutions
+R0832,B,retrieved,https://www.seejph.com/index.php/seejph/article/download/3896/2561 (third pass),,A Novel Classification of Multiple Sclerosis Using Quantum Convolution Neural Network
+R0841,B,retrieved,https://arxiv.org/pdf/2507.13852,10.1109/jurse60372.2025.11076019,A Quantum-assisted Attention U-Net for Building Segmentation over Tunis using Sentinel-1 Data
+R0859,B,not open access,,10.1109/igarss55030.2025.11243902,ADVANCING EARTH OBSERVATION WITH TRAINABLE QUANVOLUTIONAL NEURAL NETWORKS FOR CLASSIFICATION TASKS
+R0861,B,not open access,,10.1142/s0218001425500132,AN Advanced AI Approach-Based Skin Disease Prediction System Utilizing EN-QNN and Grad-CAM in IoMT Environment
+R0868,B,not open access,,10.1109/icacrs67045.2025.11324268,AgriQDL: A Quantum-Driven Deep Learning Model for Climate-Resilient Smart Farming
+R0871,B,retrieved,manual download (5448-12344-1-PB.pdf),10.13053/cys-29-3-5448,An Evaluation of FRQI and NEQR Encoding Using QCNN for Forecasting Tropical Cyclone Intensity
+R0873,B,not open access,,10.1109/iceca66444.2025.11382974,An Intelligent Lung Cancer Diagnosistic System based Latent Equivariant Quantum Convolutional Neural Network with Improved Orca Predation Algorithm using Histopathological Imaging
+R0879,B,retrieved,https://arxiv.org/pdf/2509.02582,,Application of Quantum Convolutional Neural Networks for MRI-Based Brain Tumor Detection and Classification
+R0884,B,not open access,,10.1109/igarss55030.2025.11313953,Assessment of Quantum Feature Map for Binary Forest Classification using QSVM
+R0887,B,retrieved,manual download (1-s2.0-S0952197625019402-main.pdf),10.1016/j.engappai.2025.111938,"Automated detection of stages, zones, and plus diseases of Retinopathy of Prematurity using quantum convolutional networks in neonatal fundus images"
+R0890,B,retrieved,manual download (1-s2.0-S0010482525012934-main.pdf),10.1016/j.compbiomed.2025.110941,Bi-directional semi-3D network for accurate epicardial fat segmentation and quantification using reflection equivariant quantum neural networks
+R0899,B,retrieved,https://arxiv.org/pdf/2503.02345,,CQ CNN: A Hybrid Classical Quantum Convolutional Neural Network for Alzheimer's Disease Detection Using Diffusion Generated and U Net Segmented 3D MRI
+R0907,B,retrieved,https://www.jisem-journal.com/index.php/journal/article/download/13255/6194,10.52783/jisem.v10i60s.13255,Cloud-Based Neural Networks Processing Satellite Imagery for Early Wildfire Detection and Climate Pattern Analysis
+R0914,B,not open access,,,Computational Quantum Intelligence using Biomarkers for Quality Control in Manufacturing of Cars
+R0917,B,retrieved,https://www.researchsquare.com/article/rs-5191116/latest.pdf,10.1007/s42484-025-00315-y,Data augmentation in cancer image classification problem with quantum GAN
+R0920,B,not open access,,10.1109/acroset66531.2025.11280823,Design and Development of Image based Climate Prediction Model by using Quantum Computing Technology
+R0926,B,retrieved,https://arxiv.org/pdf/2512.17800v1 (third pass),10.48550/arxiv.2512.17800,Domain-Aware Quantum Circuit for QML
+R0934,B,not open access,,10.1109/iceconf65644.2025.11379626,Employment of Imaging-Based Deep Quantum Feature Learning to Enhance Precision Oncology with Integrated Quantum Neural Networks for RCC Diagnosis
+R0935,B,retrieved,https://doi.org/10.14428/esann/2025.es2025-91,10.14428/esann/2025.es2025-91,Encoding hyperspectral data with low-bond dimension quantum tensor networks
+R0943,B,retrieved,https://arxiv.org/pdf/2503.08962,,Explainable Quantum Machine Learning for Multispectral Images Segmentation: Case Study
+R0952,B,not open access,,10.1109/igarss55030.2025.11243425,FIRST EVALUATION OF HYBRID QUANTUM NEURAL NETWORKS FOR VESSEL CLASSIFICATION IN RAW MULTISPECTRAL IMAGERY
+R0955,B,retrieved,manual download (IET Quantum Communication - 2025 - Nandy Pal - FedQCNN  A Privacy80%90Preserving Federated Quantum Convolutional.pdf),10.1049/qtc2.70010,FedQCNN: A Privacy-Preserving Federated Quantum Convolutional Neural Network for Retinal Image Classification
+R0967,B,not open access,,10.1117/12.3071622,HQPC-Net: a study on skin cancer image segmentation based on hybrid quantum pooling and classical neural networks
+R0969,B,not open access,,10.1109/igarss55030.2025.11242881,HYBRID QUANTUM-CLASSICAL NETWORK FOR HYPERSPECTRAL CHANGE DETECTION
+R0970,B,not open access,,10.1109/igarss55030.2025.11242644,HYBRID QUANTUM-CLASSICAL NEURAL NETWORK WITH BIT CUTTING FOR REMOTE SENSING IMAGE CLASSIFICATION
+R0976,B,not open access,,10.1007/s11227-025-07922-3,Hqsan: a hybrid quantum self-attention network for remote sensing image scene classification
+R0980,B,"open access, download blocked",,10.53759/7669/jmc202505067,Hybrid Quantum Convolutional Neural Network for CNC Machine Bearing Fault Detection Using Vibration and Acoustic Signals
+R0982,B,retrieved,manual download (Hybrid_Quantum_Deep_Learning_With_Superpixel_Encoding_for_Earth_Observation_Data_Classification.pdf),10.1109/tnnls.2024.3518108,Hybrid Quantum Deep Learning With Superpixel Encoding for Earth Observation Data Classification
+R0984,B,not open access,,10.1109/icaeca63854.2025.11012389,Hybrid Quantum Model for Digital Media Processing for Metal Surface Defect
+R0990,B,retrieved,https://arxiv.org/pdf/2307.16723v1 (second pass),10.1063/5.0246500,Hybrid Quantum Transfer Learning for Crack Image Classification on NISQ Hardware
+R1000,B,retrieved,https://doi.org/10.55056/ceur-ws.org/vol-4164/short1.pdf (third pass),10.55056/ceur-ws.org/vol-4164/short1.pdf,Hybrid Quantum-Classical Machine Learning for Robust Satellite Image Classification on EuroSAT
+R1010,B,not open access,,10.1007/s42484-024-00230-8,Hybrid classical-quantum multilayer neural networks for monitoring agricultural activities using remote sensing data
+R1011,B,retrieved,manual download (paper11.pdf),10.31110/colins/2025-3/011,Hybrid quantum CNN-based information technology for building semanticsegmentation in aerial imagery
+R1014,B,retrieved,manual download (1-s2.0-S1093968726012788-main.pdf),10.1111/mice.70038,Hybrid quantum-classical convolutional models for image-based infrastructure inspection and assessment
+R1015,B,retrieved,manual download (1-s2.0-S2215016125004492-main.pdf),10.1016/j.mex.2025.103605,Hybrid quantum-classical deep learning framework for balanced multiclass diabetic retinopathy classification
+R1017,B,retrieved,manual download (Hybrid_Quantum_Classical_Method_for_Automated_Labeling_and_Validation.pdf),10.1117/12.3053743,Hybrid quantum-classical solution for automated labeling and validation
+R1020,B,retrieved,https://arxiv.org/pdf/2504.11782,10.1109/tgrs.2025.3561951,HyperKING: Quantum-Classical Generative Adversarial Networks for Hyperspectral Image Restoration
+R1021,B,retrieved,https://arxiv.org/pdf/2503.01400,10.1007/978-3-031-97570-7_16,Hyperspectral Image Segmentation with a Machine Learning Model Trained Using Quantum Annealer
+R1033,B,not open access,,10.1109/igarss55030.2025.11243968,Informal Settlement Classification from Urban Images in Quantum Framework
+R1037,B,retrieved,manual download (JOIG-V13N1-123.pdf),10.18178/joig.13.1.123-129,Investigating Hybrid Quantum-Assisted Classical and Deep Learning Model for MRI Brain Tumor Classification
+R1043,B,retrieved,https://arxiv.org/pdf/2504.00793,10.1109/igarss55030.2025.11243470,LIGHT-CONE FEATURE SELECTION IN METHANE HYPERSPECTRAL IMAGES
+R1044,B,not open access,,10.1109/elexcom67950.2025.11451378,Lalasa Quantum Computing Method: A Unique Quantum Convolutional Neural Network Architecture
+R1048,B,not open access,,10.1109/icaiihi67124.2025.11403130,Leveraging Quantum Computing for Enhanced Medical Image Processing and Diagnostics
+R1051,B,not open access,,10.1007/s11307-025-01990-w,Leveraging Radiomics and Hybrid Quantum–Classical Convolutional Networks for Non-Invasive Detection of Microsatellite Instability in Colorectal Cancer
+R1053,B,not open access,,10.1109/tgrs.2025.3625080,Leveraging a Hybrid Quantum-Classical Framework for Subsurface Target Detection in Radar Sounding System: Challenges and Opportunities
+R1055,B,not open access,,10.1140/epjp/s13360-025-07148-5,MRI-based classification of lumbar spinal stenosis using a hybrid quantum and deep learning model
+R1062,B,not open access,,10.1007/s11042-025-20614-7,Meta-analysis of quantum convolutional neural networks for automated tuberculosis screening on chest x-rays
+R1079,B,not open access,,10.1142/s0218001424570131,Optimization-Enabled Shepard Convolutional Quantum Neural Network for Brain Tumor Detection Using MRI Image
+R1080,B,retrieved,manual download (Optimized_DenseNet121_and_Quantum_PennyLane_Fusion_for_Explainable_Skin_Disease_Recognition_and_Classification.pdf),10.1109/access.2025.3608217,Optimized DenseNet121 and Quantum PennyLane Fusion for Explainable Skin Disease Recognition and Classification
+R1081,B,retrieved,manual download (Optimized_Quantum_CNN_With_Improvised_iHow_Algorithm_for_MRI-Based_Dementia_Diagnosis.pdf),10.1109/access.2025.3598935,Optimized Quantum CNN With Improvised iHow Algorithm for MRI-Based Dementia Diagnosis
+R1082,B,retrieved,manual download (1-s2.0-S2666521225000687-main.pdf),10.1016/j.ibmed.2025.100264,Optimizing melanoma diagnosis: A hybrid deep learning and quantum computing approach for enhanced lesion classification
+R1084,B,not open access,,10.1117/12.3052526,Optimizing supervised quantum machine learning for pixel classification
+R1089,B,not open access,,10.1109/icccnp63914.2025.11233277,Performance Improvement in Video Processing using Quantum Computation
+R1092,B,retrieved,manual download (BPASTS_2025_73_5_4710.pdf),10.24425/bpasts.2025.154279,Potential of quantum machine learning for processing multispectral Earth observation data
+R1101,B,retrieved,https://www.researchsquare.com/article/rs-5480786/latest.pdf,10.1007/s11128-025-04955-8,QC-Net: a hybrid quantum-classical neural network model for medical image segmentation
+R1103,B,not open access,,10.1109/tgrs.2025.3604007,QCL-LNF: A Spatiotemporal Quantum CNN-LSTM Model for Long-Term NDVI Forecasting
+R1104,B,retrieved,manual download (1-s2.0-S1746809424012576-main.pdf),10.1016/j.bspc.2024.107199,QDCNN-DMN: A hybrid deep learning approach for brain tumor classification using MRI images
+R1112,B,not open access,,10.1109/tgrs.2025.3597636,QSCDNet: A Hybrid Quantum Spectral Change Detection Network for Hyperspectral Image Change Detection
+R1113,B,not open access,,10.1109/icmla66185.2025.00191,QSeg: Quantum - Classical Segmentation Model for Breast Cancer Images
+R1115,B,retrieved,https://doi.org/10.24874/pes07.03a.022,10.24874/pes07.03a.022,QUANTUM CONVOLUTIONAL NEURAL NETWORK FOR PANCREATIC CANCER IMAGE CLASSIFICATION
+R1117,B,retrieved,https://nvngu.in.ua/jdownloads/pdf/2025/5/05_2025_Kashtan.pdf,10.33271/nvngu/2025-5/112,QUANTUM MACHINE LEARNING FOR FUSION OF MULTICHANNEL OPTICAL SATELLITE IMAGES; [Квантове машинне навчання для злиття багатоканальних оптичних супутникових знімків]
+R1118,B,not open access,,10.1109/igarss55030.2025.11243912,QUANTUM MACHINE LEARNING WITH LIMITED DATA: A REMOTE SENSING PERSPECTIVE
+R1120,B,not open access,,10.1109/igarss55030.2025.11243029,QUANTUM-ASSISTED MANGROVE FOREST MAPPING ALGORITHM
+R1121,B,retrieved,manual download (e600a0c3e7e2bff38df9984911c16b8d.pdf),10.1109/icip55913.2025.11084595,QUANTUM-ENHANCED CANCER DETECTION FOR HISTOPATHOLOGIC IMAGES
+R1127,B,retrieved,manual download (Alzheimer s   Dementia - 2025 - Bhowmik - Quantum AI Based Enhanced Detection of Dementia.pdf),10.1002/alz70856_103249,Quantum AI Based Enhanced Detection of Dementia
+R1128,B,retrieved,https://public-pages-files-2025.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1648060/pdf,10.3389/fpsyt.2025.1648060,Quantum AI for psychiatric diagnosis: enhancing dementia classification with quantum machine learning
+R1134,B,retrieved,https://arxiv.org/pdf/2412.19843,10.1109/ijcnn64981.2025.11228312,Quantum Bayesian Networks for Machine Learning in Oil-Spill Detection
+R1136,B,not open access,,10.1109/ic366947.2025.11290174,Quantum Computing Based Automated Flood Detection: A Comparative Analysis of Sentinel-1 VV and VH Polarizations Using Hybrid Quantum Classical Neural Networks
+R1143,B,not open access,,10.59367/dyevtr46,Quantum Computing in Medical Imaging
+R1151,B,not open access,,10.1109/bigdata66926.2025.11401688,Quantum Convolutional Neural Networks in Injury Detection of 3D Computed Tomography Volumes
+R1154,B,retrieved,https://www.biotech-asia.org/pdf/vol22no3/BBRA_Vol_22_No_3_p_1215-1234.pdf,10.13005/bbra/3435,Quantum Enhanced Deep Learning Bio Inspired Model for Lung Tumors Detection and Severity Analysis in Clinical CT-DICOM Images
+R1155,B,retrieved,https://arxiv.org/pdf/2501.03360,10.1109/tgrs.2024.3517459,Quantum Feature-Empowered Deep Classification for Fast Mangrove Mapping
+R1157,B,not open access,,10.1109/qai63978.2025.00067,Quantum Fuzzy Edge Detection Algorithm: An Industrial Application
+R1166,B,"open access, download blocked",,10.62802/gcqz8h35,Quantum Machine Learning for Defect Detection and Quality Assurance in High-Throughput Manufacturing
+R1176,B,retrieved,earlier run,10.21275/sr25203105727,Quantum Neural Networks for Enhanced Crater and Boulder Detection Using Hyper Spectral Imaging
+R1177,B,retrieved,earlier run,10.53469/jrse.2025.07(06).07,Quantum Neural Networks for Enhanced Detection of Craters and Boulders Using Hyperspectral Imaging
+R1179,B,retrieved,manual download (computers-14-00529.pdf),10.3390/computers14120529,Quantum Neural Networks in Magnetic Resonance Imaging: Advancing Diagnostic Precision Through Emerging Computational Paradigms
+R1185,B,retrieved,earlier run,10.57233/ijsgs.v11i3.934,Quantum Support Vector Machine for Landmine Detection based on UAV Terahertz imaging system
+R1186,B,retrieved,earlier run,10.56532/mjsat.v5i3.523,Quantum Support Vector Machines for Early Detection of Neurodegenerative Disorders Using Multimodal Brain Imaging
+R1194,B,retrieved,earlier run,10.1038/s41598-025-14611-x,Quantum annealing feature selection on light-weight medical image datasets
+R1199,B,not open access,,10.1007/s42484-025-00324-x,Quantum convolution image processing by quantum wavelet transform for extraction of features
+R1202,B,retrieved,earlier run,10.1088/2632-2153/add1a9,Quantum generative learning for high-resolution medical image generation
+R1206,B,retrieved,manual download (Quantum_machine_learning_ensemble_for_su.pdf),10.11591/ijpeds.v16.i3.pp2112-2121,Quantum machine learning ensemble for surface crack detection
+R1207,B,retrieved,manual download (1-s2.0-S0963869524002275-main.pdf),10.1016/j.ndteint.2024.103262,Quantum machine learning for recognition of defects in ultrasonic imaging
+R1209,B,not open access,,10.1016/bs.adcom.2025.02.003,Quantum machine learning: Breaking classical boundaries for cancer identification in next-generation artificial intelligence
+R1211,B,retrieved,earlier run,10.1007/s42484-025-00336-7,Quantum neural networks in practice: a comparative study with classical models from standard data sets to industrial images
+R1217,B,not retrieved,downloaded PDF is empty/corrupt,10.1109/qai63978.2025.00009,Quantum-Assisted Correlation Clustering
+R1220,B,not open access,,10.1109/giest66547.2025.11387560,Quantum-Augmented MobileNet for Efficient Land Classification in Satellite Imagery
+R1224,B,retrieved,https://jeeemi.org/index.php/jeeemi/article/download/720/246,10.35882/jeeemi.v7i2.720,Quantum-Enhanced Brain Tumor Detection and Progression Prediction Using MRI Imaging
+R1227,B,not open access,,10.1109/cbase67452.2025.11335579,Quantum-Enhanced Deep Learning for Robust Nuclei Segmentation in Histopathological Images
+R1229,B,not open access,,10.1109/comsnets63942.2025.10885689,Quantum-Enhanced Machine Learning for Precision Breast Cancer Diagnosis
+R1232,B,not open access,,10.1109/lgrs.2025.3591445,Quantum-Enhanced Soil Nutrient Estimation Exploiting Hyperspectral Data With Quantum Fourier Transform
+R1233,B,not open access,,10.1109/lgrs.2025.3576677,Quantum-Enhanced Water Quality Monitoring: Exploiting ΦSat-2 Data With Quanvolution
+R1236,B,retrieved,manual download (Quantum-Optimized_Probabilistic_U-Net_With_Quantum_Entropy_Calibration_and_Active_Annotation_for_Reliable_Sparse-Labe.pdf),10.1109/access.2025.3639179,Quantum-Optimized Probabilistic U-Net With Quantum Entropy Calibration and Active Annotation for Reliable Sparse-Label MRI Brain Lesion Segmentations
+R1241,B,retrieved,http://www.aimspress.com/aimspress-data/bdia/2025/0/PDF/bdia-09-008.pdf,10.3934/bdia.2025008,Quantum-enhanced deep learning for severe weather prediction: a 10-qubit QCNN-LSTM for bow echo forecasting
+R1247,B,retrieved,https://arxiv.org/pdf/2407.17108,10.1109/tgrs.2025.3556335,Quanv4EO: Empowering Earth Observation by Means of Quanvolutional Neural Networks
+R1251,B,not open access,,10.1007/s11770-024-1101-z,Recognition and Classification of Concrete Surface Cracks with an Inception Quantum Convolutional Neural Network Algorithm
+R1258,B,not open access,,10.1109/icima64861.2025.11073876,"Rice Yield Prediction using Hybrid Quantum Deep Learning Framework: Comparison Study of using Optical Remote Sensing, UAV-based Multispectral Imagery, and Weather Data"
+R1259,B,retrieved,https://iopscience.iop.org/article/10.1088/2632-2153/ada86c/pdf,10.1088/2632-2153/ada86c,Satellite image classification with neural quantum kernels
+R1262,B,not open access,,10.1142/s0219467827500665,Secure IoT-Integrated Cloud-Based Medical Image Processing Using Optimized Stereoscopic Scalable Quantum CNN for Efficient Diagnosis
+R1266,B,retrieved,https://arxiv.org/pdf/2503.05009,,Seismic inversion using hybrid quantum neural networks
+R1269,B,not open access,,10.1109/icidca66325.2025.11280343,Severity Classification in Prostate Cancer using Exponential Revolution Optimization Algorithm Enabled Deep Quantum Neural Network
+R1271,B,retrieved,manual download (s42484-025-00288-y.pdf),10.1007/s42484-025-00288-y,Skin cancer image classification using hybrid quantum deep learning model with BiLSTM and MobileNetV2
+R1275,B,not open access,,10.1109/ingarss67683.2025.11583927,Spectral Clustering of Hyperspectral Images in Quantum Framework
+R1276,B,not open access,,10.1007/s11227-025-07800-y,Speech organ disease classification using bidirectional block self-adaptive attention mechanism enabled quantum convolutional neural network
+R1281,B,not open access,,10.1109/icicis66182.2025.11313113,Study of Brain Image Segmentation Techniques: Bridging Classical Methods and Quantum Innovations
+R1287,B,not open access,,10.4015/s1016237224500613,TFOPT-WEQN: OPTIMIZED WEIGHTED EUCLIDEAN LOSS-ENABLED QUANTUM CONVOLUTIONAL NEURAL NETWORK FOR BRAIN TUMOR DETECTION AND CLASSIFICATION
+R1288,B,retrieved,https://arxiv.org/pdf/2504.00530,10.1109/igarss55030.2025.11243597,TO CENTER OR NOT TO CENTER? HYPERSPECTRAL DATA VS. QUANTUM COVARIANCE MATRICES
+R1314,B,retrieved,https://arxiv.org/pdf/2506.10147,10.1142/s0219477525500324,"Unconditionally Secure, Wireless-Wired Ground–Satellite–Ground Communication Networks Utilizing Classical & Quantum Noise"
+R1322,B,not open access,,,1323-UR Evaluating Quantum Machine Learning for Civil and Environmental Applications
+R1327,B,retrieved,manual download (mathematics-14-02865.pdf),10.3390/math14162865,A Comparative Performance Evaluation of Classical and Quantum-Based Deep Learning Models in the Classification of Breast Cancer Histopathological Images
+R1331,B,retrieved,https://www.nature.com/articles/s41598-026-40127-z_reference.pdf,10.1038/s41598-026-40127-z,A Flexible Hybrid Quantum-classical Training Framework of Organ-at-Risk and Tumor Segmentation Models for Radiation Therapy Planning
+R1332,B,retrieved,manual download (computation-14-00265.pdf),10.3390/computation14110265,A FourierKAN-Enhanced GraphSAGE Model with a Linear Compressed Variational Quantum Circuit for Residual Correction in Brain Tumor Segmentation
+R1334,B,retrieved,https://doi.org/10.24874/pes08.02a.014,10.24874/pes08.02a.014,A HYBRID QUANTUM–CLASSICAL LEARNING FOR FINE-GRAINED POST-DISASTER BUILDING DETECTION REMOTE SENSING IMAGERY
+R1335,B,not open access,,10.1109/ichi69079.2026.00073,A Hybrid Classical-Quantum Machine Learning Framework for Tumor Mutation Classification: A Comprehensive Study of Quantum Optimizers in Medical Image Analysis
+R1338,B,retrieved,https://www.comdem.org/index.php/comdem/article/download/18832/12878,10.1922/comdem.v3i6s.18832,A Hybrid QAOA-Based Feature-Selection Framework with Support Vector Machine for Binary Brain Tumor Detection from MRI Images: Quantum Approximate Optimization Algorithm-Driven Feature Selection and Classical SVM Classification for Brain MRI Analysis
+R1342,B,not open access,,10.1109/ecmi68341.2026.11602882,A Hybrid Quantum Machine Learning Framework for Anomalies Detection in Hyperspectral Images using Variational Quantum Circuits
+R1344,B,retrieved,manual download (remotesensing-18-03433.pdf),10.3390/rs18193433,A Hybrid Quantum Optimization Framework for Oil Spill Detection Using Marine Radar
+R1348,B,retrieved,manual download (quantumrep-08-00046-v2.pdf),10.3390/quantum8020046,A Hybrid Quantum-Classical Framework for Saliency-Aware Medical Image Encoding
+R1352,B,retrieved,https://rjwave.org/ijedr/papers/IJEDR2603213.pdf,10.56975/ijedr.v14i3.308456,A Hybrid QuantumClassical Framework for Edge Detection in HighDimensional Whole Slide Images
+R1365,B,not open access,,,A QUANTUM FEDERATED LEARNING FRAMEWORK FOR PRIVACY PRESERVING BRAIN TUMOR CLASSIFICATION ACROSS DISTRIBUTED MEDICAL CENTERS
+R1369,B,not open access,,10.1109/impact68503.2026.11468335,A Quantum Machine Learning Inspired U-Net (QisNet) for Retinal Image Segmentation
+R1371,B,retrieved,https://jidmis.org/index.php/jidmis/article/download/5288/2281,10.17762/jidmis.v3.5288,A Quantum-Enhanced Geospatial Data Processing Framework Integrating Cluster-Visualized Quantum Computing and Hybrid Deep Learning for Satellite Image Analysis
+R1374,B,not open access,,10.5281/zenodo.18345159,"A Scalable Hybrid Quantum-Classical CNN Architecture for High-Performance, Efficient Large-Scale Image Recognition"
+R1375,B,retrieved,manual download (technologies-14-00361.pdf),10.3390/technologies14060361,A Simulation-Based Hybrid Quantum-Classical Channel Attention Network for Reliable Aircraft Skin Defect Recognition
+R1386,B,not open access,,10.1007/s00521-026-12129-5,A hybrid deep learning framework for automated lung nodule detection and classification using CADU-Net + + and transformer-based 3D dual-path network
+R1387,B,retrieved,https://www.nature.com/articles/s41598-026-58823-1_reference.pdf,10.1038/s41598-026-58823-1,A hybrid quantum-classical framework for MRI-based deep brain tumor segmentation and classification
+R1390,B,retrieved,manual download (s41598-025-31122-x.pdf),10.1038/s41598-025-31122-x,A hybrid quantum–classical convolutional neural network with a quantum attention mechanism for skin cancer
+R1394,B,retrieved,manual download (1-s2.0-S0169260726001276-main.pdf),10.1016/j.cmpb.2026.109362,A novel qVGG-4 model for optimizing a parameterized quantum circuit in a quantum-IoT-based brain tumor detection and monitoring system
+R1401,B,retrieved,manual download (1-s2.0-S0924271625004265-main.pdf),10.1016/j.isprsjprs.2025.10.038,A speckle noise filtering method based on quantum–classical feature fusion neural networks with Monte Carlo Tree Search
+R1408,B,retrieved,manual download (2.pdf),10.5281/zenodo.24423363,AI-BASED CONCRETE SURFACE POROSITY AND DEFECT DETECTION USING QUANTUM DEEP LEARNING IMAGE ANALYSIS AND ARDUINO UNO
+R1415,B,retrieved,https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.1904876/pdf,10.3389/fnins.2026.1904876,Alzheimer's detection using quanvolutional neural networks with federated training
+R1418,B,retrieved,https://arxiv.org/pdf/2504.10542,10.1007/978-3-032-13883-5_5,An Efficient Quantum Classifier Based on Hamiltonian Representations
+R1428,B,not open access,,10.1142/s0218001425510267,An Optimized CaraNet–Reflection-Equivariant Quantum Neural Framework with Gradient Domain-Guided Filtering and Emperor Penguin Optimization for Diabetic Retinopathy Detection
+R1433,B,retrieved,https://www.nature.com/articles/s41598-026-64291-4_reference.pdf,10.1038/s41598-026-64291-4,An efficient hybrid quantum machine learning framework for Alzheimer classification
+R1435,B,retrieved,https://arxiv.org/pdf/2601.18710 (re-downloaded: first file came from a mistyped arXiv id),,Analyzing Images of Blood Cells with Quantum Machine Learning Methods: Equilibrium Propagation and Variational Quantum Circuits to Detect Acute Myeloid Leukemia
+R1436,B,not open access,,10.1007/978-3-032-31119-1_39,Anomaly Detection in Manufacturing Using Classical and Quantum AI
+R1441,B,not open access,,10.1109/qcnc69040.2026.00174,Applied Quantum Machine Learning on PCB Multi-Class Defect Detection
+R1448,B,retrieved,https://arxiv.org/pdf/2602.18642,10.1007/978-3-032-29918-5_2,Auto Quantum Machine Learning for Multisource Classification
+R1457,B,not open access,,10.1080/00207454.2026.2683880,Bobcat-optimized hybrid quantum-classical spike-driven network for MRI-based Alzheimer’s stage prediction
+R1458,B,not open access,,10.1142/s0219467827500951,Bone Cancer Detection in X-Ray Images Using Latent Equivariant Quantum Convolutional Networks with Atomic Orbital Search Optimization
+R1462,B,not open access,,10.1109/ic-icns68863.2026.11537847,Brain Tumor Classification using Hybrid QCNN with ResNet
+R1466,B,not open access,,10.1142/s0219467828500246,Brain Tumor Detection in MRI Images Using Fast Quantum-Graph Diffusion Convolutional Neural Network with Dollmaker Optimization Algorithm
+R1469,B,retrieved,manual download (1-s2.0-S105120042600638X-main.pdf),10.1016/j.dsp.2026.106520,Brain magnetic resonance imaging classification with a hybrid quantum-classical neural network
+R1473,B,not open access,,10.1007/978-981-96-8750-3_43,CNN with NEQR Encoding for Quantum-Classical Hybrid Image Compression
+R1479,B,not open access,,10.1080/19479832.2026.2613394,Change map of flood detection using attention mechanism assisted quantum convolutional neural network utilising SAR and optical images
+R1480,B,not open access,,10.1007/s10853-026-13981-5,Chemical-state-resolved defect chemistry and quantum-predicted bandgaps in doped ZnO thin films
+R1481,B,not open access,,10.1109/icesst69086.2026.11582901,Classical and Quantum Algorithmic Approaches for Glioblastoma MRI Image Analysis
+R1485,B,retrieved,https://www.nature.com/articles/s41598-026-77383-y_reference.pdf,10.1038/s41598-026-77383-y,Classifying morphologically unidentifiable leukemia blast cells using quantum neural networks and ResNeXt
+R1495,B,not open access,,10.2174/0126662558493573261029103041,Crack Detection and Categorization in Composite Structures using Modified Dilated Convolutional Network Deeplabv3+ with Enhanced Spiking Quantum Neural Network
+R1513,B,not open access,,10.1109/icsist70215.2026.11706252,EQAM-LCDF: A Quantum Entanglement-Driven Multi-Modal Deep Learning Framework with Swarm Intelligence Optimization for Histopathological Lung Cancer Detection
+R1514,B,retrieved,manual download (Early-Stage_Multimodal_Lung_Cancer_Detection_Using_Attention-Based_Feature_Fusion.pdf),10.1109/access.2026.3675286,Early-Stage Multimodal Lung Cancer Detection Using Attention-Based Feature Fusion
+R1516,B,not open access,,10.1007/s44174-025-00503-1,Effective Diagnosis of Lung Cancer Using Pyramid Quantum Convolutional Neural Network with Migrating Walrus Algorithm on CT Scan Images
+R1519,B,retrieved,https://propulsiontechjournal.com/index.php/journal/article/download/10930/6392 (third pass),,Efficient Brain Tumor Segmentation and Classification Using a Hybrid Qcq-Cnn Model with Quantum Neural Networks
+R1521,B,retrieved,manual download (s42484-026-00468-4.pdf),10.1007/s42484-026-00468-4,Efficient hybrid quantum-classical neural networks generation for crop yield prediction using sequential satellite images
+R1527,B,not open access,,10.1007/s11265-025-01973-8,Enhanced Brain Tumor Segmentation and Classification Based on Quantum-Classical Attention-Guided Hybrid Framework with Zebra Optimization Algorithm
+R1535,B,retrieved,https://arxiv.org/pdf/2512.20448,10.1109/tgrs.2026.3661445,Enriching Earth Observation Labeled Data With Quantum Conditioned Diffusion Models
+R1536,B,retrieved,manual download (1-s2.0-S1746809425014351-main.pdf),10.1016/j.bspc.2025.108924,Ensemble quantum deep learning for segmentation and classification of central nervous system demyelinating diseases
+R1544,B,retrieved,https://arxiv.org/pdf/2609.24666,,Experimental evidence of generalization in quantum machine learning in small-data regime
+R1547,B,not open access,,,Exploring Explainability in Quantum Machine Learning via Parameter-Shift Saliency
+R1554,B,retrieved,manual download (ai-07-00415.pdf),10.3390/ai7100415,FedQDFU: Non-IID Federated Quantum Learning for Diabetic Foot Ulcer Classification from Deep Image Features
+R1560,B,retrieved,manual download (1-s2.0-S2352914826000146-main.pdf),10.1016/j.imu.2026.101744,Fundus imaging based quantum computing: Grading of severity of vision threatening diabetic retinopathy
+R1564,B,not open access,,10.1109/ecis69634.2026.11604456,Generalization Behavior of Variational Quantum Heads in Extreme Low-Label Multispectral Classification
+R1569,B,"open access, download blocked",,10.2298/csis251029015c,HAQCCN: A Hybrid Quantum–Classical Convolutional Network with Asymmetric Kernels for Remote Sensing Image Classification
+R1570,B,retrieved,https://arxiv.org/pdf/2605.31068,,HQ-JEPA: Hybrid Quantum Joint-Embedding Predictive Architecture for Cross-Modal Remote Sensing Representation Learning
+R1571,B,retrieved,https://arxiv.org/pdf/2604.27206,10.1109/igarss60577.2026.11730393,HQ-UNet: A Hybrid Quantum-Classical U-Net with a Quantum Bottleneck for Remote Sensing Image Segmentation
+R1573,B,retrieved,manual download (HQDL_A_Hybrid_QuantumDeep_Learning_Framework_for_Real-Time_Fire_Detection_Using_UAV_Remote_Sensing.pdf),10.1109/jstars.2026.3712753,HQDL: A Hybrid Quantum-Deep Learning Framework for Real-Time Fire Detection Using UAV Remote Sensing
+R1574,B,retrieved,https://arxiv.org/pdf/2604.06715,,HQF-Net: A Hybrid Quantum-Classical Multi-Scale Fusion Network for Remote Sensing Image Segmentation
+R1579,B,retrieved,https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1887124/pdf,10.3389/frai.2026.1887124,Hamiltonian-encoded quantum feature maps augment classical CNNs for pulmonary tuberculosis detection
+R1585,B,retrieved,https://arxiv.org/pdf/2603.16973,10.32604/cmes.2026.082712,Hybrid Classical-Quantum Transfer Learning with Noisy Quantum Circuits
+R1587,B,retrieved,https://arxiv.org/pdf/2608.00069,,Hybrid Quantum CNN for Cross-Sensor Spaceborne Volcanic Thermal Activity Recognition Worldwide
+R1589,B,not open access,,10.1007/s11220-026-00849-w,Hybrid Quantum Channel-Attention Network for Oral Cancer Detection using Multi-modal Data in Heterogeneous IoT Environment
+R1597,B,not open access,,10.1109/cmss69636.2026.11689558,Hybrid Quantum and CNN Framework for 3D Brain Tumor Segmentation
+R1600,B,not open access,,10.1109/iciss67859.2026.11453740,Hybrid Quantum-Attention Fusion Network for Stroke Lesion Segmentation and Explainable Prognosis Using CT-MRI Integration
+R1601,B,retrieved,manual download (Conference-preprint.pdf),10.13140/rg.2.2.15126.72002,Hybrid Quantum-Classical Approaches for Multi-Modal Brain Tumor Segmentation
+R1603,B,retrieved,manual download (Hybrid_Quantum-Classical_Convolutional_Neural_Network_With_Attention-Based_Feature_Fusion_for_Remote_Sensing_Image_Cl.pdf),10.1109/jstars.2026.3716373,Hybrid Quantum-Classical Convolutional Neural Network With Attention-Based Feature Fusion for Remote Sensing Image Classification
+R1608,B,retrieved,manual download (3803437.3807521.pdf),10.1145/3803437.3807521,"Hybrid Quantum-Classical Image Classification: Installation, Evaluation and Software Engineering Lessons"
+R1610,B,retrieved,manual download (5-CRD3725.pdf),10.5281/zenodo.23393430,Hybrid Quantum-Classical Model for Multi-Class Brain Tumor MRI Classification
+R1612,B,not open access,,10.1134/s1995080225614614,Hybrid Quantum-Classical Neural Networks for Analyzing Magnetic Tile Images for Defects
+R1616,B,retrieved,earlier run,,Hybrid Quantum-Classical Spatiotemporal Forecasting for 3D Cloud Fields
+R1617,B,retrieved,manual download (Hybrid_Quantum-Classical_UNet_for_Image_Segmentation_Breaking_the_Parameter_Scaling_Barrier.pdf),10.1109/access.2026.3669206,Hybrid Quantum-Classical UNet for Image Segmentation: Breaking the Parameter Scaling Barrier
+R1618,B,retrieved,earlier run,10.51483/ijaiml.6.2s.2026.127-133,Hybrid Quantum-Classical Variational Algorithms for High-Dimensional Feature Selection
+R1620,B,not open access,,10.1109/iciscn67954.2026.11566322,Hybrid Quantum-Federated DL Framework with Explainable AI for Brain Tumor Analysis
+R1624,B,not open access,,10.1109/icears67481.2026.11416719,Hybrid Quantum-Optimized Feature Fusion Architecture for Flood Scene Classification
+R1626,B,retrieved,earlier run,10.3390/engproc2026150096,Hybrid Quantum–Classical AI for Industrial Defect Classification in Welding Images †
+R1630,B,not open access,,10.1007/978-3-032-26905-8_29,Hybrid Quantum–Classical Learning for Oral Cancer Image Classification
+R1631,B,not open access,,10.1109/icoin68469.2026.11480570,Hybrid Variational Quantum Circuit for Satellite Image Classification
+R1636,B,retrieved,manual download (1-s2.0-S1110016826002528-main.pdf),10.1016/j.aej.2026.04.034,Hybrid quantum transfer learning for supervised UAV aerial image classification
+R1643,B,not open access,,10.1007/s41324-026-00687-8,Hybrid quantum–classical convolutional neural network for multitemporal urban sprawl analysis using remote sensing data
+R1644,B,not open access,,10.1080/01431161.2026.2729422,Hybrid quantum–classical framework for hyperspectral image classification: QAOA optimized band selection with spatial spectral 3D convolutional networks
+R1645,B,retrieved,manual download (s10791-026-10165-2.pdf),10.1007/s10791-026-10165-2,Hybrid quantum–classical learning for MRI-based brain tumour diagnosis
+R1648,B,retrieved,earlier run,10.1109/tgrs.2026.3691164,Hyperspectral Anomaly Detection Using Einstein Fuzzy Computing and Quantum Neural Network
+R1654,B,retrieved,manual download (Image_Fusion_With_Quantum_Processing_for_Scene_Classification_Using_the_BigEarthNet_Dataset.pdf),10.1109/access.2026.3698715,Image Fusion With Quantum Processing for Scene Classification Using the BigEarthNet Dataset
+R1658,B,"open access, download blocked",,10.3233/jifs-233633,Implementation of a quantum machine learning model for the categorization and analysis of COVID-19 cases
+R1675,B,retrieved,earlier run,10.1109/jstars.2026.3727251,Large-Scale Quantum Kernels for Hyperspectral Data Classification
+R1682,B,not open access,,10.1109/icirca69024.2026.11570572,Longitudinal Brain Tumor Segmentation and Progression Prediction using Equivariant Quantum Neural Network with Sharpbelly Fish Optimization
+R1687,B,retrieved,earlier run,10.22266/ijies2026.1130.84,"MQDA-Net: A Quantum-enhanced Dual-branch Framework for Unified Brain Tumor Segmentation, Classification and Structured Radiology Report Generation"
+R1698,B,retrieved,earlier run,10.3837/tiis.2026.05.020,MobileNetV2 Attention Quantum Network (MAQNet): An Efficient Hybrid Quantum– Classical Model for Brain Tumor Classification
+R1703,B,not open access,,10.1007/978-981-96-7991-1_40,Multi-scale Feature Fusion Semantic Segmentation Network-Based Enhanced Image Segmentation for Analysis of Medical Images
+R1705,B,retrieved,earlier run,10.1007/s42484-026-00415-3,Multitask learning for earth observation data classification with hybrid quantum network
+R1712,B,not open access,,10.1109/tqcebt67648.2026.11681238,Novel Approaches of Quantum Computing Based Artificial Intelligence Models in Medical Image Analysis
+R1727,B,retrieved,earlier run,10.1109/jstars.2026.3723685,Parameterized Quantum Circuits as Feature Maps: Representation Quality and Readout Effects in Multispectral Land-Cover Classification
+R1732,B,retrieved,earlier run,10.62311/nesx/rp2ag-30082026,"Photonic Neuromorphic Quantum Intelligence for Real-Time Multimodal Fusion across 6G, Robotics, Biomedicine, Earth Observation and Industry 5.0"
+R1734,B,not open access,,10.1109/tgrs.2026.3723398,Potential Energy-Constrained Quantum Hybrid Attention Network for Hyperspectral Anomaly Detection
+R1737,B,retrieved,earlier run,10.1007/s42484-026-00382-9,"Practical insights on the effect of different encodings, ansätze and measurements in quantum and hybrid convolutional neural networks"
+R1743,B,not open access,,10.1109/conit69683.2026.11621561,Q-BacilliNet: A Hybrid Quantum Convolutional Neural Network for Automated Tuberculosis Bacilli Detection
+R1746,B,not open access,,10.1109/nqcomp68334.2026.11497787,Q-EMS: A Hybrid Quantum-AI-IoT Framework for Smart Electronics Manufacturing Systems
+R1748,B,not open access,,10.1109/jbhi.2026.3744247,Q-LCAN: Anatomy-Constrained Quantum-Agentic Systems for MRI-Derived Structural Surgical Digital Twins in Uterine Adenomyosis
+R1757,B,retrieved,manual download (entropy-28-01229-v2.pdf),10.3390/e28111229,QED-UNet: Efficient Channel Attention and Decaying Warm Restart Cosine Annealing-Enhanced Quantum-Assisted UNet
+R1759,B,not open access,,10.1109/migars72065.2026.11689238,QEvo-Swin: A Quantum Enhanced Evolutionary Based Swin Transformer for Change Detection in Hyperspectral Images
+R1761,B,retrieved,https://arxiv.org/pdf/2607.14160 (re-downloaded: first file came from a mistyped arXiv id),,QFireNet: A Quantum-Enhanced U-Net for Wildfire Segmentation from Sentinel-2 Imagery
+R1767,B,retrieved,manual download (s10586-026-06116-7.pdf),10.1007/s10586-026-06116-7,QML: quantum machine learning and vanilla GAN-based classification of dental caries using bitewing radiographs
+R1773,B,retrieved,manual download (BDCC-10-00012.pdf),10.3390/bdcc10010012,QU-Net: Quantum-Enhanced U-Net for Self Supervised Embedding and Classification of Skin Cancer Images
+R1789,B,retrieved,earlier run,10.1088/2058-9565/ae24a8,QuFeX: quantum feature extraction module for hybrid quantum-classical deep neural networks
+R1795,B,not open access,,10.1109/m2garss67833.2026.11582033,Quantum Annealing Based Satellite Image Denoising: Initial Results
+R1803,B,retrieved,earlier run,10.5194/isprs-archives-xlviii-4-w19-2025-29-2026,Quantum Computing for Precision Agriculture in Challenging Environments: A Case Study from Northern Morocco
+R1808,B,retrieved,manual download (Quantum_Convolutional_Neural_Network_for.pdf),10.1007/978-981-95-4398-4_15,Quantum Convolutional Neural Network for Image Retrieval
+R1814,B,retrieved,earlier run,10.69968//ijisem.2026v5i2185-192,Quantum Enhanced Image Analysis on IBM Hardware In NISQ-Era
+R1815,B,retrieved,https://arxiv.org/pdf/2605.15370 (re-downloaded: first file came from a mistyped arXiv id),,Quantum Feature Pyramid Gating for Seismic Image Segmentation
+R1823,B,not open access,,10.3778/j.issn.1002-8331.2501-0411,Quantum Image Recognition for Defect Detection in Logistics Packaging; [面向物流包装缺陷检测的量子图像识别研究]
+R1824,B,not open access,,10.1109/icoecit68303.2026.11497013,Quantum Inception-ResNet with Hybrid angle Amplitude Encoding with Parity ReadoutPairs for Diabetic Retinopathy and Liver Disease Classification and Segmentation
+R1826,B,not open access,,10.1007/s11831-026-10562-2,Quantum Kernel Layered Inception ResNet-Based Optimization Techniques for Early Detection of Diabetic Retinopathy and Liver Disease
+R1827,B,not open access,,10.1007/978-3-032-17625-7_5,Quantum Kernel Methods for Brain Aneurysm Risk Classification
+R1830,B,retrieved,manual download (1-s2.0-S2215098626001126-main.pdf),10.1016/j.jestch.2026.102386,Quantum Kernelized DeepVision: A robust 3D U-Net framework for early detection of Primary Hyperoxaluria Type 1 in renal MRI
+R1860,B,retrieved,manual download (Quantum Reasoner Agents for Adaptive Medical Imaging with Hybrid Agentic Quantum Machine Learning Framework.pdf),10.64820/aepjcser.31.48.55.62026,Quantum Reasoner Agents for Adaptive Medical Imaging with Hybrid Agentic Quantum Machine Learning Framework
+R1864,B,retrieved,earlier run,10.2478/ijssis-2026-0063,Quantum U-Net with Uncertainty Quantification for Brain Tumor Segmentation: A Hybrid Quantum-Classical Approach
+R1865,B,retrieved,manual download (3788149.3788211.pdf),10.1145/3788149.3788211,Quantum U-Net: A Hybrid Quantum-Classical Approach for Enhanced Brain Tumor Segmentation
+R1869,B,not open access,,,Quantum annealing feature selection on light-weight medical image datasets: A comprehensive study
+R1877,B,retrieved,earlier run,10.1016/j.radphyschem.2025.113545,Quantum convolutional neural network for MRI brain tumor analysis: Binary and multiclass classification using a four-qubit architecture
+R1878,B,retrieved,manual download (qip_paper.pdf),10.1007/s11128-026-05134-z,Quantum convolutional neural network for slum classification using sentinel-2 imagery
+R1879,B,retrieved,manual download (1-s2.0-S0952197625032269-main.pdf),10.1016/j.engappai.2025.113195,Quantum convolutional neural network-based hybrid network for remote sensing image classification
+R1893,B,not open access,,10.1007/s11128-026-05113-4,Quantum neural networks for casting defect detection: a hybrid intelligence framework for smart manufacturing
+R1899,B,not open access,,10.1109/nelex69209.2026.11590598,Quantum-Assisted Severity Classification of Pulmonary Fibrosis from Segmented CT Images Using a Mathematical Fibrosis Score and Variational Quantum Classifier
+R1902,B,not open access,,10.1007/978-3-031-93694-4_32,Quantum-Circuit Inspired Hybrid QCNN for UAV Based Crop Classification
+R1917,B,not open access,,10.1109/nqcomp68334.2026.11497698,Quantum-Enhanced ResNet for Unified Detection of Heterogeneous Cancers
+R1918,B,not open access,,10.1109/icici68773.2026.11581007,Quantum-Enhanced VQ-VAE for Efficient Medical Image Compression
+R1919,B,retrieved,earlier run,10.1109/dcas69364.2026.11544239,Quantum-Enhanced Vision Transformer for Flood Detection Using Remote Sensing Imagery
+R1920,B,retrieved,earlier run,,Quantum-Grassmann-Plucker Token Mixing for Deep Learning-Based Post-Disaster Damage Assessment
+R1929,B,retrieved,https://public-pages-files-2025.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1753820/pdf,10.3389/fdgth.2026.1753820,Quantum-SpinalNet: a hybrid deep learning approach for mammographic breast cancer detection
+R1935,B,retrieved,https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1872978/pdf,10.3389/frai.2026.1872978,Quantum-enhanced deep learning models for automated defect detection in materials
+R1936,B,retrieved,https://arxiv.org/pdf/2602.18350 (re-downloaded: first file came from a mistyped arXiv id),,Quantum-enhanced satellite image classification
+R1946,B,retrieved,manual download (A_Unified_Framework_for_Hypercomplex_Quantum_ML.pdf),10.5281/zenodo.18930380,Quaternion Quantum Neural Networks: A Unified Framework for Hypercomplex Quantum Machine Learning
+R1948,B,retrieved,manual download (QueenNet_Quantum-Enhanced_Neural_Network_for_Hyperspectral_Image_Classification.pdf),10.1109/jstars.2026.3677227,QueenNet: Quantum-Enhanced Neural Network for Hyperspectral Image Classification
+R1949,B,not open access,,10.1109/mgrs.2025.3596291,"Quo Vadis, Quantum Machine Learning?: Quantum kernel methods meet Earth observation"
+R1950,B,retrieved,https://ijcseonline.org/index.php/j/article/download/7509/7367,10.26438/ijcse.v14i8.7509,ROI-Aware Quantum Autoencoder Framework for Efficient Medical Image Compression
+R1954,B,not open access,,10.1117/1.jei.35.2.023010,Research on fine segmentation method of hyperspectral remote sensing canopy images based on quantum-enhanced U-Net
+R1955,B,retrieved,https://cspub-ijcisim.org/index.php/ijcisim/article/download/2365/1744,10.70917/ijcisim-2026-2365,Research on the Application of Quantum Convolutional Neural Network in the Rapid Classification and Detection of Food Appearance Defects
+R1961,B,retrieved,earlier run,10.3389/frai.2026.1794495,Rheumatoid arthritis classification using hybrid pretrained quantum convolutional neural network
+R1966,B,retrieved,earlier run,,SAR and InSAR Change Detection with Quantum Generative Models
+R1970,B,not open access,,10.1109/gtsd70918.2026.11722339,SatQuan: A Lightweight Hybrid Quantum-Classical Architecture for High-Efficiency Satellite Image Classification
+R1976,B,retrieved,manual download (1-s2.0-S0262885626002477-main.pdf),10.1016/j.imavis.2026.106140,SentriShield-VQ: An explainable variational quantum adversarial defense framework with interpretable attribution for secure computer vision under multi-vector attacks
+R1981,B,retrieved,earlier run,,Superpixel-Based QUBO for Scalable Quantum-Enhanced Medical Image Segmentation
+R1992,B,retrieved,earlier run,,Toward Near-Real-Time Marine Oil Spill Detection in SAR Imagery using Quantum-Assisted SVM
+R1999,B,not open access,,10.1007/978-3-032-26352-0_32,Towards Stable and Diverse Generative Models with Dual Hybrid Quantum Generative Adversarial Network
+R2000,B,not open access,,10.1088/1402-4896/ae5768,Towards efficient semiconductor fault diagnosis: integrating classical and quantum convolutional neural networks on wafer maps
+R2002,B,retrieved,earlier run,,Transcending Classical Neural Network Boundaries: A Quantum-Classical Synergistic Paradigm for Seismic Data Processing
+R2004,B,not open access,,,Transverse-Field Quantum Annealing with Sparsified Ising-Penalized QUBO for Max-Relevance Min-Redundancy Feature Selection on NISQ-Era Biomedical Image Datasets
+R2006,B,retrieved,https://arxiv.org/pdf/2603.25384,10.1109/tip.2026.3673957,Underdetermined Blind Source Separation via Weighted Simplex Shrinkage Regularization and Quantum Deep Image Prior
+R2008,B,retrieved,https://www.nepjol.info/index.php/BIBECHANA/article/download/92717/75678,10.3126/bibechana.v23i3.92717,Unet based hybrid quantum-classical generative adversarial network for medical image denoising
+R2011,B,retrieved,manual download (052_2026_1445_V36.pdf),10.6180/jase.202701_36.052,Using an Inspired Quantum-Classical Sequential Neural Network to Segment Liver Tumor Images Accurately
+R2020,B,retrieved,https://arxiv.org/pdf/2608.00072,,Volcanic Clouds Detection through QCNN and Geostationary Satellite Multispectral Imagery
+R2026,B,retrieved,https://arxiv.org/pdf/2605.16404,10.1007/978-981-92-2014-4_38,Hybrid Quantum-MambaVision: A Quantum-Enhanced State Space Model for Calibrated Mixed-Type Wafer Defect Detection
+R2029,B,retrieved,https://arxiv.org/pdf/2604.11817,10.1007/978-3-032-31441-3_1,QMC-Net: Data-Aware Quantum Representations for Remote Sensing Image Classification
+R2034,B,not open access,,10.1007/978-981-92-2868-3_23,Single-Qubit Multi-data Encoding for Efficient Quantum Convolution in Image Recognition
+R2036,B,retrieved,manual download (1-s2.0-S0167739X26004905-main.pdf),10.1016/j.future.2026.108856,U-ResNet-QNN: Interpretable quantum neural networks-based U-Net segmentation for thermogram breast cancer diagnosis

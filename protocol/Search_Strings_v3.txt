@@ -1,0 +1,45 @@
+SEARCH STRINGS - Systematic review: deep learning (classical, quantum and hybrid) for seismic fault
+detection and segmentation, January 2023 to the search date
+Version 3, 23 November 2026. STRAND A below; STRAND B follows at the end. Run each string exactly as written; record the date and the number of records.
+
+=====================================================================
+1) SCOPUS  (Advanced document search; paste everything below as one query)
+=====================================================================
+TITLE-ABS-KEY ( seismic AND ( "fault detection" OR "fault segmentation" OR "fault identification" OR "fault interpretation" OR "fault recognition" OR "fault extraction" OR "fault mapping" OR "fault picking" OR "fault prediction" OR "fault imag*" OR "fault probabilit*" ) AND ( "deep learning" OR "neural network*" OR convolutional OR CNN OR "U-Net" OR UNet OR transformer* OR "attention" OR "machine learning" OR quantum ) ) AND PUBYEAR > 2022 AND ( LIMIT-TO ( DOCTYPE , "ar" ) OR LIMIT-TO ( DOCTYPE , "cp" ) ) AND ( LIMIT-TO ( LANGUAGE , "English" ) )
+
+Export (later, after we check the count): all results -> CSV -> tick "Citation information",
+"Bibliographical information" and "Abstract & keywords".
+
+=====================================================================
+2) WEB OF SCIENCE Core Collection  (Advanced Search)
+=====================================================================
+TS=(seismic AND ("fault detection" OR "fault segmentation" OR "fault identification" OR "fault interpretation" OR "fault recognition" OR "fault extraction" OR "fault mapping" OR "fault picking" OR "fault prediction" OR "fault imag*" OR "fault probabilit*") AND ("deep learning" OR "neural network*" OR convolutional OR CNN OR "U-Net" OR UNet OR transformer* OR attention OR "machine learning" OR quantum)) AND PY=(2023-2026)
+
+Then refine: Document Types: Article, Proceeding Paper; Languages: English.
+Export (later): Excel -> Record Content: "Full Record".
+
+=====================================================================
+3) IEEE XPLORE  (Advanced Search -> Command Search)
+=====================================================================
+("All Metadata":seismic) AND ("All Metadata":"fault detection" OR "All Metadata":"fault segmentation" OR "All Metadata":"fault identification" OR "All Metadata":"fault interpretation" OR "All Metadata":"fault recognition") AND ("All Metadata":"deep learning" OR "All Metadata":"neural network" OR "All Metadata":convolutional OR "All Metadata":"U-Net" OR "All Metadata":transformer OR "All Metadata":quantum)
+
+Filter: Year 2023-2026; Journals and Conferences. Export (later): CSV.
+
+=====================================================================
+4) arXiv  (run by Reviewer 1; preprints recorded and reported separately)
+=====================================================================
+abs:seismic AND abs:fault AND (abs:"deep learning" OR abs:"neural network" OR abs:convolutional OR abs:transformer OR abs:quantum), submitted 2023-01-01 to the search date.
+
+
+#####################################################################
+STRAND B - quantum and hybrid quantum-classical methods for imaging, all domains, 2023 onwards
+#####################################################################
+SCOPUS:
+TITLE-ABS-KEY ( ( "quantum machine learning" OR "quantum neural network*" OR "variational quantum" OR "parameterized quantum circuit*" OR "parametrized quantum circuit*" OR "quantum convolutional" OR quanvolution* OR "hybrid quantum" OR "quantum-classical" OR "classical-quantum" OR "quantum annealing" OR "quantum kernel*" OR "quantum transfer learning" ) AND ( "image classification" OR "image segmentation" OR "semantic segmentation" OR "medical imag*" OR "remote sensing" OR "earth observation" OR satellite OR hyperspectral OR "land cover" OR seismic OR "defect detection" OR "defect classification" OR "visual inspection" OR "crack detection" OR MRI OR "X-ray" OR histopatholog* OR "brain tumor*" OR "brain tumour*" ) ) AND PUBYEAR > 2022 AND ( LIMIT-TO ( DOCTYPE , "ar" ) OR LIMIT-TO ( DOCTYPE , "cp" ) ) AND ( LIMIT-TO ( LANGUAGE , "English" ) )
+
+WEB OF SCIENCE:
+TS=(("quantum machine learning" OR "quantum neural network*" OR "variational quantum" OR "parameterized quantum circuit*" OR "parametrized quantum circuit*" OR "quantum convolutional" OR quanvolution* OR "hybrid quantum" OR "quantum-classical" OR "classical-quantum" OR "quantum annealing" OR "quantum kernel*" OR "quantum transfer learning") AND ("image classification" OR "image segmentation" OR "semantic segmentation" OR "medical imag*" OR "remote sensing" OR "earth observation" OR satellite OR hyperspectral OR "land cover" OR seismic OR "defect detection" OR "defect classification" OR "visual inspection" OR "crack detection" OR MRI OR "X-ray" OR histopatholog* OR "brain tumor*" OR "brain tumour*")) AND PY=(2023-2026)
+Refine: Article, Proceeding Paper; English.
+
+IEEE XPLORE (Command Search; Year 2023-2026):
+("All Metadata":"quantum machine learning" OR "All Metadata":"quantum neural network" OR "All Metadata":"variational quantum" OR "All Metadata":"parameterized quantum circuit" OR "All Metadata":"quantum convolutional" OR "All Metadata":quanvolutional OR "All Metadata":"hybrid quantum" OR "All Metadata":"quantum-classical" OR "All Metadata":"quantum annealing") AND ("All Metadata":"image classification" OR "All Metadata":"image segmentation" OR "All Metadata":"remote sensing" OR "All Metadata":hyperspectral OR "All Metadata":seismic OR "All Metadata":"defect detection" OR "All Metadata":"medical imaging" OR "All Metadata":MRI OR "All Metadata":"X-ray")

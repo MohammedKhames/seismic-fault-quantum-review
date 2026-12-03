@@ -1,0 +1,779 @@
+kept_as,strand,source,source_id,dup_reason,year,title,doi
+R0391,B,Scopus,2-s2.0-105043067467,DOI,2026,Quantum-Assisted Deep Learning for Fault Detection and Diagnosis in Distributed Sensor Networks,10.3390/signals7030055
+R0390,B,Scopus,2-s2.0-105020382774,DOI,2025,Seismic Fault Detection Using Quantum Machine Learning,10.2118/227685-ms
+R0064,A,OpenAlex,https://openalex.org/W4360869627,DOI,2023,Transformer assisted dual U-net for seismic fault detection,10.3389/feart.2023.1047626
+R0025,A,OpenAlex,https://openalex.org/W4320920694,DOI,2023,Fault Detection via 2.5D Transformer U-Net with Seismic Data Pre-Processing,10.3390/rs15041039
+R0309,A,OpenAlex,https://openalex.org/W7165181804,DOI,2026,Deep learning for three-dimensional seismic fault prediction using convolutional neural networks,10.36922/jse026180079
+R0133,A,OpenAlex,https://openalex.org/W4400149642,DOI,2024,ResACEUnet: An Improved Transformer Unet Model for 3D Seismic Fault Detection,10.1029/2024jh000232
+R0184,A,OpenAlex,https://openalex.org/W4409199956,DOI,2025,AttentionFaultFormer: An attention-enhanced 3D CNN & transformer model for seismic fault detection,10.1016/j.jappgeo.2025.105707
+R0231,A,OpenAlex,https://openalex.org/W4411568978,DOI,2025,MS-Unet: A Multi-Scale Feature Fusion U-Net for 3D Seismic Fault Detection,10.3390/pr13071976
+R0002,A,OpenAlex,https://openalex.org/W4376607517,DOI,2023,3-D Seismic Fault Detection Using Recurrent Convolutional Neural Networks With Compound Loss,10.1109/tgrs.2023.3275951
+R0095,A,OpenAlex,https://openalex.org/W4391022867,DOI,2024,Data augmentation for 3D seismic fault interpretation using deep learning,10.1016/j.marpetgeo.2024.106706
+R0294,A,OpenAlex,https://openalex.org/W7203840423,DOI,2026,"Automated seismic fault mapping using convolutional neural networks for the Berenice Field, Western Desert, Egypt",10.1038/s41598-026-66912-4
+R0110,A,OpenAlex,https://openalex.org/W4396707288,DOI,2024,Fault transformer: An automatic fault detection algorithm on seismic images using a transformer enhanced neural network,10.1190/int-2023-0120.1
+R0026,A,OpenAlex,https://openalex.org/W4379648144,DOI,2023,Fault Identification of U-Net Based on Enhanced Feature Fusion and Attention Mechanism,10.3390/electronics12122562
+R0386,A,OpenAlex,https://openalex.org/W7117314048,DOI,2025,Wavelet-convolutional neural network for fault prediction in coal mine seismic data,10.1038/s41598-025-33312-z
+R0173,A,OpenAlex,https://openalex.org/W4413017526,DOI,2025,AG-Net3D: Embedding Attention Gate Into U-Net for 3D Seismic Data Fault Detection,10.1109/access.2025.3596339
+R0229,A,OpenAlex,https://openalex.org/W4415077825,DOI,2025,LightGEUnet: A Lightweight U‐Net for 3D Seismic Fault Detection,10.1029/2025jh000933
+R0343,A,OpenAlex,https://openalex.org/W7163042223,DOI,2026,"Improving seismic fault detection through fault-balanced patch extraction and deep learning networks (UNet, Efficient-UNet, and VGG19-UNet)",10.1038/s41598-026-56041-3
+R0230,A,OpenAlex,https://openalex.org/W4410536067,DOI,2025,LightUNetFault3D: A Lightweight U-Net for 3-D Seismic Fault Detection,10.1109/lgrs.2025.3571279
+R0266,A,OpenAlex,https://openalex.org/W4415428928,DOI,2025,TopSUMseg: A Topology-Aware Swin Transformer-Mamba Framework for 3D Seismic Fault Image Segmentation,10.3233/faia250865
+R0183,A,OpenAlex,https://openalex.org/W4406190272,DOI,2025,Applications of deep learning‐based resolution‐enhanced seismic data in fault identification,10.1111/1365-2478.13664
+R0349,A,OpenAlex,https://openalex.org/W7169015451,DOI,2026,Low-grade fault detection via vision transformer and U-net fusion model,10.1093/jge/gxag059
+R0045,A,OpenAlex,https://openalex.org/W4385300768,DOI,2023,MTL-FaultNet: Seismic Data Reconstruction Assisted Multitask Deep Learning 3-D Fault Interpretation,10.1109/tgrs.2023.3299378
+R0311,A,OpenAlex,https://openalex.org/W4415939312,DOI,2025,Detailed 3D characterization of fault geometric attributes: Insights from deep learning-based fault imaging in seismic data,10.1016/j.jsg.2025.105569
+R0103,A,OpenAlex,https://openalex.org/W4401247285,DOI,2024,Fast Global Self-Attention for Seismic Image Fault Identification,10.1109/tgrs.2024.3436066
+R0078,A,OpenAlex,https://openalex.org/W4402479722,DOI,2024,An approach of 2D convolutional neural network–based seismic data fault interpretation with linear annotation and pixel thinking,10.1111/1365-2478.13606
+R0362,A,OpenAlex,https://openalex.org/W4415366673,DOI,2025,Physics-Informed Neural Networks for 3-D Seismic Fault Segmentation With Topological and Geological Priors,10.1109/tgrs.2025.3623694
+R0156,A,OpenAlex,https://openalex.org/W4392207623,DOI,2024,Visual Attention-Guided Learning With Incomplete Labels for Seismic Fault Interpretation,10.1109/tgrs.2024.3370037
+R0186,A,OpenAlex,https://openalex.org/W4414301247,DOI,2025,Automating fault detection in seismic data: integrating image processing with deep learning,10.1016/j.acags.2025.100286
+R0099,A,OpenAlex,https://openalex.org/W4403022815,DOI,2024,Enhancing Deep Learning for Seismic Interpretation With Constraints From Seismic Attributes: A Fault Detection Case Study,10.1109/tgrs.2024.3471924
+R0322,A,OpenAlex,https://openalex.org/W7125186527,DOI,2026,Fault identification and enhancement using residual U-Net: Application to field seismic data,10.36922/jse025360067
+R0330,A,OpenAlex,https://openalex.org/W7138901940,DOI,2026,FaultEdgeFormer: an edge enhanced transformer model for 3D seismic fault detection,10.1093/jge/gxag041
+R0017,A,OpenAlex,https://openalex.org/W4388579455,DOI,2023,CNN based Automatic Fault Detection in 3D Seismic Images,10.25103/jestr.165.25
+R0253,A,OpenAlex,https://openalex.org/W4412423144,DOI,2025,Seismicity-constrained fault detection and characterization with a multitask machine learning model,10.1016/j.cageo.2025.105999
+R0216,A,OpenAlex,https://openalex.org/W4409705764,DOI,2025,FaultVitNet: A Vision Transformer Assisted Network for 3D Fault Segmentation,10.1029/2024jh000488
+R0014,A,OpenAlex,https://openalex.org/W4385768839,DOI,2023,Automatic 3D fault detection and characterization — A comparison between seismic attribute methods and deep learning,10.1190/int-2023-0016.1
+R0009,A,OpenAlex,https://openalex.org/W4361007128,DOI,2023,An optimized patch-point based approach for seismic fault interpretation using CNN,10.1080/08123985.2023.2177530
+R0375,A,OpenAlex,https://openalex.org/W7163400559,DOI,2026,"Seismic lithofacies classification and fault detection using self-organizing maps and convolutional neural networks in the Penobscot field, Scotian Shelf, Eastern Canada",10.1016/j.petsci.2026.05.052
+R0325,A,OpenAlex,https://openalex.org/W7161937698,DOI,2026,Fault prediction method for coalfields based on an SVD–ResCBAM–U-Net framework,10.36922/jse026090040
+R0320,A,OpenAlex,https://openalex.org/W7162321028,DOI,2026,Fault detection in seismic data using a true 3D global attention convolutional network with self-supervised denoising pretext training,10.1038/s41598-026-54829-x
+R0391,A,OpenAlex,https://openalex.org/W7164134595,DOI,2026,Quantum-Assisted Deep Learning for Fault Detection and Diagnosis in Distributed Sensor Networks,10.3390/signals7030055
+R0302,A,OpenAlex,https://openalex.org/W7155350847,DOI,2026,Computational efficiency of deep learning-based seismic fault interpretation considering context window and input resolution,10.36922/jse026030008
+R0227,A,OpenAlex,https://openalex.org/W4416782920,DOI,2025,Integrating multiple seismic attributes for fault detection using a new hybrid machine learning,10.1038/s41598-025-26889-y
+R0148,A,OpenAlex,https://openalex.org/W4400087493,DOI,2024,Synthesizing a realistic seismic training data set incorporating prior geologic patterns and seismic imaging features for supervised convolutional neural network-based intracratonic strike-slip fault detection,10.1190/geo2024-0007.1
+R0168,A,OpenAlex,https://openalex.org/W4405824845,DOI,2024,A hybrid network for three‐dimensional seismic fault segmentation based on nested residual attention and self‐attention mechanism,10.1111/1365-2478.13655
+R0011,A,OpenAlex,https://openalex.org/W4387642721,DOI,2023,"Application of a Pre-Trained CNN Model for Fault Interpretation in the Structurally Complex Browse Basin, Australia",10.3390/app132011300
+R0248,A,OpenAlex,https://openalex.org/W4412776966,DOI,2025,Seismic Fault Detection Using Dual‐Attention Multi‐Scale Fusion Networks With Deep Supervision,10.1111/1365-2478.70048
+R0244,A,OpenAlex,https://openalex.org/W4416298728,DOI,2025,STA-Fault3D: A Lightweight 3D Seismic Fault Detection Network Based on Spatial–Temporal Asymmetric Convolution Set,10.3390/app152212153
+R0208,A,OpenAlex,https://openalex.org/W4414279999,DOI,2025,Fault Identification of Seismic Data Based on SEU-Net Approach,10.3390/app151810152
+R0105,A,OpenAlex,https://openalex.org/W4402968147,DOI,2024,Fault Detection From a Large Perspective With Transformers,10.1109/tgrs.2024.3470536
+R0121,A,OpenAlex,https://openalex.org/W4392509048,DOI,2024,Improving Seismic Fault Recognition with Self-Supervised Pre-Training: A Study of 3D Transformer-Based with Multi-Scale Decoding and Fusion,10.3390/rs16050922
+R0115,A,OpenAlex,https://openalex.org/W4391563516,DOI,2024,FaultSSL: Seismic fault detection via semisupervised learning,10.1190/geo2023-0550.1
+R0377,A,OpenAlex,https://openalex.org/W7164812922,DOI,2026,Small‐Scale Strike‐Slip Fault Identification Method Based on Deep Learning,10.1111/1365-2478.70210
+R0315,A,OpenAlex,https://openalex.org/W7138884390,DOI,2026,"Effects of seismic filters on pretrained CNN models for fault detection: application to the Delft 3D seismic volume, the Netherlands",10.55730/1300-0985.2013
+R0056,A,OpenAlex,https://openalex.org/W4388017332,DOI,2023,Seismic Fault Identification Based on Multi-Scale Dense Convolution and Improved Long Short-Term Memory Network,10.1109/access.2023.3328630
+R0106,A,OpenAlex,https://openalex.org/W4398249180,DOI,2024,Fault Identification Based on W-Net in 3-D Seismic Images,10.1109/lgrs.2024.3404505
+R0192,A,OpenAlex,https://openalex.org/W4406433020,DOI,2025,"Comparative study of CNN-based and conventional fault interpretation methods: a study of the deep-water Orange Basin, South Africa",10.1144/petgeo2024-040
+R0084,A,OpenAlex,https://openalex.org/W4398151373,DOI,2024,"Automatic Seismic Fault Interpretation With the Aid of Data-, Physics-, and Math-Assisted Synthetic Data Generation",10.1109/tgrs.2024.3402739
+R0259,A,OpenAlex,https://openalex.org/W4412090356,DOI,2025,Synthetic Training Data Optimization for Enhanced Fault Detection in Seismic Images,10.2113/2025/lithosphere_2024_240
+R0250,A,OpenAlex,https://openalex.org/W4406138091,DOI,2025,Seismic Reflector Dip Integrated Spatial–Spectral UFormer for Fault Detection,10.1109/tgrs.2025.3526814
+R0114,A,OpenAlex,https://openalex.org/W4401540104,DOI,2024,Fault3DNnet: A lightweight 3D seismic fault detection network with bidirectional decoding,10.1190/geo2023-0712.1
+R0252,A,OpenAlex,https://openalex.org/W4409599605,DOI,2025,Seismic fault identification of deep fault-karst carbonate reservoir using transfer learning,10.1016/j.ngib.2025.03.006
+R0101,A,OpenAlex,https://openalex.org/W4399585870,DOI,2024,Enhancing the seismic response of faults by using a deep learning‐based method,10.1111/1365-2478.13549
+R0368,A,OpenAlex,https://openalex.org/W7221615249,DOI,2026,Research on Identification Method of Gypsum Salt Layer and Subsalt Faults Based on Transformer Enhanced U-Net++ Network,10.3390/app162010138
+R0107,A,OpenAlex,https://openalex.org/W4404172504,DOI,2024,Fault Prediction of CNC Machine Tools Based on Gutenberg-Richter Law and Fuzzy Neural Networks,10.31449/inf.v48i18.6292
+R0372,A,OpenAlex,https://openalex.org/W7222027446,DOI,2026,Seismic Overthrust Fault Detection via Weakly Supervised Active Learning,10.3390/app162010233
+R0220,A,OpenAlex,https://openalex.org/W4416342931,DOI,2025,GIP-Net: Multiscale Seismic Fault Detection Using MVMD and Global Information Processing,10.1109/lgrs.2025.3631082
+R0365,A,OpenAlex,https://openalex.org/W7214759195,DOI,2026,Regression-based 3D Convolutional Neural Network for Fault Throw Estimation,10.3997/1365-2397.fb2026060
+R0176,A,OpenAlex,https://openalex.org/W4412907351,DOI,2025,Advancing 3D Seismic Fault Identification with SwiftSeis-AWNet: A Lightweight Architecture Featuring Attention-Weighted Multi-Scale Semantics and Detail Infusion,10.3390/electronics14153078
+R0127,A,OpenAlex,https://openalex.org/W4385945700,DOI,2023,Machine learning for seismic exploration: Where are we and how far are we from the holy grail?,10.1190/geo2023-0129.1
+R0337,A,OpenAlex,https://openalex.org/W7155418882,DOI,2026,GeoSSL: A geology-aware self-supervised framework for fault detection in 3D seismic data,10.36922/jse025510127
+R0161,A,OpenAlex,https://openalex.org/W4413255782,DOI,2025,3D fault detection method using TransVNet,10.3389/feart.2025.1635344
+R0209,A,OpenAlex,https://openalex.org/W4410100691,DOI,2025,Fault Recognition Method and Application Based on Generative Adversarial Network,10.1002/ese3.70086
+R0321,A,OpenAlex,https://openalex.org/W7170072796,DOI,2026,Fault detection of seismic profiles based on connected component labeling and ant colony tracking,10.36922/jse026070034
+R0374,A,OpenAlex,https://openalex.org/W4415109083,DOI,2026,Seismic data augmentation with realistic geostatistical features and synthetic multiples for deep learning and seismic interpretation tasks,10.1190/geo-2024-0527
+R0270,A,OpenAlex,https://openalex.org/W7140204639,DOI,2026,3-D Seismic fault identification using dual-decoder network with multi-feature fusion,10.1007/s12145-026-02103-z
+R0376,A,OpenAlex,https://openalex.org/W7167587913,DOI,2026,Seismic-scale fault characterization for geologic carbon storage using legacy data and machine learning,10.1016/j.ijggc.2026.104733
+R0195,A,OpenAlex,https://openalex.org/W4414307707,DOI,2025,De-risking overburden and caprocks for CO2 storage using machine-learning seismic fault attributes,10.1016/j.ijggc.2025.104471
+R0157,A,OpenAlex,https://openalex.org/W4406610909,DOI,2025,3-D Seismic Fault Detection Using Fault Orthogonal Annotation and Barely Supervised Learning,10.1109/tgrs.2025.3531493
+R0142,A,OpenAlex,https://openalex.org/W4402854207,DOI,2024,"Seismic property prediction using deep learning in LN area, Tarim Basin, China",10.1093/jge/gxae099
+R0141,A,OpenAlex,https://openalex.org/W4386526362,DOI,2023,Seismic fault identification in coal mines based on the self-organizing map-gray wolf optimizer-support vector machine algorithm,10.1190/int-2023-0025.1
+R0047,A,OpenAlex,https://openalex.org/W4366498089,DOI,2023,Microseismicity clustering and mechanic properties reveal fault segmentation in southern Italy,10.1016/j.tecto.2023.229849
+R0196,A,OpenAlex,https://openalex.org/W4411505585,DOI,2025,DeFault: DEep‐Learning‐Based FAULT Delineation Using the IBDP Passive Seismic Data at the Decatur CO2 Storage Site,10.1029/2023ea003422
+R0036,A,OpenAlex,https://openalex.org/W4386246457,DOI,2023,Frequency adaptive fault detection by feature pyramid network with wavelet transform,10.1190/geo2022-0549.1
+R0347,A,OpenAlex,https://openalex.org/W7161003489,DOI,2026,Inversion of Two-Dimensional In Situ Stress Field Constrained by Multisource Data: A Case Study of Logging-Seismic Integrated Fault Identification,10.3390/pr14101567
+R0062,A,OpenAlex,https://openalex.org/W4320729278,DOI,2023,Sustainable Analysis of Insulator Fault Detection Based on Fine-Grained Visual Optimization,10.3390/su15043456
+R0384,A,OpenAlex,https://openalex.org/W7165150376,DOI,2026,URAL: Uncertainty-driven Region-based Active Learning for data-efficient fault interpretation,10.1016/j.cageo.2026.106225
+R0179,A,OpenAlex,https://openalex.org/W4416579027,DOI,2025,An end-to-end fault interpretation method driven by visual foundation model with domain adaptation fine-tuning,10.1038/s41598-025-23044-5
+R0215,A,OpenAlex,https://openalex.org/W4405179566,DOI,2024,FaultCDR: A Cross-Disentangled Representation Learning Method for 3-D Fault Detection,10.1109/tgrs.2024.3512547
+R0065,A,OpenAlex,https://openalex.org/W4320712967,DOI,2023,Understanding the Effect of Different Prior Knowledge on CNN Fault Interpreter,10.1109/access.2023.3244683
+R0246,A,OpenAlex,https://openalex.org/W4407069022,DOI,2025,SeisBERT: A pretrained seismic image representation model for seismic data interpretation,10.1190/tle44020096.1
+R0236,A,OpenAlex,https://openalex.org/W4416414490,DOI,2025,Physics-Informed Weighting Multi-Scale Deep Learning Inversion for Deep-Seated Fault Feature Identification: A Case Study of Aeromagnetic Data in the Dandong Region,10.3390/app152212323
+R0213,A,OpenAlex,https://openalex.org/W4409258405,DOI,2025,"Fault identification, complexity and evolution of the 2021, Atarfe-Santa Fe earthquake swarm (Granada basin, Spain)",10.1093/gji/ggaf132
+R0335,A,OpenAlex,https://openalex.org/W7130406377,DOI,2026,Generation of random geological models using multi-randomization for machine learning,10.1016/j.cageo.2026.106133
+R0003,A,OpenAlex,https://openalex.org/W4365129605,DOI,2023,"A Multi-Task Learning Method for Relative Geologic Time, Horizons, and Faults With Prior Information and Transformer",10.1109/tgrs.2023.3264593
+R0214,A,OpenAlex,https://openalex.org/W4409102384,DOI,2025,Fault-GSA: High Generalization 3-D Fault Detection Method Based on Sparse Annotations,10.1109/tgrs.2025.3557022
+R0326,A,OpenAlex,https://openalex.org/W7167971635,DOI,2026,Fault segmentation and interseismic stress build-up on the central Queen Charlotte Fault: New insight from microseismicity offshore southern Alaska,10.1016/j.epsl.2026.120225
+R0187,A,OpenAlex,https://openalex.org/W4407041270,DOI,2025,Boosting Reservoir Prediction Accuracy: A Hybrid Methodology Combining Traditional Reservoir Simulation and Modern Machine Learning Approaches,10.3390/en18030657
+R0167,A,OpenAlex,https://openalex.org/W4409070285,DOI,2025,"A data-driven approach to predict fracture intensity using machine learning for presalt carbonate reservoirs: A feasibility study in the Mero Field, Santos Basin, Brazil",10.1016/j.engeos.2025.100404
+R0324,A,OpenAlex,https://openalex.org/W7160146124,DOI,2026,Fault intelligent identification of seismic data using two-stage method based on coherent attribute,10.1016/j.petsci.2026.04.045
+R0274,A,OpenAlex,https://openalex.org/W7163414621,DOI,2026,A Fault Network Synthesis Optimization Model for Automatic Generation of Seismic Fault Datasets With Diverse Geological Patterns,10.1109/tgrs.2026.3699734
+R0038,A,OpenAlex,https://openalex.org/W4313582841,DOI,2023,Generating Paired Seismic Training Data with Cycle-Consistent Adversarial Networks,10.3390/rs15010265
+R0080,A,OpenAlex,https://openalex.org/W4392360046,DOI,2024,Application of a novel geometric seismic attribute for enhancing fault visualization in areas of potential carbon capture and storage,10.1190/tle43030165.1
+R0137,A,OpenAlex,https://openalex.org/W4396749914,DOI,2024,"Seismic Characterization of Subsurface Structures at Rock Valley, Nevada",10.1785/0120230272
+R0224,A,OpenAlex,https://openalex.org/W4414334009,DOI,2025,Innovative Application of High-Precision Seismic Interpretation Technology in Coalbed Methane Exploration,10.3390/pr13092971
+R0283,A,OpenAlex,https://openalex.org/W7160501550,DOI,2026,Advances in intelligent seismic interpretation for onshore unconventional reservoirs in CNOOC: The Linxing–Shenfu gas field case,10.36922/jse025460108
+R0373,A,OpenAlex,https://openalex.org/W7139945548,DOI,2026,Seismic Performance Evaluation Using Structural Health Monitoring (SHM) Systems,10.2174/0118722121375597251202024039
+R0247,A,OpenAlex,https://openalex.org/W4414404853,DOI,2025,Seismic Fault Delineation and Parameter Interpretation Using Dual U-Shaped Domain Fusion-Net,10.1109/tgrs.2025.3612429
+R0312,A,OpenAlex,https://openalex.org/W7165727260,DOI,2026,Distance and quadrant seismic attributes for reservoir characterization across diverse geologic and AVO settings,10.1190/tle-2026-1098
+R0340,A,OpenAlex,https://openalex.org/W4416280920,DOI,2025,High-Fidelity Seismic Image Generation From Limited Data Sets using Generative Adversarial Networks,10.2118/231402-pa
+R0125,A,OpenAlex,https://openalex.org/W4404730816,DOI,2024,"Karst geomorphology analysis for geohazard assessment via seismic relief and dip attributes in Jx carbonate field, Central Luconia Province, Malaysia",10.7186/bgsm78202405
+R0282,A,OpenAlex,https://openalex.org/W7127568251,DOI,2026,Abrupt Along‐Strike Change of Shallow Seismicity in Central and Southern Myanmar: Insights From High‐Resolution Local‐Earthquake Catalogs and Focal Mechanisms,10.1029/2025gl118176
+R0370,A,OpenAlex,https://openalex.org/W7134888076,DOI,2026,SeisGAN-Plus: High-Fidelity Unified Poststack Seismic Resolution Enhancement and Noise Suppression via a Data- and Architecture-Enhanced GAN,10.1109/tgrs.2026.3672431
+R0188,A,OpenAlex,https://openalex.org/W4409737163,DOI,2025,Building the 3D seismic fault models for the 2021 MS6.4 Yunnan Yangbi earthquake: The potential role of pre-existing faults in generating unexpected moderate-strong earthquakes in southeast Xizang,10.1016/j.eqs.2024.12.001
+R0033,A,OpenAlex,https://openalex.org/W4317519892,DOI,2023,Fault2SeisGAN: A method for the expansion of fault datasets based on generative adversarial networks,10.3389/feart.2023.1091803
+R0154,A,OpenAlex,https://openalex.org/W4402674176,DOI,2024,Unveiling the Subsurface Faults in Indian Krishna Godavari Basin: A Domain Adaptation Approach,10.1109/tgrs.2024.3464869
+R0339,A,OpenAlex,https://openalex.org/W7214807138,DOI,2026,"Geological framework for natural hydrogen generation in the Jeju basin and Hupijiao Rise, Northern East China Sea",10.3389/feart.2026.1915778
+R0120,A,OpenAlex,https://openalex.org/W4405722465,DOI,2024,Identification of Strike-Slip Faults and Their Control on the Permian Maokou Gas Reservoir in the Southern Sichuan Basin (SW China): Fault Intersections as Hydrocarbon Enrichment Zones,10.3390/en17246438
+R0145,A,OpenAlex,https://openalex.org/W4390747752,DOI,2024,Stratigraphic and structural evidence of transpressional Quaternary fault reactivation along the SE Korean Peninsula,10.1016/j.qsa.2024.100165
+R0035,A,OpenAlex,https://openalex.org/W4387385589,DOI,2023,Fit-for-Purpose Approach for the Detection and Analysis of Earthquake Surface Ruptures Using Satellite Images,10.1109/jstars.2023.3322347
+R0379,A,OpenAlex,https://openalex.org/W7221334411,DOI,2026,Structural Characteristics and Sandbox Experiments of Multi‐Scale Strike‐Slip Fault Systems in the Central Shunbei Region of the Tarim Basin,10.1029/2026tc009475
+R0345,A,OpenAlex,https://openalex.org/W7150073902,DOI,2026,Integrated Methodological Approach to Assessing Petroleum Systems of Complex Geological Objects in West Siberian Oil and Gas Province,10.5829/ije.2026.39.11b.07
+R0019,A,OpenAlex,https://openalex.org/W4321376268,DOI,2023,"Coseismic Rupture Behaviors of the January and March 2022 MW > 5.5 Hala Lake Earthquakes, NE Tibet, Constrained by InSAR Observations",10.3390/rs15041124
+R1018,B,OpenAlex,https://openalex.org/W4413785294,DOI,2025,Hybrid quantum-classical-quantum convolutional neural networks,10.1038/s41598-025-13417-1
+R1101,B,OpenAlex,https://openalex.org/W4415274082,DOI,2025,QC-Net: a hybrid quantum-classical neural network model for medical image segmentation,10.1007/s11128-025-04955-8
+R1582,B,OpenAlex,https://openalex.org/W7225181325,DOI,2026,HyQ-Med: Sequential vs. Parallel Coupling of Parameterized Quantum Circuits in Hybrid Classical–Quantum Networks for Medical Image Classification,10.1016/j.jer.2026.10.040
+R0754,B,OpenAlex,https://openalex.org/W4391951331,DOI,2024,Quantum machine learning for image classification,10.1088/2632-2153/ad2aef
+R1384,B,OpenAlex,https://openalex.org/W7213441928,DOI,2026,A hybrid classical-quantum approach for medical image classification,10.1038/s41598-026-70175-4
+R0656,B,OpenAlex,https://openalex.org/W4386825310,DOI,2023,Hybrid Quantum-Classical Convolutional Neural Network Model for Image Classification,10.1109/tnnls.2023.3312170
+R0463,B,OpenAlex,https://openalex.org/W4382136027,DOI,2023,Hybrid Classical–Quantum Transfer Learning for Cardiomegaly Detection in Chest X-rays,10.3390/jimaging9070128
+R1572,B,OpenAlex,https://openalex.org/W7204779923,DOI,2026,HQCNN: a hybrid quantum-classical neural network with Fourier-inspired quantum attention for medical image classification,10.19101/ijatee.2026.131340108
+R1172,B,OpenAlex,https://openalex.org/W4413286288,DOI,2025,Quantum Machine Learning: Towards Hybrid Quantum-Classical Vision Models,10.3390/math13162645
+R1645,B,OpenAlex,https://openalex.org/W7161133110,DOI,2026,Hybrid quantum–classical learning for MRI-based brain tumour diagnosis,10.1007/s10791-026-10165-2
+R0483,B,OpenAlex,https://openalex.org/W4386746261,DOI,2023,Medical image diagnosis based on adaptive Hybrid Quantum CNN,10.1186/s12880-023-01084-5
+R1348,B,OpenAlex,https://openalex.org/W7160489198,DOI,2026,A Hybrid Quantum-Classical Framework for Saliency-Aware Medical Image Encoding,10.3390/quantum8020046
+R1351,B,OpenAlex,https://openalex.org/W7119530085,DOI,2026,A Hybrid Quantum-Enhanced Sandwich Convolutional Neural Network for Medical Image Classification,10.2174/0115748936418250251104114256
+R0416,B,OpenAlex,https://openalex.org/W4320727554,DOI,2023,An improved hybrid quantum-classical convolutional neural network for multi-class brain tumor MRI classification,10.1063/5.0138021
+R1569,B,OpenAlex,https://openalex.org/W7126055052,DOI,2026,HAQCCN: A Hybrid Quantum–Classical Convolutional Network with asymmetric kernels for remote sensing image classification,10.2298/csis251029015c
+R0662,B,OpenAlex,https://openalex.org/W4404669464,DOI,2024,Hybrid Quantum–Classical Neural Networks for Efficient MNIST Binary Image Classification,10.3390/math12233684
+R1259,B,OpenAlex,https://openalex.org/W4406203695,DOI,2025,Satellite image classification with neural quantum kernels,10.1088/2632-2153/ada86c
+R0997,B,OpenAlex,https://openalex.org/W4408650001,DOI,2025,Hybrid Quantum‐Classical Inception Neural Network for Image Classification,10.1002/qute.202400700
+R1387,B,OpenAlex,https://openalex.org/W7167222160,DOI,2026,A hybrid quantum-classical framework for MRI-based deep brain tumor segmentation and classification,10.1038/s41598-026-58823-1
+R1603,B,OpenAlex,https://openalex.org/W7170184044,DOI,2026,Hybrid Quantum-Classical Convolutional Neural Network With Attention-Based Feature Fusion for Remote Sensing Image Classification,10.1109/jstars.2026.3716373
+R1430,B,OpenAlex,https://openalex.org/W4417319819,DOI,2025,An ablation study on hybrid quantum neural networks for enhancing brain tumour diagnosis,10.1080/14786435.2025.2600762
+R0645,B,OpenAlex,https://openalex.org/W4401698596,DOI,2024,H-QNN: A Hybrid Quantum–Classical Neural Network for Improved Binary Image Classification,10.3390/ai5030070
+R1707,B,OpenAlex,https://openalex.org/W7214639183,DOI,2026,Noise-Adaptive Quantum Attention Network (NAQAN): A Hybrid Quantum-Classical Framework for Medical Image Denoising,10.1109/ojcs.2026.3738262
+R1042,B,OpenAlex,https://openalex.org/W4409309348,DOI,2025,LHQNN: sequential and non-sequential layered hybrid quantum neural networks for image classification,10.1007/s42484-025-00279-z
+R1340,B,OpenAlex,https://openalex.org/W7165553287,DOI,2026,A Hybrid Quantum Computing and Artificial Intelligence Model for Secure Medical Image Classification and Cancer Prediction,10.51483/ijaiml.6.2s.2026.293-307
+R0565,B,OpenAlex,https://openalex.org/W4396594807,DOI,2024,A New Quantum Circuits of Quantum Convolutional Neural Network for X-Ray Images Classification,10.1109/access.2024.3396411
+R1087,B,OpenAlex,https://openalex.org/W4411532168,DOI,2025,Parallel structure of hybrid quantum–classical neural networks for image classification,10.1007/s11128-025-04813-7
+R0582,B,OpenAlex,https://openalex.org/W4390344249,DOI,2023,Analysis of learnability of a novel hybrid quantum–classical convolutional neural network in image classification,10.1088/1674-1056/ad1926
+R1617,B,OpenAlex,https://openalex.org/W7133222709,DOI,2026,Hybrid Quantum-Classical UNet for Image Segmentation: Breaking the Parameter Scaling Barrier,10.1109/access.2026.3669206
+R0529,B,OpenAlex,https://openalex.org/W4311133603,DOI,2023,Quantum transfer learning for image classification,10.12928/telkomnika.v21i1.24103
+R1194,B,OpenAlex,https://openalex.org/W4413044654,DOI,2025,Quantum annealing feature selection on light-weight medical image datasets,10.1038/s41598-025-14611-x
+R1507,B,OpenAlex,https://openalex.org/W7204903503,DOI,2026,Do Quantum Kernels Improve Medical Image Classification? A Leakage-Controlled Benchmark Against Classical RBF-SVM,10.1007/s10278-026-02270-x
+R0983,B,OpenAlex,https://openalex.org/W4406623395,DOI,2025,Hybrid Quantum Graph Neural Network for Brain Tumor MR Image Classification,10.56042/jsir.v84i1.14112
+R0541,B,OpenAlex,https://openalex.org/W4385828772,DOI,2023,Reflection equivariant quantum neural networks for enhanced image classification,10.1088/2632-2153/acf096
+R0829,B,OpenAlex,https://openalex.org/W4412891358,DOI,2025,A Hybrid Quantum–Classical Architecture with Data Re-Uploading and Genetic Algorithm Optimization for Enhanced Image Classification,10.3390/computation13080185
+R1634,B,OpenAlex,https://openalex.org/W7135059668,DOI,2026,Hybrid quantum convolutional neural network with differential privacy for image classification,10.1063/5.0315435
+R1363,B,OpenAlex,https://openalex.org/W7163173973,DOI,2026,A Precise Classification of Medical Images with a Cost-Efficient Quantum-Classical Hybrid Neural Network,10.3837/tiis.2026.05.022
+R0666,B,OpenAlex,https://openalex.org/W4394770817,DOI,2024,Hybrid quantum neural network structures for image multi-classification,10.1088/1402-4896/ad3e3d
+R1247,B,OpenAlex,https://openalex.org/W4409014598,DOI,2025,Quanv4EO: Empowering Earth Observation by Means of Quanvolutional Neural Networks,10.1109/tgrs.2025.3556335
+R1508,B,OpenAlex,https://openalex.org/W7223709981,DOI,2026,Does the Quantum Layer Help? A Leakage-Aware Benchmark of Hybrid Quantum–Classical Models for Brain Tumor MRI Classification,10.3390/diagnostics16213485
+R1451,B,OpenAlex,https://openalex.org/W7163076120,DOI,2026,Bayesian convolutional front-end based uncertainty-aware hybrid quantum–classical image classification,10.1038/s41598-026-51827-x
+R1092,B,OpenAlex,https://openalex.org/W4408692480,DOI,2025,Potential of quantum machine learning for processing multispectral Earth observation data,10.24425/bpasts.2025.154279
+R1652,B,OpenAlex,https://openalex.org/W7147008273,DOI,2026,Image Classification and Explainability Analysis Using GPU-Based CUDA-Q Hybrid Quantum Neural Networks,10.1109/access.2026.3679785
+R1644,B,OpenAlex,https://openalex.org/W7213742895,DOI,2026,Hybrid quantum–classical framework for hyperspectral image classification: QAOA optimized band selection with spatial spectral 3D convolutional networks,10.1080/01431161.2026.2729422
+R1864,B,OpenAlex,https://openalex.org/W7207707777,DOI,2026,Quantum U-Net with Uncertainty Quantification for Brain Tumor Segmentation: A Hybrid Quantum-Classical Approach,10.2478/ijssis-2026-0063
+R1453,B,OpenAlex,https://openalex.org/W7165660296,DOI,2026,Benchmarking Barren Plateau Mitigation Strategies in Quantum Neural Networks on Standard and Medical Image Datasets,10.3390/jimaging12070275
+R1333,B,OpenAlex,https://openalex.org/W7221454552,exact title,2026,A HYBRID QUANTUM-CLASSICAL FRAMEWORK FOR PNEUMONIA DETECTION FROM CHEST X-RAY IMAGES USING EFFICIENTNET-B4 AND DATA RE-UPLOADING VARIATIONAL QUANTUM CIRCUITS,10.5281/zenodo.23292018
+R1553,B,OpenAlex,https://openalex.org/W7167839986,DOI,2026,Feature–adaptive fusion in hybrid quantum–classical neural networks for robust biomedical image classification,10.1007/s42484-026-00467-5
+R1334,B,OpenAlex,https://openalex.org/W7196958666,DOI,2026,A HYBRID QUANTUM-CLASSICAL LEARNING FOR FINE-GRAINED POST-DISASTER BUILDING DETECTION REMOTE SENSING IMAGERY,10.24874/pes08.02a.014
+R1206,B,OpenAlex,https://openalex.org/W4413961122,DOI,2025,Quantum machine learning ensemble for surface crack detection,10.11591/ijpeds.v16.i3.pp2112-2121
+R1698,B,OpenAlex,https://openalex.org/W7163172893,DOI,2026,MobileNetV2 Attention Quantum Network(MAQNet): An Efficient Hybrid Quantum–Classical Model for Brain Tumor Classification,10.3837/tiis.2026.05.020
+R1727,B,OpenAlex,https://openalex.org/W7159282598,DOI,2026,Parameterized Quantum Circuits as Feature Maps: Representation Quality and Readout Effects in Multispectral Land-Cover Classification,10.1109/jstars.2026.3723685
+R0640,B,OpenAlex,https://openalex.org/W4396867270,DOI,2024,Exploring the features of quanvolutional neural networks for improved image classification,10.1007/s42484-024-00166-z
+R1367,B,OpenAlex,https://openalex.org/W7159839551,exact title,2026,A QUANTUM CLASSICAL DEEP LEARNING FRAMEWORK FOR EARLY DETECTION AND TRIAGE OF CARDIOVASCULAR DISEASES USING MEDICAL IMAGING,10.5281/zenodo.19972931
+R1433,B,OpenAlex,https://openalex.org/W7172506775,DOI,2026,An efficient hybrid quantum machine learning framework for Alzheimer classification,10.1038/s41598-026-64291-4
+R0691,B,OpenAlex,https://openalex.org/W4402997204,DOI,2024,Microwave Remote Sensing with Hybrid Quantum Receiver,10.1021/acsnano.4c07131
+R0413,B,OpenAlex,https://openalex.org/W4385341337,DOI,2023,An Explainable MRI-Radiomic Quantum Neural Network to Differentiate Between Large Brain Metastases and High-Grade Glioma Using Quantum Annealing for Feature Selection,10.1007/s10278-023-00886-x
+R0714,B,OpenAlex,https://openalex.org/W4402351671,DOI,2024,Q-Seg: Quantum Annealing-Based Unsupervised Image Segmentation,10.1109/mcg.2024.3455012
+R0614,B,OpenAlex,https://openalex.org/W4405278875,DOI,2024,Digital-analog quantum convolutional neural networks for image classification,10.1103/physrevresearch.6.l042060
+R1511,B,OpenAlex,https://openalex.org/W7201869631,DOI,2026,Dual-Band Reconfigurable Intelligent Surface for Hybrid Quantum–Classical Satellite Communications,10.1109/tcomm.2026.3721600
+R1829,B,OpenAlex,https://openalex.org/W7140178332,DOI,2026,Quantum Kernel-Driven Hybrid Neural Network for Brain Tumor Classification,10.1109/access.2026.3677204
+R1717,B,OpenAlex,https://openalex.org/W7162697699,DOI,2026,Optimized Hybrid Quantum–Classical GAN with Case-based Reasoning Feature Fusion for Multiclass Brain Tumor Classification,10.1080/03772063.2026.2660810
+R0709,B,OpenAlex,https://openalex.org/W4404621549,DOI,2024,Performance analysis of quantum convolutional layers for image classification,10.1088/1402-4896/ad8d17
+R0788,B,OpenAlex,https://openalex.org/W4390502621,DOI,2024,Synthetic aperture radar image segmentation with quantum annealing,10.1049/rsn2.12523
+R0572,B,OpenAlex,https://openalex.org/W4389104701,DOI,2023,A Single-Step Multiclass SVM Based on Quantum Annealing for Remote Sensing Data Classification,10.1109/jstars.2023.3336926
+R1640,B,OpenAlex,https://openalex.org/W7169849427,DOI,2026,Hybrid quantum-classical neural networks for low earth orbit satellite communications in 6G,10.1038/s41598-026-63400-7
+R0469,B,OpenAlex,https://openalex.org/W4387058802,DOI,2023,Hybrid quantum-classical convolutional neural network for phytoplankton classification,10.3389/fmars.2023.1158548
+R0731,B,OpenAlex,https://openalex.org/W4393360344,DOI,2024,Quantum Convolutional Neural Network for Image Classification,10.54216/fpa.150205
+R0900,B,OpenAlex,https://openalex.org/W4414404842,DOI,2025,CQ-CNN: A lightweight hybrid classical–quantum convolutional neural network for Alzheimer’s disease detection using 3D structural brain MRI,10.1371/journal.pone.0331870
+R1079,B,OpenAlex,https://openalex.org/W4402922865,DOI,2025,Optimization-Enabled Shepard Convolutional Quantum Neural Network for Brain Tumor Detection Using MRI Image,10.1142/s0218001424570131
+R0652,B,OpenAlex,https://openalex.org/W4392509742,DOI,2024,Hybrid Quantum Image Classification and Federated Learning for Hepatic Steatosis Diagnosis,10.3390/diagnostics14050558
+R0653,B,OpenAlex,https://openalex.org/W4391646682,DOI,2024,Hybrid Quantum Neural Network Image Anti-Noise Classification Model Combined with Error Mitigation,10.3390/app14041392
+R1880,B,OpenAlex,https://openalex.org/W4402501096,DOI,2026,Quantum convolutional neural networks for jet images classification,10.1007/s42484-026-00457-7
+R0834,B,OpenAlex,https://openalex.org/W4414882106,DOI,2025,A Novel Quantum Convolution Neural Network for Image Classification Applications,10.48084/etasr.12416
+R1789,B,OpenAlex,https://openalex.org/W4416712387,DOI,2025,QuFeX: quantum feature extraction module for hybrid quantum-classical deep neural networks,10.1088/2058-9565/ae24a8
+R0695,B,OpenAlex,https://openalex.org/W4400406494,DOI,2024,Multimodal Quanvolutional and Convolutional Neural Networks for Multi-Class Image Classification,10.3390/bdcc8070075
+R0678,B,OpenAlex,https://openalex.org/W4390603721,DOI,2024,Kernel Approximation on a Quantum Annealer for Remote Sensing Regression Tasks,10.1109/jstars.2024.3350385
+R1394,B,OpenAlex,https://openalex.org/W7155077631,DOI,2026,A novel qVGG-4 model for optimizing a parameterized quantum circuit in a quantum-IoT-based brain tumor detection and monitoring system,10.1016/j.cmpb.2026.109362
+R0903,B,OpenAlex,https://openalex.org/W4411056264,DOI,2025,Classical-quantum approach to image classification: Autoencoders and quantum SVMs,10.1116/5.0261885
+R1026,B,OpenAlex,https://openalex.org/W4406709914,DOI,2025,Image classification with rotation-invariant variational quantum circuits,10.1103/physrevresearch.7.013082
+R1705,B,OpenAlex,https://openalex.org/W7166109129,DOI,2026,Multitask learning for earth observation data classification with hybrid quantum network,10.1007/s42484-026-00415-3
+R0679,B,OpenAlex,https://openalex.org/W4400771924,DOI,2024,Land Cover Classification From Sentinel-2 Images With Quantum-Classical Convolutional Neural Networks,10.1109/jstars.2024.3411670
+R0601,B,OpenAlex,https://openalex.org/W4401835013,DOI,2024,Classification of Pneumonia via a Hybrid ZFNet-Quantum Neural Network Using a Chest X-ray Dataset,10.2174/0115734056317489240808094924
+R1390,B,OpenAlex,https://openalex.org/W7117450241,DOI,2025,A hybrid quantum–classical convolutional neural network with a quantum attention mechanism for skin cancer,10.1038/s41598-025-31122-x
+R1457,B,OpenAlex,https://openalex.org/W7163511155,DOI,2026,Bobcat-optimized hybrid quantum-classical spike-driven network for MRI-based Alzheimer’s stage prediction,10.1080/00207454.2026.2683880
+R0543,B,OpenAlex,https://openalex.org/W4386917944,DOI,2023,Remote Sensing Image Scene Classification in Hybrid Classical–Quantum Transferring CNN with Small Samples,10.3390/s23188010
+R0575,B,OpenAlex,https://openalex.org/W4403690965,DOI,2024,A novel image classification framework based on variational quantum algorithms,10.1007/s11128-024-04566-9
+R1085,B,OpenAlex,https://openalex.org/W4413277549,DOI,2025,Osteoarthritis Classification Using Hybrid Quantum Convolutional Neural Network,10.1109/access.2025.3599679
+R1045,B,OpenAlex,https://openalex.org/W4409944343,DOI,2025,Lean Classical‐Quantum Hybrid Neural Network Model for Image Classification,10.1002/qute.202400703
+R1517,B,OpenAlex,https://openalex.org/W7160315585,DOI,2026,Effective quantum convolutional neural network on symmetric complex-phase modulated RBS gate in pneumonia medical imaging diagnosis,10.1088/1402-4896/ae67b8
+R1780,B,OpenAlex,https://openalex.org/W7161548552,exact title,2026,QUANTUMSHIELD-MIS: A HYBRID QUANTUM-CRYPTOGRAPHIC FRAMEWORK FOR PROTECTING MEDICAL IMAGING DATA IN CONNECTED HEALTHCARE ENVIRONMENTS,10.5281/zenodo.20276937
+R1697,B,OpenAlex,https://openalex.org/W7167840995,DOI,2026,Mitigating measurement-induced training instability in hybrid quantum neural networks for protein classification,10.1016/j.engappai.2026.115548
+R1014,B,OpenAlex,https://openalex.org/W4413179223,DOI,2025,Hybrid quantum‐classical convolutional models for image‐based infrastructure inspection and assessment,10.1111/mice.70038
+R1024,B,OpenAlex,https://openalex.org/W4406967582,DOI,2025,Image classification by combining quantum kernel learning and tensor networks,10.1103/physreva.111.012630
+R1020,B,OpenAlex,https://openalex.org/W4409561173,DOI,2025,HyperKING: Quantum-Classical Generative Adversarial Networks for Hyperspectral Image Restoration,10.1109/tgrs.2025.3561951
+R1491,B,OpenAlex,https://openalex.org/W7124426691,DOI,2026,Comparing Emerging and Hybrid Quantum–Kolmogorov Architectures for Image Classification,10.3390/computers15010065
+R0825,B,OpenAlex,https://openalex.org/W4411406771,DOI,2025,A Hybrid Quantum-Classical Approach for Multi-Class Skin Disease Classification Using a 4-Qubit Model,10.1109/access.2025.3581030
+R1675,B,OpenAlex,https://openalex.org/W7223328685,exact title,2026,Large-Scale Quantum Kernels for Hyperspectral Data Classification,10.34734/fzj-2026-04748
+R1168,B,OpenAlex,https://openalex.org/W4411919192,DOI,2025,Quantum Machine Learning for Identifying Transient Events in X-Ray Light Curves,10.3847/1538-4357/adda43
+R1618,B,OpenAlex,https://openalex.org/W7166708193,DOI,2026,Hybrid Quantum-Classical Variational Algorithms for High-Dimensional Feature Selection,10.51483/ijaiml.6.2s.2026.127-133
+R1639,B,OpenAlex,https://openalex.org/W7202202246,DOI,2026,Hybrid quantum-classical neural networks for brain computed tomography scan diagnosis,10.11591/ijai.v15.i4.pp3342-3351
+R0840,B,OpenAlex,https://openalex.org/W4407638402,DOI,2025,A Quantum-Enhanced Artificial Neural Network Model for Efficient Medical Image Compression,10.1109/access.2025.3542807
+R1015,B,OpenAlex,https://openalex.org/W4413983117,DOI,2025,Hybrid quantum-classical deep learning framework for balanced multiclass diabetic retinopathy classification,10.1016/j.mex.2025.103605
+R1267,B,OpenAlex,https://openalex.org/W4410643680,DOI,2025,Seismic traveltime inversion with quantum annealing,10.1038/s41598-025-01188-8
+R1515,B,OpenAlex,https://openalex.org/W7168874957,DOI,2026,Edge optimized hybrid quantum-classical ensemble framework for EEG and MRI based epileptic seizure detection in IoMT,10.1038/s41598-026-60687-4
+R1668,B,OpenAlex,https://openalex.org/W7221754505,DOI,2026,Interference by Design: Embedding Moiré Beat‐Field Geometry into Variational Quantum Circuits for Brain Tumour Diagnosis,10.1002/qute.70508
+R1883,B,OpenAlex,https://openalex.org/W7125820429,DOI,2026,Quantum enhanced machine learning for medical image analysis: a hybrid approach,10.1108/aci-10-2025-0448
+R1521,B,OpenAlex,https://openalex.org/W7225778199,DOI,2026,Efficient hybrid quantum-classical neural networks generation for crop yield prediction using sequential satellite images,10.1007/s42484-026-00468-4
+R0853,B,OpenAlex,https://openalex.org/W4414606656,DOI,2025,A comparative analysis and noise robustness evaluation in quantum neural networks,10.1038/s41598-025-17769-6
+R1012,B,OpenAlex,https://openalex.org/W4416991376,DOI,2025,Hybrid quantum inception-inspired convolutional neural network for image classification,10.1007/s11227-025-08119-4
+R1522,B,OpenAlex,https://openalex.org/W7118913317,DOI,2026,Efficient quantum convolutional neural networks for image classification: overcoming hardware constraints,10.1007/s42484-026-00452-y
+R0486,B,OpenAlex,https://openalex.org/W4387258127,DOI,2023,Nonnegative/Binary matrix factorization for image classification using quantum annealing,10.1038/s41598-023-43729-z
+R0611,B,OpenAlex,https://openalex.org/W4392863715,DOI,2024,Design of a novel hybrid quantum deep neural network in INEQR images classification,10.1088/1674-1056/ad342e
+R1202,B,OpenAlex,https://openalex.org/W4409875313,DOI,2025,Quantum generative learning for high-resolution medical image generation,10.1088/2632-2153/add1a9
+R1132,B,OpenAlex,https://openalex.org/W4403446323,DOI,2024,Quantum Annealing for Complex Optimization in Satellite Communication Systems,10.1109/jiot.2024.3481373
+R0856,B,OpenAlex,https://openalex.org/W4412942519,DOI,2025,A multi-topology quantum convolutional neural network with qubit-measurement attention for image classification,10.1016/j.engappai.2025.111705
+R1612,B,OpenAlex,https://openalex.org/W7161267164,DOI,2026,Hybrid Quantum-Classical Neural Networks for Analyzing Magnetic Tile Images for Defects,10.1134/s1995080225614614
+R1648,B,OpenAlex,https://openalex.org/W7160532502,DOI,2026,Hyperspectral Anomaly Detection Using Einstein Fuzzy Computing and Quantum Neural Network,10.1109/tgrs.2026.3691164
+R1675,B,OpenAlex,https://openalex.org/W7161726887,DOI,2026,Large-Scale Quantum Kernels for Hyperspectral Data Classification,10.1109/jstars.2026.3727251
+R1117,B,OpenAlex,https://openalex.org/W4415554765,DOI,2025,Quantum machine learning for fusion of multichannel optical satellite images,10.33271/nvngu/2025-5/112
+R1349,B,OpenAlex,https://openalex.org/W7214437316,DOI,2026,A Hybrid Quantum–Classical Framework for Synthetic Data-Driven Railway Defect Prediction and Safety Enhancement,10.1061/jtepbs.teeng-9650
+R1115,B,OpenAlex,https://openalex.org/W4414816147,DOI,2025,QUANTUM CONVOLUTIONAL NEURAL NETWORK FOR PANCREATIC CANCER IMAGE CLASSIFICATION,10.24874/pes07.03a.022
+R0982,B,OpenAlex,https://openalex.org/W4405968114,DOI,2025,Hybrid Quantum Deep Learning With Superpixel Encoding for Earth Observation Data Classification,10.1109/tnnls.2024.3518108
+R1271,B,OpenAlex,https://openalex.org/W4411282170,DOI,2025,Skin cancer image classification using hybrid quantum deep learning model with BiLSTM and MobileNetV2,10.1007/s42484-025-00288-y
+R0867,B,OpenAlex,https://openalex.org/W4412912469,DOI,2025,Adversarial attacks on hybrid classical-quantum deep learning models for histopathological cancer detection,10.1063/5.0270673
+R1604,B,OpenAlex,https://openalex.org/W7203493280,DOI,2026,Hybrid Quantum-Classical Deep Learning Model for Global Cotton Yield Forecasting,10.36548/jtcsst.2026.3.019
+R0693,B,OpenAlex,https://openalex.org/W4385691116,DOI,2023,Multiclass seismic damage detection of buildings using quantum convolutional neural network,10.1111/mice.13084
+R0626,B,OpenAlex,https://openalex.org/W4400389384,DOI,2024,Enhancing the expressivity of quantum neural networks with residual connections,10.1038/s42005-024-01719-1
+R0955,B,OpenAlex,https://openalex.org/W4413956162,DOI,2025,FedQCNN: A Privacy‐Preserving Federated Quantum Convolutional Neural Network for Retinal Image Classification,10.1049/qtc2.70010
+R0674,B,OpenAlex,https://openalex.org/W4403277040,DOI,2024,Integrated Satellite-Ground Variational Quantum Sensing Networks,10.1109/mcom.005.2300844
+R0647,B,OpenAlex,https://openalex.org/W4394575402,DOI,2024,Hardware-efficient quantum principal component analysis for medical image recognition,10.1007/s11467-024-1391-x
+R1112,B,OpenAlex,https://openalex.org/W4413212721,DOI,2025,QSCDNet: A Hybrid Quantum Spectral Change Detection Network for Hyperspectral Image Change Detection,10.1109/tgrs.2025.3597636
+R1256,B,OpenAlex,https://openalex.org/W4408556437,DOI,2025,Research on image classification using quantum convolutional neural networks based on multiple approaches,10.1088/1402-4896/adc20e
+R1676,B,OpenAlex,https://openalex.org/W7169882754,DOI,2026,Layer Expansion Techniques for Quantum Neural Networks in COVID-19 Image Classification Using Expressibility and Entangling Capability,10.13052/jmm1550-4646.2233
+R0596,B,OpenAlex,https://openalex.org/W4401019701,DOI,2024,Breast Cancer Detection with Quanvolutional Neural Networks,10.3390/e26080630
+R0764,B,OpenAlex,https://openalex.org/W4399444709,DOI,2024,Quantum‐inspired Arecanut X‐ray image classification using transfer learning,10.1049/qtc2.12099
+R1375,B,OpenAlex,https://openalex.org/W7164810565,DOI,2026,A Simulation-Based Hybrid Quantum-Classical Channel Attention Network for Reliable Aircraft Skin Defect Recognition,10.3390/technologies14060361
+R1107,B,OpenAlex,https://openalex.org/W4415530268,DOI,2025,QPCNet: A hybrid quantum positional encoding and channel attention network for image classification,10.1088/1402-4896/ae176d
+R1588,B,OpenAlex,https://openalex.org/W7167012184,DOI,2026,Hybrid Quantum Capsule Network: Quantum Transformation Circuit as Vote Transformation in Image Classification,10.1109/tqe.2026.3709247
+R0442,B,OpenAlex,https://openalex.org/W4385731888,DOI,2023,Detecting Clouds in Multispectral Satellite Images Using Quantum-Kernel Support Vector Machines,10.1109/jstars.2023.3304122
+R1224,B,OpenAlex,https://openalex.org/W4409944657,DOI,2025,Quantum-Enhanced Brain Tumor Detection and Progression Prediction Using MRI Imaging,10.35882/jeeemi.v7i2.720
+R1573,B,OpenAlex,https://openalex.org/W7168170043,DOI,2026,HQDL: A Hybrid Quantum–Deep Learning Framework for Real-Time Fire Detection Using UAV Remote Sensing,10.1109/jstars.2026.3712753
+R0615,B,OpenAlex,https://openalex.org/W4394994544,DOI,2024,Dynamic Quantum Federated Learning for Satellite-Ground Integrated Systems Using Slimmable Quantum Neural Networks,10.1109/access.2024.3392429
+R0944,B,OpenAlex,https://openalex.org/W4410770202,DOI,2025,Exploiting Spatial Diversity in Earth-to-Satellite Quantum-Classical Communications,10.1109/tcomm.2025.3573448
+R1392,B,OpenAlex,https://openalex.org/W7160270430,DOI,2026,A novel diabetic retinopathy detection from fundus images using hybrid quantum convolutional neural network models,10.1038/s41598-026-49227-2
+R1728,B,OpenAlex,https://openalex.org/W7162098557,DOI,2026,Parameterized quantum circuit-enhanced graph neural networks for seismic damage prediction: Advantages under data-scarce and noisy conditions,10.1016/j.cacaie.2026.100101
+R0928,B,OpenAlex,https://openalex.org/W4407566375,DOI,2025,Edge Intelligence in Satellite-Terrestrial Networks With Hybrid Quantum Computing,10.1109/lwc.2025.3542085
+R1700,B,OpenAlex,https://openalex.org/W7127952436,DOI,2026,Modified transfer learning based variational quantum circuit for MNIST image classification,10.1080/09540091.2026.2624939
+R0980,B,OpenAlex,https://openalex.org/W4409181476,DOI,2025,Hybrid Quantum Convolutional Neural Network for CNC Machine Bearing Fault Detection Using Vibration and Acoustic Signals,10.53759/7669/jmc202505067
+R1100,B,OpenAlex,https://openalex.org/W4415457532,DOI,2025,QBrainNet: harnessing enhanced quantum intelligence for advanced brain stroke prediction from medical imaging,10.3389/fmed.2025.1677234
+R0400,B,OpenAlex,https://openalex.org/W4378619493,DOI,2023,A Quantum Machine Learning Approach to Spatiotemporal Emission Modelling,10.3390/atmos14060944
+R1982,B,OpenAlex,https://openalex.org/W7223666600,DOI,2026,Supervised Latent Restructuring for Fixed and Adaptive Quantum Kernel Learning in Small-Data Image Classification,10.1109/access.2026.3747131
+R0804,B,OpenAlex,https://openalex.org/W4395056466,DOI,2024,VIOLET: Visual Analytics for Explainable Quantum Neural Networks,10.1109/tvcg.2024.3388557
+R0637,B,OpenAlex,https://openalex.org/W4401070125,DOI,2024,Exploring Quantum Machine Learning for Enhanced Skin Lesion Classification: A Comparative Study of Implementation Methods,10.1109/access.2024.3434681
+R1420,B,OpenAlex,https://openalex.org/W7166834588,DOI,2026,An Energy-Performance Efficient Systolic Array-based Quantum Gates and Circuit for Quantum Neural Networks for Complex Image Classification Workflow Task,10.59543/jidmis.v3.466
+R0459,B,OpenAlex,https://openalex.org/W4388071627,DOI,2023,Generalized Quantum Convolution for Multidimensional Data,10.3390/e25111503
+R0578,B,OpenAlex,https://openalex.org/W4392045526,DOI,2024,AUTOMATED DETECTION OF PARKINSON’S DISEASE BASED ON HYBRID CNN AND QUANTUM MACHINE LEARNING TECHNIQUES IN MRI IMAGES,10.4015/s1016237224500054
+R0456,B,OpenAlex,https://openalex.org/W4386947892,DOI,2023,Federated quanvolutional neural network: a new paradigm for collaborative quantum learning,10.1088/2058-9565/acfc61
+R1356,B,OpenAlex,https://openalex.org/W7165017489,DOI,2026,A Hybrid Variational Quantum-Classical Neural Network for CPT-Based Prediction of Shear Wave Velocity and Soil Behaviour Type Index,10.1007/s40515-026-00951-2
+R0431,B,OpenAlex,https://openalex.org/W4385062990,DOI,2023,Classification of Potentially Hazardous Asteroids Using Supervised Quantum Machine Learning,10.1109/access.2023.3297498
+R1318,B,OpenAlex,https://openalex.org/W4415884424,DOI,2025,Variational quantum enhanced deep transfer learning for small underwater aqua species image classification,10.1038/s41598-025-22524-y
+R1555,B,OpenAlex,https://openalex.org/W7203673644,DOI,2026,Federated Quantum Machine Learning over Satellite Networks: Toward Scalable Distributed Quantum Classification,10.3390/e28080924
+R1287,B,OpenAlex,https://openalex.org/W4407149354,DOI,2025,TFOPT-WEQN: OPTIMIZED WEIGHTED EUCLIDEAN LOSS-ENABLED QUANTUM CONVOLUTIONAL NEURAL NETWORK FOR BRAIN TUMOR DETECTION AND CLASSIFICATION,10.4015/s1016237224500613
+R1007,B,OpenAlex,https://openalex.org/W4405790857,DOI,2025,Hybrid Quantum-Deep Learning Approach: Optimizing Land Cover Classification with GMM Outlier and Fusion Key Feature Selection,10.22266/ijies2025.0229.45
+R0783,B,OpenAlex,https://openalex.org/W4390928766,DOI,2024,Stable and efficient seismic impedance inversion using quantum annealing with L1 norm regularization,10.1093/jge/gxae003
+R1843,B,OpenAlex,https://openalex.org/W7163639427,DOI,2026,Quantum Machine Learning for Wireless-Powered UAV Positioning in 6G Digital Twin SAGIN With Cooperative Nano-Satellite Constellations,10.1109/jsac.2026.3700576
+R1458,B,OpenAlex,https://openalex.org/W7126270301,DOI,2026,Bone Cancer Detection in X-Ray Images Using Latent Equivariant Quantum Convolutional Networks with Atomic Orbital Search Optimization,10.1142/s0219467827500951
+R0488,B,OpenAlex,https://openalex.org/W4386132004,DOI,2023,On Quantum Hyperparameters Selection in Hybrid Classifiers for Earth Observation Data,10.1109/lgrs.2023.3308105
+R0923,B,OpenAlex,https://openalex.org/W4408535492,DOI,2025,Designing Robust Quantum Neural Networks via Optimized Circuit Metrics,10.1002/qute.202400601
+R1940,B,OpenAlex,https://openalex.org/W7201875192,DOI,2026,Quantum-inspired unitary pooling for multispectral satellite image classification,10.1007/s42484-026-00429-x
+R1563,B,OpenAlex,https://openalex.org/W4416435950,DOI,2026,Gaussian continuous-variable quantum neural networks for MedMNIST classification,10.1088/1402-4896/ae7bd1
+R1954,B,OpenAlex,https://openalex.org/W7135067418,DOI,2026,Research on fine segmentation method of hyperspectral remote sensing canopy images based on quantum-enhanced U-Net,10.1117/1.jei.35.2.023010
+R1425,B,OpenAlex,https://openalex.org/W7214571451,exact title,2026,An Integrated Threat Model: Quantum Machine Learning Attacks on Satellite Communications and a Multi-Layered Defense Framework,
+R1128,B,OpenAlex,https://openalex.org/W4416729284,DOI,2025,Quantum AI for psychiatric diagnosis: enhancing dementia classification with quantum machine learning,10.3389/fpsyt.2025.1648060
+R0518,B,OpenAlex,https://openalex.org/W4386825175,DOI,2023,"Quantum Transfer Learning for Real-World, Small, and High-Dimensional Remotely Sensed Datasets",10.1109/jstars.2023.3316306
+R0426,B,OpenAlex,https://openalex.org/W4316664315,DOI,2023,"Battleship, tomography and quantum annealing",10.1017/s0956792522000377
+R0787,B,OpenAlex,https://openalex.org/W4401331144,DOI,2024,Symmetry-guided gradient descent for quantum neural networks,10.1103/physreva.110.022406
+R1262,B,OpenAlex,https://openalex.org/W4413434399,DOI,2025,Secure IoT–Integrated Cloud–Based Medical Image Processing Using Optimized Stereoscopic Scalable Quantum CNN for Efficient Diagnosis,10.1142/s0219467827500665
+R1535,B,OpenAlex,https://openalex.org/W7128305449,DOI,2026,Enriching Earth Observation Labeled Data With Quantum Conditioned Diffusion Models,10.1109/tgrs.2026.3661445
+R0991,B,OpenAlex,https://openalex.org/W4413851537,DOI,2025,Hybrid Quantum-Assisted Deep Learning Model for Early-Stage Alzheimer’s Disease Classification Based on MRI Images,10.58496/mjbd/2025/011
+R1853,B,OpenAlex,https://openalex.org/W7160414702,DOI,2026,Quantum Neural Networks for Symbol Recovery in Long-Haul Terahertz Communication Systems,10.1109/twc.2026.3688553
+R1245,B,OpenAlex,https://openalex.org/W4406817621,DOI,2025,QuantumNet: An enhanced diabetic retinopathy detection model using classical deep learning-quantum transfer learning,10.1016/j.mex.2025.103185
+R0540,B,OpenAlex,https://openalex.org/W4388661989,DOI,2023,Redox-Based Defect Detection in Packed DNA: Insights from Hybrid Quantum Mechanical/Molecular Mechanics Molecular Dynamics Simulations,10.1021/acs.jctc.3c01013
+R1529,B,OpenAlex,https://openalex.org/W7165954449,DOI,2026,Enhanced brain tumour prediction using quantum: a hybrid deep learning approach,10.1038/s41598-026-51263-x
+R1078,B,OpenAlex,https://openalex.org/W4408408974,DOI,2025,Optimal satellite selection using quantum convolutional autoencoder for low-cost GNSS receiver applications,10.1038/s41598-025-91959-0
+R1692,B,OpenAlex,https://openalex.org/W7163058209,DOI,2026,Mango leaf disease classification using a hybrid model of ResNet50 and quantum machine learning,10.3389/fsufs.2026.1837661
+R1415,B,OpenAlex,https://openalex.org/W7214208014,DOI,2026,Alzheimer's detection using quanvolutional neural networks with federated training,10.3389/fnins.2026.1904876
+R1647,B,OpenAlex,https://openalex.org/W7126035353,DOI,2026,"Hydrochemistry and modeling nitrate concentration in farmland groundwater under different hydrological seasons by integrating hybrid quantum-classical ML, virtual sample generation and AlphaEarth Foundation",10.5194/hess-30-5647-2026
+R0622,B,OpenAlex,https://openalex.org/W4403297093,DOI,2024,Enforcing exact permutation and rotational symmetries in the application of quantum neural networks on point cloud datasets,10.1103/physrevresearch.6.043028
+R1314,B,OpenAlex,https://openalex.org/W4407572104,DOI,2025,"Unconditionally Secure, Wireless-Wired Ground–Satellite–Ground Communication Networks Utilizing Classical & Quantum Noise",10.1142/s0219477525500324
+R1211,B,OpenAlex,https://openalex.org/W4416421143,DOI,2025,Quantum neural networks in practice: a comparative study with classical models from standard data sets to industrial images,10.1007/s42484-025-00336-7
+R1455,B,OpenAlex,https://openalex.org/W7162010138,DOI,2026,Benchmarking a Tunable Quantum Neural Network on Trapped-Ion and Superconducting Hardware,10.1103/9bp2-42v3
+R1083,B,OpenAlex,https://openalex.org/W4408097026,DOI,2025,Optimizing quantum convolutional neural network architectures for arbitrary data dimension,10.3389/fphy.2025.1529188
+R1090,B,OpenAlex,https://openalex.org/W4416331828,DOI,2025,Photonic quantum convolutional neural networks with adaptive state injection,10.1117/1.ap.7.6.066012
+R1233,B,OpenAlex,https://openalex.org/W4411019517,DOI,2025,Quantum-Enhanced Water Quality Monitoring: Exploiting $\Phi$ Sat-2 Data With Quanvolution,10.1109/lgrs.2025.3576677
+R1658,B,OpenAlex,https://openalex.org/W4388076293,DOI,2023,Implementation of a quantum machine learning model for the categorization and analysis of COVID-19 cases,10.3233/jifs-233633
+R0797,B,OpenAlex,https://openalex.org/W4392477584,DOI,2024,Understanding Logical-Shift Error Propagation in Quanvolutional Neural Networks,10.1109/tqe.2024.3372880
+R1885,B,OpenAlex,https://openalex.org/W7164355536,DOI,2026,Quantum image representation-based quantum neural networks for binary classification,10.1007/s11227-026-08621-3
+R1980,B,OpenAlex,https://openalex.org/W7125917163,DOI,2026,Stokes Parameters and Dual Classical-Quantum Signaling,10.1109/tcomm.2026.3658405
+R0989,B,OpenAlex,https://openalex.org/W4409985451,DOI,2025,Hybrid Quantum ResNet for Time Series Classification,10.1109/tetc.2025.3563944
+R1316,B,OpenAlex,https://openalex.org/W4408305071,DOI,2025,Utilizing Quantum Annealing in Computed Tomography Image Reconstruction,10.1109/tqe.2025.3549305
+R0468,B,OpenAlex,https://openalex.org/W4387187604,DOI,2023,Hybrid quantum ResNet for car classification and its hyperparameter optimization,10.1007/s42484-023-00123-2
+R1540,B,OpenAlex,https://openalex.org/W7160318904,DOI,2026,Evaluating Quantum Machine Learning for GIS-Based Land Suitability Analysis: A Case Study of Reforestation,10.52939/ijg.v22i4.4943
+R0595,B,OpenAlex,https://openalex.org/W4385792513,DOI,2023,Brain Tumour Classification Using Quantum Support Vector Machine Learning Algorithm,10.1080/03772063.2023.2245350
+R1284,B,OpenAlex,https://openalex.org/W4408320156,DOI,2025,Subspace preserving quantum convolutional neural network architectures,10.1088/2058-9565/adbf43
+R1830,B,OpenAlex,https://openalex.org/W7155042564,DOI,2026,Quantum Kernelized DeepVision: A robust 3D U-Net framework for early detection of Primary Hyperoxaluria Type 1 in renal MRI,10.1016/j.jestch.2026.102386
+R0525,B,OpenAlex,https://openalex.org/W3185647090,DOI,2023,Quantum deep learning by sampling neural nets with a quantum annealer,10.1038/s41598-023-30910-7
+R0683,B,OpenAlex,https://openalex.org/W4403183275,DOI,2024,Local Binary and Multiclass SVMs Trained on a Quantum Annealer,10.1109/tqe.2024.3475875
+R1961,B,OpenAlex,https://openalex.org/W7203765235,DOI,2026,Rheumatoid arthritis classification using hybrid pretrained quantum convolutional neural network,10.3389/frai.2026.1794495
+R1886,B,OpenAlex,https://openalex.org/W7134810714,DOI,2026,Quantum kernel machine learning for autonomous materials science,10.1063/5.0304141
+R0765,B,OpenAlex,https://openalex.org/W4390670607,DOI,2024,Quantum‐inspired hybrid algorithm for image classification and segmentation: Q‐Means ++ max‐cut method,10.1002/ima.23015
+R1195,B,OpenAlex,https://openalex.org/W4414588747,DOI,2025,Quantum annealing for linear spectral unmixing: a proof-of-concept,10.1080/01431161.2025.2557584
+R1487,B,OpenAlex,https://openalex.org/W7196945002,DOI,2026,Comparative Analysis Between Classical CNNs and Quantum Convolutional Neural Networks for Cacao Pod Disease Classification,10.1109/access.2026.3721134
+R0705,B,OpenAlex,https://openalex.org/W4391842519,DOI,2024,Optimizing Multidimensional Pooling for Variational Quantum Algorithms,10.3390/a17020082
+R1238,B,OpenAlex,https://openalex.org/W4408097915,DOI,2025,Quantum-annealing-assisted surface-consistent phase and amplitude refraction residuals estimation,10.1190/tle44030178.1
+R1156,B,OpenAlex,https://openalex.org/W4403758921,DOI,2024,Quantum Few-Shot Image Classification,10.1109/tcyb.2024.3476339
+R0973,B,OpenAlex,https://openalex.org/W4409292894,DOI,2025,Harnessing quantum extreme learning machines for image classification,10.1103/physrevapplied.23.044024
+R1965,B,OpenAlex,https://openalex.org/W7169601242,DOI,2026,SAFE machine learning with variational quantum classifiers,10.1080/02331888.2026.2703799
+R0492,B,OpenAlex,https://openalex.org/W4390611588,DOI,2024,"Pneumonia detection by binary classification: classical, quantum, and hybrid approaches for support vector machine (SVM)",10.3389/fcomp.2023.1286657
+R1046,B,OpenAlex,https://openalex.org/W4410835830,DOI,2025,Let the quantum creep in: designing quantum neural network models by gradually swapping out classical components,10.1007/s42484-025-00287-z
+R1935,B,OpenAlex,https://openalex.org/W7203762723,DOI,2026,Quantum-enhanced deep learning models for automated defect detection in materials,10.3389/frai.2026.1872978
+R2000,B,OpenAlex,https://openalex.org/W7140317272,DOI,2026,Towards efficient semiconductor fault diagnosis: integrating classical and quantum convolutional neural networks on wafer maps,10.1088/1402-4896/ae5768
+R1381,B,OpenAlex,https://openalex.org/W7172396645,DOI,2026,A class-wise quantum relational calibration network for brain tumor diagnosis,10.1038/s41598-026-61891-y
+R1317,B,OpenAlex,https://openalex.org/W4406101810,DOI,2025,Variational Shadow Quantum Circuits Assisted Quantum Convolutional Neural Network,10.1002/qute.202400510
+R1810,B,OpenAlex,https://openalex.org/W7148485909,DOI,2026,"Quantum Convolutional Neural Networks: A Survey on Architectures, Applications, and Future Directions",10.1109/tnnls.2026.3677762
+R1785,B,OpenAlex,https://openalex.org/W7154619899,DOI,2026,QXRNet: a hybrid CNN–QNN model with resolution-conditioned feature extraction and variational quantum circuit,10.1007/s42484-026-00377-6
+R0609,B,OpenAlex,https://openalex.org/W4402520776,DOI,2024,Deep Revamped Quantum Convolutional Neural Network on Fashion MNIST Dataset,10.56294/dm2024.358
+R0592,B,OpenAlex,https://openalex.org/W7217233622,exact title,2023,Binary Image Classification on Fashion-MNIST Using TensorFlow-Quantum and CIRQ,
+R1270,B,OpenAlex,https://openalex.org/W4410437982,DOI,2025,Simple Hamiltonian dynamics as a powerful resource for image classification,10.1103/physreva.111.052432
+R0874,B,OpenAlex,https://openalex.org/W4410614134,DOI,2025,An Interpretable Quantum Adjoint Convolutional Layer for Image Classification,10.1109/tcyb.2025.3567090
+R1218,B,OpenAlex,https://openalex.org/W4401691541,DOI,2024,Quantum-Assisted Hierarchical Fuzzy Neural Network for Image Classification,10.1109/tfuzz.2024.3435792
+R0494,B,OpenAlex,https://openalex.org/W4327743729,DOI,2023,Practical overview of image classification with tensor-network quantum circuits,10.1038/s41598-023-30258-y
+R1303,B,OpenAlex,https://openalex.org/W7115183030,DOI,2025,The potential application of quantum annealing for solving the problem of synchronous inversion in the presence of multimodal a priori information on the estimated elasticity characteristics,10.1088/1612-202x/ae210e
+R0726,B,OpenAlex,https://openalex.org/W4403277819,DOI,2024,Quantum Backbone Networks for Hybrid Quantum Dataframe Transmission,10.1109/mcom.002.2300818
+R0727,B,OpenAlex,https://openalex.org/W4400583561,DOI,2024,Quantum Bayes classifiers and their application in image classification,10.1103/physreva.110.012433
+R1666,B,OpenAlex,https://openalex.org/W7160068698,DOI,2026,Intensively Quantized Integrated Fuzzy Neural Network for High-Accuracy Image Classification,10.1109/tfuzz.2026.3689929
+R1765,B,OpenAlex,https://openalex.org/W7139927249,DOI,2026,QMDUC: quantum multi-channel data uploading convolution for image classification,10.1088/1402-4896/ae5579
+R0484,B,OpenAlex,https://openalex.org/W4391080187,DOI,2023,Multiclass Image Classification Based on Quantum-Inspired Convolutional Neural Network,10.32782/cmis/3392-15
+R1450,B,OpenAlex,https://openalex.org/W7162296230,DOI,2026,"Band gap engineering in Al, Cu, N and Al/Cu Co-doped ZnO thin films: experimental study and quantum machine learning prediction",10.1038/s41598-026-55151-2
+R1240,B,OpenAlex,https://openalex.org/W4414263056,DOI,2025,Quantum-enhanced brain tumor detection using QSVM and VQC,10.1142/s0129183125430041
+R1797,B,OpenAlex,https://openalex.org/W7221760116,DOI,2026,Quantum Annealing for Resource Allocation in Next-Generation Wireless Communication Networks: A QUBO Modeling Guide,10.1109/ojcoms.2026.3743851
+R1102,B,OpenAlex,https://openalex.org/W4408791854,DOI,2025,QCACNN: A Quantum Convolutional Neural Network Algorithm for Traffic Sign Recognition in Carbon-Intelligent Electric Vehicles,10.1109/jiot.2025.3553897
+R1872,B,OpenAlex,https://openalex.org/W7161783054,DOI,2026,Quantum classical convolutional neural network using ResNet-18 and feature optimization for multiclass skin lesion classification,10.1007/s44163-026-01384-z
+R1326,B,OpenAlex,https://openalex.org/W7169768074,exact title,2026,A Comparative Multi-Modality Evaluation of Ensemble Machine Learning and Variational Quantum Classification for Alzheimer's Disease Prediction,10.5281/zenodo.21448241
+R1474,B,OpenAlex,https://openalex.org/W4414271316,DOI,2025,CQH-MPN: A Classical–Quantum Hybrid Prototype Network With Fuzzy Proximity-Based Classification for Early Glaucoma Diagnosis,10.1109/jbhi.2025.3610855
+R0634,B,OpenAlex,https://openalex.org/W4389319222,DOI,2023,Exploiting the Quantum Advantage for Satellite Image Processing: Review and Assessment,10.1109/tqe.2023.3338970
+R1327,B,OpenAlex,https://openalex.org/W7201878463,DOI,2026,A Comparative Performance Evaluation of Classical and Quantum-Based Deep Learning Models in the Classification of Breast Cancer Histopathological Images,10.3390/math14162865
+R1393,B,OpenAlex,https://openalex.org/W7163941190,DOI,2026,A novel noise-resilient quantum-classical vision transformer with quantum state tomography for high-precision lung cancer classification,10.1016/j.compeleceng.2026.111287
+R1756,B,OpenAlex,https://openalex.org/W7166649354,DOI,2026,QCLight: A Unified Quantum-Classical Optical Communication System via BB84 and Pulse Position Modulation,10.1109/jsac.2026.3708625
+R0710,B,OpenAlex,https://openalex.org/W4403547884,DOI,2024,Pre-trained quantum convolutional neural network for COVID-19 disease classification using computed tomography images,10.7717/peerj-cs.2343
+R0854,B,OpenAlex,https://openalex.org/W4409476515,DOI,2025,"A comparative study of Q-Seg, quantum-inspired techniques, and U-Net for crack image segmentation",10.1515/teme-2025-0017
+R0419,B,OpenAlex,https://openalex.org/W4366828840,DOI,2023,Artificial Intelligence Based COVID-19 Detection and Classification Model on Chest X-ray Images,10.3390/healthcare11091204
+R1479,B,OpenAlex,https://openalex.org/W7120016541,DOI,2026,Change map of flood detection using attention mechanism assisted quantum convolutional neural network utilising SAR and optical images,10.1080/19479832.2026.2613394
+R1429,B,OpenAlex,https://openalex.org/W4412375086,DOI,2025,An Unsupervised Machine Learning to Optimize Hybrid Quantum Noise Clusters for Gaussian Quantum Channel,10.1109/tgcn.2025.3587144
+R1280,B,OpenAlex,https://openalex.org/W4408893097,DOI,2025,Structure of Novel Phosphonium-Based Ionic Liquids with S and O Substitutions from Experiments and a Mixed Quantum-Classical Approach,10.1021/acs.jpcb.5c00129
+R1642,B,OpenAlex,https://openalex.org/W7130403397,DOI,2026,Hybrid quantum-inspired fuzzy U-net with Giza pyramid construction optimization for pulmonary emphysema classification,10.1007/s44443-025-00449-w
+R1766,B,OpenAlex,https://openalex.org/W7155376252,DOI,2026,QML-360°: Permutation-Equivariant Quantum Graph Learning for 360° Image Classification with Distributed Training,10.1109/mmul.2026.3685912
+R1290,B,OpenAlex,https://openalex.org/W4405714438,DOI,2024,The Application of Quantum Pre-processing Filter for Binary Image Classification with Small Samples,10.47852/bonviewjdsis42024229
+R1978,B,OpenAlex,https://openalex.org/W7152152420,DOI,2026,Squid–transmon quantum hardware simulation with deep learning for pancreatic radiotherapy image classification,10.1007/s11128-026-05144-x
+R0559,B,OpenAlex,https://openalex.org/W4390345876,DOI,2023,Vertebra Segmentation Based Vertebral Compression Fracture Determination from Reconstructed Spine X-Ray Images,10.37391/ijeer.110445
+R1939,B,OpenAlex,https://openalex.org/W7166523848,DOI,2026,Quantum-inspired squeeze-and-excitation in a time-conditioned U-Net for satellite image cloud removal,10.3389/frai.2026.1808611
+R0746,B,OpenAlex,https://openalex.org/W4394673330,DOI,2024,Quantum Optimization Methods for Satellite Mission Planning,10.1109/access.2024.3402990
+R1483,B,OpenAlex,https://openalex.org/W4415056640,DOI,2026,Classical neural networks on quantum devices via tensor network disentanglers: A case study in image classification,10.1103/fmps-tjwy
+R0409,B,OpenAlex,https://openalex.org/W4386757181,DOI,2023,Adaptation of a channelized Hotelling observer model to accommodate anthropomorphic backgrounds and moving test objects in X‐ray angiography,10.1002/mp.16686
+R2014,B,OpenAlex,https://openalex.org/W7220849680,DOI,2026,VQMedNet NISQ aware quantum feature embedding with QFeatEmbed VQC for MRI and CT disease diagnosis,10.1007/s10791-026-10627-7
+R0757,B,OpenAlex,https://openalex.org/W4401109563,DOI,2024,Quantum-Assisted Joint Caching and Power Allocation for Integrated Satellite-Terrestrial Networks,10.1109/tnse.2024.3435444
+R1312,B,OpenAlex,https://openalex.org/W4406792055,DOI,2025,"Ultra-broadband, ultra-narrowband, and ultra-passband composite polarization half-wave plates, ultra-broadband composite polarization -rotators, and quantum-classical analogy",10.1364/oe.545605
+R1265,B,OpenAlex,https://openalex.org/W4410417736,DOI,2025,Seismic Wave Propagation Simulation With Quantum Computing,10.1029/2024jh000473
+R1734,B,OpenAlex,https://openalex.org/W7202381494,DOI,2026,Potential Energy-Constrained Quantum Hybrid Attention Network for Hyperspectral Anomaly Detection,10.1109/tgrs.2026.3723398
+R0627,B,OpenAlex,https://openalex.org/W4402626657,DOI,2024,Entanglement From Sky: Optimizing Satellite-Based Entanglement Distribution for Quantum Networks,10.1109/tnet.2024.3456789
+R1236,B,OpenAlex,https://openalex.org/W7108222392,DOI,2025,Quantum-Optimized Probabilistic U-Net With Quantum Entropy Calibration and Active Annotation for Reliable Sparse-Label MRI Brain Lesion Segmentations,10.1109/access.2025.3639179
+R1738,B,OpenAlex,https://openalex.org/W4407244919,DOI,2026,Pre-stack and post-stack seismic inversion using quantum computing,10.1190/geo-2025-0186
+R1311,B,OpenAlex,https://openalex.org/W4413754837,DOI,2025,UQML Based Precoder Optimization for RSMA-LEO Satellite Networks,10.1109/lwc.2025.3603334
+R0432,B,OpenAlex,https://openalex.org/W4384525236,DOI,2023,Classification of knee osteoarthritis based on quantum-to-classical transfer learning,10.3389/fphy.2023.1212373
+R0632,B,OpenAlex,https://openalex.org/W4400364415,DOI,2024,Evaluation of VQC-LSTM for disability forecasting in multiple sclerosis using sequential multisequence MRI,10.1007/s42484-024-00171-2
+R1219,B,OpenAlex,https://openalex.org/W4405441003,DOI,2024,Quantum-Assisted Online Task Offloading and Resource Allocation in MEC-Enabled Satellite-Aerial-Terrestrial Integrated Networks,10.1109/tmc.2024.3519060
+R1146,B,OpenAlex,https://openalex.org/W4406857830,DOI,2025,Quantum Computing-Accelerated Kalman Filtering for Satellite Clusters: Algorithms and Comparative Analysis,10.1109/ojcs.2025.3535081
+R1081,B,OpenAlex,https://openalex.org/W4413468515,DOI,2025,Optimized Quantum CNN With Improvised iHow Algorithm for MRI-Based Dementia Diagnosis,10.1109/access.2025.3598935
+R1825,B,OpenAlex,https://openalex.org/W7214632226,DOI,2026,Quantum Intelligence-Driven Dynamic Clustering for 6G Mega-LEO Satellite Constellation Networks,10.3390/electronics15215043
+R0389,B,OpenAlex,https://openalex.org/W4412584524,DOI,2025,"Artificial intelligence in seismic data processing: Applications, challenges, and future directions in the oil and gas sector",10.51594/estj.v6i6.1975
+R1812,B,OpenAlex,https://openalex.org/W4416148870,DOI,2025,Quantum Deep Reinforcement Learning for URLLC Satellite-Air-Ground Integrated Networks With Digital Twin Applications,10.1109/jiot.2025.3632060
+R0875,B,OpenAlex,https://openalex.org/W4404635732,DOI,2024,An algorithm for solving a 1D seismic data inversion problem on quantum or digital annealers in the presence of a priori information on layer parameters specified by arbitrary functions,10.1088/1612-202x/ad914c
+R0822,B,OpenAlex,https://openalex.org/W4406012123,DOI,2025,A Hybrid Noise Approach to Modeling of Free-Space Satellite Quantum Communication Channel for Continuous-Variable QKD,10.1109/tgcn.2024.3525297
+R1832,B,OpenAlex,https://openalex.org/W7170171458,DOI,2026,Quantum Key Distribution-as-a-Service (QKDaaS) for Smart Megacities: A Satellite-Based Framework and Performance Benchmarking,10.1109/access.2026.3716359
+R1861,B,OpenAlex,https://openalex.org/W7128478931,DOI,2026,Quantum Reinforcement Learning With Classical Policy Deployment for Resource Allocation in Multibeam GEO–LEO Satellite Networks,10.1109/jiot.2026.3663363
+R0872,B,OpenAlex,https://openalex.org/W4407638350,DOI,2025,An Improved Convolutional Neural Networks: Quantum Pseudo-Transposed Convolutional Neural Networks,10.1109/access.2025.3543164
+R1558,B,OpenAlex,https://openalex.org/W7134941106,exact title,2026,Friendly Introduction to Quantum and Quantum-Inspired Machine Learning,10.5281/zenodo.18946283
+R1552,B,OpenAlex,https://openalex.org/W7224216978,DOI,2026,Fast Masked Quantum Tyrannosaurus Convolutional Attention Network Optimized Dual‐Port Dual‐Band 28/34 GHz MIMO Microstrip Antenna for High‐Efficiency Satellite Communication,10.1029/2026rs008809
+R1672,B,OpenAlex,https://openalex.org/W4414683965,DOI,2026,Iterative Quantum Feature Maps,10.1002/qute.202500866
+R1325,B,OpenAlex,https://openalex.org/W7204457644,DOI,2026,A Comprehensive Review on Quantum Computing Models for Alzheimer’s Disease Prediction,10.5935/jetia.v12i60.4038
+R1969,B,OpenAlex,https://openalex.org/W7220840860,DOI,2026,SUSQA: A sustainability accounting protocol for quantum federated learning,10.1016/j.suscom.2026.101488
+R1915,B,OpenAlex,https://openalex.org/W7148575662,DOI,2026,"Quantum-Enhanced Multimodal Fusion Networks for Integrated Cancer Diagnosis: Combining CT, Genomics, and Clinical Records",10.3390/a19040279
+R1454,B,OpenAlex,https://openalex.org/W7128902927,DOI,2026,Benchmarking MedMNIST dataset on real quantum hardware,10.1038/s41598-026-35605-3
+R1819,B,OpenAlex,https://openalex.org/W7203684964,DOI,2026,Quantum Fusion Learning for 6G Networks With Kolmogorov–Arnold Networks,10.1109/tnse.2026.3725065
+R0499,B,OpenAlex,https://openalex.org/W4376630809,DOI,2023,Quantum AI simulator using a hybrid CPU–FPGA approach,10.1038/s41598-023-34600-2
+R0962,B,OpenAlex,https://openalex.org/W4407427631,DOI,2025,HNN-QCn: Hybrid Neural Network with Multiple Backbones and Quantum Transformation as Data Augmentation Technique,10.3390/ai6020036
+R1800,B,OpenAlex,https://openalex.org/W7225000896,DOI,2026,"Quantum Computing for Cardiovascular Imaging: A Review of Emerging Applications, Challenges and Future Perspectives",10.14569/ijacsa.2026.0171076
+R1881,B,OpenAlex,https://openalex.org/W7212157693,DOI,2026,Quantum deep convolutional neural networks for damage classification,10.1016/j.cacaie.2026.100217
+R1801,B,OpenAlex,https://openalex.org/W7214224269,DOI,2026,Quantum Computing for Healthcare Decision Support,10.1109/mnano.2026.3728350
+R1228,B,OpenAlex,https://openalex.org/W4413981801,DOI,2025,Quantum-Enhanced Dual-Backbone Architecture for Accurate Gastrointestinal Disease Detection Using Endoscopic Imaging,10.3390/biomedinformatics5030051
+R1773,B,OpenAlex,https://openalex.org/W7117658420,DOI,2025,QU-Net: Quantum-Enhanced U-Net for Self Supervised Embedding and Classification of Skin Cancer Images,10.3390/bdcc10010012
+R0408,B,OpenAlex,https://openalex.org/W4323044453,DOI,2023,Accurate Image Multi-Class Classification Neural Network Model with Quantum Entanglement Approach,10.3390/s23052753
+R1099,B,OpenAlex,https://openalex.org/W4395001524,DOI,2025,Q-SupCon: Quantum-Enhanced Supervised Contrastive Learning Architecture within the Representation Learning Framework,10.1145/3660647
+R1934,B,OpenAlex,https://openalex.org/W7212250787,DOI,2026,Quantum-enhanced deep learning for elastographic image-based characterization of cutaneous and subcutaneous masses,10.3389/fmed.2026.1925092
+R1560,B,OpenAlex,https://openalex.org/W7128691894,DOI,2026,Fundus imaging based quantum computing: Grading of severity of vision threatening diabetic retinopathy,10.1016/j.imu.2026.101744
+R0476,B,OpenAlex,https://openalex.org/W4315574499,DOI,2023,Implementing Magnetic Resonance Imaging Brain Disorder Classification via AlexNet–Quantum Learning,10.3390/math11020376
+R1816,B,OpenAlex,https://openalex.org/W4413017683,DOI,2025,Quantum Federated Learning in Healthcare: The Shift From Development to Deployment and From Models to Data,10.1109/jbhi.2025.3596156
+R1916,B,OpenAlex,https://openalex.org/W7204190934,DOI,2026,Quantum-Enhanced Neural Networks For Brain Stroke Classification: A Comparative Study Of Classical And Hybrid Approaches,10.51483/ijaiml.6.7s.2026.300-312
+R1708,B,OpenAlex,https://openalex.org/W7169788218,DOI,2026,Noise-Aware and Statistically Validated Dual-Branch Quantum Feature Learning for Robust Skin Lesion Classification,10.1109/access.2026.3714913
+R0391,B,OpenAlex,https://openalex.org/W7164134595,DOI,2026,Quantum-Assisted Deep Learning for Fault Detection and Diagnosis in Distributed Sensor Networks,10.3390/signals7030055
+R1937,B,OpenAlex,https://openalex.org/W7168465458,DOI,2026,Quantum-infused deep learning for dual-task thyroid ultrasound diagnostics,10.36922/aih026050007
+R1737,B,OpenAlex,https://openalex.org/W4414685056,DOI,2026,"Practical insights on the effect of different encodings, ansätze and measurements in quantum and hybrid convolutional neural networks",10.1007/s42484-026-00382-9
+R1212,B,OpenAlex,https://openalex.org/W4414609018,DOI,2025,Quantum optimization for multi-target Active Debris Removal missions,10.1140/epjqt/s40507-025-00409-3
+R1009,B,OpenAlex,https://openalex.org/W4412490604,DOI,2025,Hybrid classical and quantum computing for enhanced glioma tumor classification using TCGA data,10.1038/s41598-025-97067-3
+R1103,B,OpenAlex,https://openalex.org/W4413822417,DOI,2025,QCL-LNF: A Spatiotemporal Quantum CNN-LSTM Model for Long-Term NDVI Forecasting,10.1109/tgrs.2025.3604007
+R0502,B,OpenAlex,https://openalex.org/W4315606674,DOI,2023,Quantum Computing in Image Processing,10.3233/atde221232
+R1862,B,OpenAlex,https://openalex.org/W7160860873,DOI,2026,Quantum SVM-driven framework for accurate brain stroke classification,10.1038/s41598-026-51942-9
+R1310,B,OpenAlex,https://openalex.org/W4414609952,DOI,2025,Transfer Entropy and O-Information to Detect Grokking in Tensor Network Multi-Class Classification Problems,10.3390/technologies13100438
+R1419,B,OpenAlex,https://openalex.org/W7203821124,DOI,2026,"An End-to-End Quantum Interpretable Computer Vision Model Based on CNNs, FCMs, and Backpropagation",10.1109/access.2026.3725596
+R0507,B,OpenAlex,https://openalex.org/W4283813083,DOI,2023,Quantum Fourier Convolutional Network,10.1145/3514249
+R1432,B,OpenAlex,https://openalex.org/W7161059605,DOI,2026,An effective quantum federated learning approach for dynamic classification using realistic case studies and IBMQ implementation,10.1007/s44443-026-00784-6
+R1945,B,OpenAlex,https://openalex.org/W7203685120,DOI,2026,Quantum–deep hybrid architecture combining VQCs and CNNs for multimodal healthcare signal and image processing,10.1016/j.fraope.2026.100742
+R0891,B,OpenAlex,https://openalex.org/W4412724838,DOI,2025,Binary and Multi-Class Classification of Colorectal Polyps Using CRP-ViT: A Comparative Study Between CNNs and QNNs,10.3390/life15071124
+R0527,B,OpenAlex,https://openalex.org/W3205748086,DOI,2023,Quantum face recognition protocol with ghost imaging,10.1038/s41598-022-25280-5
+R0698,B,OpenAlex,https://openalex.org/W4402844014,DOI,2024,Occupation-number quantum-subspace-expansion approach to computing the single-particle Green function: An opportunity for noise filtering,10.1103/physreva.110.032624
+R0542,B,OpenAlex,https://openalex.org/W4379470952,DOI,2023,Remora Namib Beetle Optimization Enabled Deep Learning for Severity of COVID-19 Lung Infection Identification and Classification Using CT Images,10.3390/s23115316
+R1360,B,OpenAlex,https://openalex.org/W7143373034,DOI,2026,A New Feature Set for Texture-Based Classification of Remotely Sensed Images in a Quantum Framework,10.3390/jimaging12040149
+R0930,B,OpenAlex,https://openalex.org/W4407697259,DOI,2025,Effective quantum feature maps in quantum extreme reservoir computation from the X Y model,10.1103/physreva.111.022431
+R1656,B,OpenAlex,https://openalex.org/W4417283128,DOI,2026,Impact of ionization potential depression on single particle imaging,10.1103/6vbz-cxkn
+R1777,B,OpenAlex,https://openalex.org/W7133133689,exact title,2026,QUANTUM-ENHANCED FEATURE EXTRACTION (QUFEX): A CONCEPTUAL FRAMEWORK FOR PRECISION ATMOSPHERIC RIVER ANALYSIS,10.5281/zenodo.18823767
+R1656,B,OpenAlex,https://openalex.org/W7124919680,exact title,2026,Impact of ionization potential depression on single particle imaging,10.3204/pubdb-2025-02222
+R1656,B,OpenAlex,https://openalex.org/W7124141884,exact title,2026,Impact of ionization potential depression on single particle imaging,10.3204/pubdb-2026-00261
+R1963,B,OpenAlex,https://openalex.org/W7165780815,DOI,2026,Robust and efficient quantum reservoir computing with a discrete time crystal,10.1103/w2w9-c944
+R1080,B,OpenAlex,https://openalex.org/W4414110663,DOI,2025,Optimized DenseNet121 and Quantum PennyLane Fusion for Explainable Skin Disease Recognition and Classification,10.1109/access.2025.3608217
+R0794,B,OpenAlex,https://openalex.org/W4393171294,DOI,2024,Toward Hybrid Classical Deep Learning-Quantum Methods for Steganalysis,10.1109/access.2024.3381615
+R0501,B,OpenAlex,https://openalex.org/W4366827156,DOI,2023,Quantum Computing Meets Deep Learning: A Promising Approach for Diabetic Retinopathy Classification,10.3390/math11092008
+R0687,B,OpenAlex,https://openalex.org/W4405610901,DOI,2024,Mechanism of proton release during water oxidation in Photosystem II,10.1073/pnas.2413396121
+R0608,B,OpenAlex,https://openalex.org/W4387695976,DOI,2023,Deep learning-based cancer disease classification using Gene Expression Data,10.32629/jai.v7i1.734
+R0475,B,OpenAlex,https://openalex.org/W4387667490,DOI,2023,Impact of the form of weighted networks on the quantum extreme reservoir computation,10.1103/physreva.108.042609
+R1926,B,OpenAlex,https://openalex.org/W7167507103,DOI,2026,Quantum-Inspired Reinforcement Learning for Adaptive Semiconductor Wafer Probing in Multi-Die Environments,10.58346/jowua.2026.i2.017
+R1253,B,OpenAlex,https://openalex.org/W4407203538,DOI,2025,Remote cooling of spin-ensembles through a spin-mechanical hybrid interface,10.1038/s41534-025-00968-4
+R1772,B,OpenAlex,https://openalex.org/W7167266212,DOI,2026,QT-EMDF: Quantum Transformer with Edge Deployment for Multimodal Prostate Disease Classification,10.1007/s44196-026-01448-z
+R1543,B,OpenAlex,https://openalex.org/W4415348745,DOI,2026,Experimental data reuploading with provable enhanced learning capabilities,10.1126/sciadv.aeb1397
+R0457,B,OpenAlex,https://openalex.org/W4386483254,DOI,2023,Free-Space and Fiber-Integrated Measurement-Device-Independent Quantum Key Distribution under High Background Noise,10.1103/physrevlett.131.100802
+R0877,B,OpenAlex,https://openalex.org/W4416119721,DOI,2025,An explainable hybrid deep learning system for tuberculosis detection with Grad-CAM,10.1007/s10791-025-09791-z
+R1991,B,OpenAlex,https://openalex.org/W7125824047,DOI,2026,Topological robustness of classical and quantum optical skyrmions in atmospheric turbulence,10.1038/s41467-026-68751-3
+R0628,B,OpenAlex,https://openalex.org/W4394811194,DOI,2024,Entropy Regularized Nonlinear Joint PP–PS AVO Inversion Using Zoeppritz Equations,10.1109/tgrs.2024.3388579
+R0434,B,OpenAlex,https://openalex.org/W4385898130,DOI,2023,Color-Tuning Mechanism of the Lit Form of Orange Carotenoid Protein,10.14348/molcells.2023.2186
+R0737,B,OpenAlex,https://openalex.org/W4395067541,DOI,2024,Quantum Fourier networks for solving parametric PDEs,10.1088/2058-9565/ad42ce
+R0556,B,OpenAlex,https://openalex.org/W4387311157,DOI,2023,Universal adversarial perturbations for multiple classification tasks with quantum classifiers,10.1088/2632-2153/acffa3
+R1933,B,OpenAlex,https://openalex.org/W7196923798,DOI,2026,Quantum-enhanced deep learning for Parkinson’s disease classification,10.1038/s41598-026-69594-0
+R0871,B,OpenAlex,https://openalex.org/W4415397543,DOI,2025,An Evaluation of FRQI and NEQR Encoding Using QCNN for Forecasting Tropical Cyclone Intensity,10.13053/cys-29-3-5448
+R1285,B,OpenAlex,https://openalex.org/W4414082504,DOI,2025,Surface-Driven Electron Localization and Defect Heterogeneity in Ceria,10.1021/jacs.5c10679
+R0621,B,OpenAlex,https://openalex.org/W4395036825,DOI,2024,Electro-optomechanical entanglement in two coupled optical cavities with an LC microwave circuit,10.1364/josab.519837
+R1263,B,OpenAlex,https://openalex.org/W4416797329,DOI,2025,Secure Quantum Key Distribution Over VLC Networks for Next-Generation Smart Cities,10.1007/s44227-025-00077-w
+R1537,B,OpenAlex,https://openalex.org/W7155404135,DOI,2026,Entanglement and classical simulability in quantum extreme-learning machines,10.1103/891x-ltcy
+R0458,B,OpenAlex,https://openalex.org/W4366086043,DOI,2023,Fully on-chip photonic turnkey quantum source for entangled qubit/qudit state generation,10.1038/s41566-023-01193-1
+R1667,B,OpenAlex,https://openalex.org/W7167578517,DOI,2026,Interfacial Nucleation Pathways Governing Polymorph Selection Revealed by Synchrotron-Based In Situ GIWAXS and Molecular Simulations,10.1021/jacs.6c06437
+R0767,B,OpenAlex,https://openalex.org/W4394927053,DOI,2024,RNA targeting and cleavage by the type III-Dv CRISPR effector complex,10.1038/s41467-024-47506-y
+R1720,B,OpenAlex,https://openalex.org/W7171948121,DOI,2026,"Overview of solutions in quantum information technologies, part 2",10.24425/ijet.2026.1727
+R0415,B,OpenAlex,https://openalex.org/W4317851200,DOI,2023,An allosteric switch ensures efficient unidirectional information transmission by the histidine kinase DesK from Bacillus subtilis,10.1126/scisignal.abo7588
+R1554,B,OpenAlex,https://openalex.org/W7221141267,DOI,2026,FedQDFU: Non-IID Federated Quantum Learning for Diabetic Foot Ulcer Classification from Deep Image Features,10.3390/ai7100415
+R1690,B,OpenAlex,https://openalex.org/W7160906086,DOI,2026,Magnetic and structural properties of epitaxial Er-substituted yttrium iron garnet films grown by pulsed laser deposition,10.1103/79wc-6cdd
+R0760,B,OpenAlex,https://openalex.org/W4387448671,DOI,2023,Quantum-Empowered Federated Learning in Space-Air-Ground Integrated Networks,10.1109/mnet.2023.3318083
+R1694,B,OpenAlex,https://openalex.org/W7126055501,DOI,2026,Measurement and Control of Crossed Potentials in a Flavoprotein,10.1021/jacs.5c16043
+R1019,B,OpenAlex,https://openalex.org/W4406975062,DOI,2025,HydE Catalytic Mechanism Is Powered by a Radical Relay with Redox-Active Fe(I)-Containing Intermediates,10.1021/jacs.4c12668
+R1691,B,OpenAlex,https://openalex.org/W7134238935,DOI,2026,Magneto-transport and flux pinning in YBa2Cu3O7-δ/La0.7Sr0.3MnO3 heterostructure thin films grown on LaAlO3 via pulsed laser deposition,10.1016/j.mtcomm.2026.114965
+R0916,B,OpenAlex,https://openalex.org/W4408200585,DOI,2025,DQFCNN: A New Deep Learning Architecture for Bird Species Classification Based on Images,10.1142/s0218126625502895
+R1996,B,OpenAlex,https://openalex.org/W7162396454,DOI,2026,Toward mobile quantum networks: a systematic network architecture for drone-based optical entanglement distribution,10.1364/jocn.601624
+R1983,B,OpenAlex,https://openalex.org/W7117325401,DOI,2025,"Survey of Cooperative NOMA for Beyond 5G: State-of-the-Art, Applications and Research Directions",10.1109/ojcoms.2025.3648469
+R1817,B,OpenAlex,https://openalex.org/W7203459227,DOI,2026,Quantum Federated Reinforcement Learning‐Based Traffic Offloading and Resource Allocation for RSMA‐Enabled Space–Air–Ground Integrated Networks,10.1002/ett.70482
+R0351,A,OpenAlex,https://openalex.org/W7128515288,DOI,2026,MSDA-UNet: A lightweight multi-scale deformable attention network for seismic fault interpretation,10.1016/j.marger.2026.207664
+R0086,A,OpenAlex,https://openalex.org/W4388847705,DOI,2023,Automatic seismic fault identification based on an improved U-Net network,10.1007/s11600-023-01200-7
+R0211,A,OpenAlex,https://openalex.org/W4409172229,DOI,2025,Fault detection based on U-Net and GNN integration,10.1016/j.jsg.2025.105426
+R0331,A,OpenAlex,https://openalex.org/W7213547544,DOI,2026,FaultUKAN: A Kolmogorov–Arnold network-enhanced U-Net for seismic fault detection,10.1016/j.jappgeo.2026.106514
+R0028,A,OpenAlex,https://openalex.org/W4327759261,DOI,2023,Fault detection in seismic data using graph convolutional network,10.1007/s11227-023-05173-8
+R0317,A,OpenAlex,https://openalex.org/W4415826764,DOI,2025,Enhancing seismic fault segmentation for geological and engineering applications using the Boundary Deformable Convolutional Network,10.1016/j.jappgeo.2025.106014
+R0112,A,OpenAlex,https://openalex.org/W4389383442,DOI,2023,Fault-attri-attention: a method for fault identification based on seismic attributes attention,10.1007/s00521-023-09265-7
+R0160,A,OpenAlex,https://openalex.org/W4413758939,DOI,2025,"3D U-Net assisted fault probability prediction from seismic volume in Dibrugarh oil field, upper Assam shelf, NE India",10.1016/j.pce.2025.104069
+R0162,A,OpenAlex,https://openalex.org/W4414777255,DOI,2025,3D seismic fault identification using two-branch network with a lightweight attention mechanism,10.1007/s11600-025-01712-4
+R0356,A,OpenAlex,https://openalex.org/W7212867512,DOI,2026,Multi-dimensional kernel two-stage deep-learning high-precision seismic fault recognition method,10.1016/j.jappgeo.2026.106532
+R0073,A,OpenAlex,https://openalex.org/W4392715242,DOI,2024,A method for intelligent identification of faults in seismic using an attention-based ES-UNet network with model re-training learning,10.1016/j.jappgeo.2024.105344
+R0279,A,OpenAlex,https://openalex.org/W7171945813,DOI,2026,A gradient-prior-guided background feature modulation attention U-shaped network for seismic fault detection,10.1016/j.engappai.2026.115835
+R0278,A,OpenAlex,https://openalex.org/W7212438585,DOI,2026,A dual geological constraint deep learning method for fault identification using ResU-Net,10.1016/j.jsg.2026.105801
+R0032,A,OpenAlex,https://openalex.org/W4327966058,DOI,2023,Fault-Seg-Net: A method for seismic fault segmentation based on multi-scale feature fusion with imbalanced classification,10.1016/j.compgeo.2023.105412
+R0015,A,OpenAlex,https://openalex.org/W4382540357,DOI,2023,Automatic identification of seismic faults via integrating Residual Network-50 residual blocks and convolutional block attention modules,10.1007/s11770-023-1014-2
+R0242,A,OpenAlex,https://openalex.org/W4412637619,DOI,2025,SCAFaultNet: application of a hybrid attention network based on multi-scale feature fusion in seismic fault identification,10.1007/s12145-025-01971-1
+R0328,A,OpenAlex,https://openalex.org/W7221563608,DOI,2026,Fault-SAM: An interactive cross-domain foundation model for 3D seismic fault segmentation,10.1016/j.knosys.2026.117185
+R0346,A,OpenAlex,https://openalex.org/W7117485512,DOI,2025,Intelligent fault detection in seismic data using U-shaped residual network-temporal-spatial attention mechanism with fourier forward-inverse transform constraints,10.1016/j.engappai.2025.113671
+R0069,A,OpenAlex,https://openalex.org/W4392500059,DOI,2024,3D seismic Fault Detection via Contrastive-Reconstruction Representation Learning,10.1016/j.eswa.2024.123617
+R0334,A,OpenAlex,https://openalex.org/W7203819396,DOI,2026,GenSeg-Seismic: A task-guided generation-segmentation framework for 3D seismic fault detection,10.1016/j.knosys.2026.116859
+R0260,A,OpenAlex,https://openalex.org/W4406978626,DOI,2025,Synthetic seismic data generation with pix2pix for enhanced fault detection model training,10.1016/j.cageo.2025.105879
+R0074,A,OpenAlex,https://openalex.org/W4399883098,DOI,2024,A method for seismic fault identification based on self-training with high-stability pseudo-labels,10.1016/j.asoc.2024.111894
+R0111,A,OpenAlex,https://openalex.org/W4387761310,DOI,2023,Fault-Seg-LNet: A method for seismic fault identification based on lightweight and dynamic scalable network,10.1016/j.engappai.2023.107316
+R0271,A,OpenAlex,https://openalex.org/W7204442149,DOI,2026,3D CSFM: Cross-domain adaptation of visual foundation models for 3D seismic fault segmentation,10.1016/j.aei.2026.105170
+R0193,A,OpenAlex,https://openalex.org/W4414480879,DOI,2025,ConSeisDiff: A conditional diffusion approach to mitigate synthetic-real disparities in seismic fault detection,10.1016/j.jappgeo.2025.105956
+R0189,A,OpenAlex,https://openalex.org/W4406071736,DOI,2025,Buried-hill seismic fault identification based on an anisotropic feature-enhanced transfer learning method,10.1016/j.geoen.2025.213657
+R0272,A,OpenAlex,https://openalex.org/W7167826111,DOI,2026,3D seismic fault detection via volume-level contrastive pre-training,10.1016/j.jappgeo.2026.106406
+R0083,A,OpenAlex,https://openalex.org/W4396762602,DOI,2024,Automatic 3D fault segmentation based on multi-scale feature fusion model with compound loss function,10.1007/s12145-024-01319-1
+R0172,A,OpenAlex,https://openalex.org/W4404671947,DOI,2024,A systematic review of deep learning for structural geological interpretation,10.1007/s10618-024-01079-y
+R0171,A,OpenAlex,https://openalex.org/W4411387387,DOI,2025,A pretraining and fine-tuning framework for 3D fault detection based on global-local feature learning,10.1016/j.eswa.2025.128641
+R0385,A,OpenAlex,https://openalex.org/W7203691054,DOI,2026,"Unveiling the subsurface fault complexities using a convolutional network: a study from the Upper Assam foreland basin, NE India",10.1007/s10596-026-10482-x
+R0180,A,OpenAlex,https://openalex.org/W4410458155,DOI,2025,An intelligent three-dimensional fault detection method based on multitask learning and multi-scale feature fusion,10.1016/j.engappai.2025.111059
+R0037,A,OpenAlex,https://openalex.org/W4382248742,DOI,2023,From active fault segmentation to risks of earthquake hazards and property and life losses—A case study from the Xianshuihe-Xiaojiang fault zone,10.1007/s11430-022-1076-y
+R0136,A,OpenAlex,https://openalex.org/W4387435265,DOI,2023,SeisGAN: Improving Seismic Image Resolution and Reducing Random Noise Using a Generative Adversarial Network,10.1007/s11004-023-10103-8
+R0307,A,OpenAlex,https://openalex.org/W4414653529,DOI,2025,Distance Transform Loss: Boundary-aware segmentation of seismic data,10.1016/j.cageo.2025.106061
+R0219,A,OpenAlex,https://openalex.org/W4393026777,DOI,2024,From Fault Likelihood to Fault Networks: Stochastic Seismic Interpretation Through a Marked Point Process with Interactions,10.1007/s11004-024-10150-9
+R0245,A,OpenAlex,https://openalex.org/W4404055117,DOI,2024,Seal and reservoir risk evaluation using hierarchical clustering analysis with seismic attributes in Northwestern Australia,10.1016/j.jappgeo.2024.105556
+R0363,A,OpenAlex,https://openalex.org/W7220914496,DOI,2026,Quaternary deformation and seismic hazard of the northern Guanzhong basin at central China,10.1016/j.jseaes.2026.107365
+R0297,A,OpenAlex,https://openalex.org/W7161786560,DOI,2026,CFN: A Coarse-to-Fine 3D FaultSeg Network with directional modeling,10.1016/j.jappgeo.2026.106317
+R0388,A,OpenAlex,https://openalex.org/W7224431795,DOI,2026,Fault systems in the upper slope region of the southern offshore Tanzania Basin,10.1016/j.jafrearsci.2026.106426
+R0357,A,OpenAlex,https://openalex.org/W7104046307,DOI,2025,Multiscale subsurface structural study – insights from the Polish part of the Southern Permian Basin,10.1016/j.jsg.2025.105568
+R0332,A,OpenAlex,https://openalex.org/W7159830356,DOI,2026,Fracture and fault characterization in the era of artificial intelligence,10.1016/j.earscirev.2026.105504
+R0474,B,OpenAlex,https://openalex.org/W4318815104,DOI,2023,Image classification and adversarial robustness analysis based on hybrid quantum–classical convolutional neural network,10.1016/j.optcom.2023.129287
+R0779,B,OpenAlex,https://openalex.org/W4390614711,DOI,2024,Shallow hybrid quantum-classical convolutional neural network model for image classification,10.1007/s11128-023-04217-5
+R0895,B,OpenAlex,https://openalex.org/W4414213670,DOI,2025,Brain tumor diagnosis using hybrid quantum-classical neural networks,10.1007/s00521-025-11601-y
+R1949,B,OpenAlex,https://openalex.org/W7125606501,DOI,2026,"Quo Vadis, Quantum Machine Learning?: Quantum kernel methods meet Earth observation",10.1109/mgrs.2025.3596291
+R1879,B,OpenAlex,https://openalex.org/W4416420197,DOI,2025,Quantum convolutional neural network-based hybrid network for remote sensing image classification,10.1016/j.engappai.2025.113195
+R0689,B,OpenAlex,https://openalex.org/W4387303968,DOI,2023,Medical image segmentation using an optimized three-tier quantum convolutional neural network trained with hybrid optimization approach,10.1007/s11042-023-16980-9
+R1633,B,OpenAlex,https://openalex.org/W4416419180,DOI,2025,Hybrid quantum convolutional neural network for multi-channel image classification,10.1016/j.physa.2025.131152
+R1469,B,OpenAlex,https://openalex.org/W7214763122,DOI,2026,Brain magnetic resonance imaging classification with a hybrid quantum-classical neural network,10.1016/j.dsp.2026.106520
+R0752,B,OpenAlex,https://openalex.org/W4387117982,DOI,2023,Quantum convolutional neural network based on variational quantum circuits,10.1016/j.optcom.2023.129993
+R1538,B,OpenAlex,https://openalex.org/W7128426053,DOI,2026,Entanglement-driven learning-based angle-encoded variational quantum neural network for image classification,10.1007/s42484-026-00350-3
+R0673,B,OpenAlex,https://openalex.org/W4401709255,DOI,2024,Implementation and analysis of quantum-classical hybrid interactive image segmentation algorithm based on quantum annealer,10.1007/s11128-024-04512-9
+R1643,B,OpenAlex,https://openalex.org/W7154841429,DOI,2026,Hybrid quantum–classical convolutional neural network for multitemporal urban sprawl analysis using remote sensing data,10.1007/s41324-026-00687-8
+R1025,B,OpenAlex,https://openalex.org/W4411741113,DOI,2025,Image classification with hybrid quantum-classical neural networks under qubit flip noise,10.1007/s11128-025-04821-7
+R1261,B,OpenAlex,https://openalex.org/W4404566326,DOI,2024,Scalable quantum convolutional neural network for image classification,10.1016/j.physa.2024.130226
+R1646,B,OpenAlex,https://openalex.org/W7160716531,DOI,2026,Hybrid quantum–classical network for diabetic retinopathy grading with multi-scale CNN and Variational Quantum Circuits,10.1016/j.bspc.2026.110568
+R0671,B,OpenAlex,https://openalex.org/W4396863213,DOI,2024,Image Classification Using Hybrid Classical-Quantum Neutral Networks,10.1007/s10773-024-05669-w
+R1066,B,OpenAlex,https://openalex.org/W4413180677,DOI,2025,Multi-classification of brain tumors using proposed hybrid quantum–classical integrated neural network (HQCINN) models: shallow and deep circuit approaches,10.1007/s00521-025-11522-w
+R1888,B,OpenAlex,https://openalex.org/W7223051455,DOI,2026,"Quantum learning for medical image classification: a systematic review of algorithms, encoding strategies and hybrid architectures",10.1007/s11227-026-08932-5
+R0407,B,OpenAlex,https://openalex.org/W4319965846,DOI,2023,A shallow hybrid classical–quantum spiking feedforward neural network for noise-robust image classification,10.1016/j.asoc.2023.110099
+R0707,B,OpenAlex,https://openalex.org/W4402209842,DOI,2024,Parallel proportional fusion of a spiking quantum neural network for optimizing image classification,10.1007/s10489-024-05786-3
+R1893,B,OpenAlex,https://openalex.org/W7131675462,DOI,2026,Quantum neural networks for casting defect detection: a hybrid intelligence framework for smart manufacturing,10.1007/s11128-026-05113-4
+R0785,B,OpenAlex,https://openalex.org/W4392930839,DOI,2024,Superposition-enhanced quantum neural network for multi-class image classification,10.1016/j.cjph.2024.03.026
+R0927,B,OpenAlex,https://openalex.org/W4405818890,DOI,2024,Early-stage detection of cognitive impairment by hybrid quantum-classical algorithm using resting-state functional MRI time-series,10.1016/j.knosys.2024.112922
+R1655,B,OpenAlex,https://openalex.org/W7160139949,DOI,2026,Image classification of archaeological artifacts using quantum neural networks,10.1016/j.daach.2026.e00539
+R0450,B,OpenAlex,https://openalex.org/W4381304955,DOI,2023,Empirical Analysis of Hybrid Classical Variational Quantum Neural Networks for Target Classification from SAR Data,10.1007/978-981-99-0085-5_39
+R1016,B,OpenAlex,https://openalex.org/W4413038788,DOI,2025,Hybrid quantum-classical machine learning for enhanced PCOS classification,10.1007/s42484-025-00307-y
+R0753,B,OpenAlex,https://openalex.org/W4396856137,DOI,2024,Quantum convolutional neural networks for multiclass image classification,10.1007/s11128-024-04360-7
+R1389,B,OpenAlex,https://openalex.org/W7166346607,DOI,2026,A hybrid quantum–chaotic image encryption scheme based on BB84 QKD for secure medical imaging,10.1016/j.jisa.2026.104556
+R1037,B,OpenAlex,https://openalex.org/W4408002253,DOI,2025,Investigating Hybrid Quantum-Assisted Classical and Deep Learning Model for MRI Brain Tumor Classification,10.18178/joig.13.1.123-129
+R0866,B,OpenAlex,https://openalex.org/W4406847451,DOI,2025,Advancing neuroimaging with quantum convolutional neural networks for brain tumor detection,10.1007/s41870-025-02401-7
+R1877,B,OpenAlex,https://openalex.org/W7109564167,DOI,2025,Quantum convolutional neural network for MRI brain tumor analysis: Binary and multiclass classification using a four-qubit architecture,10.1016/j.radphyschem.2025.113545
+R1062,B,OpenAlex,https://openalex.org/W4408968667,DOI,2025,Meta-analysis of quantum convolutional neural networks for automated tuberculosis screening on chest x-rays,10.1007/s11042-025-20614-7
+R1254,B,OpenAlex,https://openalex.org/W4412707224,DOI,2025,ResQ: A hybrid classical-quantum model for efficient breast cancer image classification,10.1016/j.asoc.2025.113631
+R0976,B,OpenAlex,https://openalex.org/W4414941439,DOI,2025,Hqsan: a hybrid quantum self-attention network for remote sensing image scene classification,10.1007/s11227-025-07922-3
+R1010,B,OpenAlex,https://openalex.org/W4406057604,DOI,2025,Hybrid classical-quantum multilayer neural networks for monitoring agricultural activities using remote sensing data,10.1007/s42484-024-00230-8
+R0864,B,OpenAlex,https://openalex.org/W4407596770,DOI,2025,Adaptive hybrid quantum-classical computing framework for deep space exploration mission applications,10.1016/j.jii.2025.100803
+R0498,B,OpenAlex,https://openalex.org/W4367311267,DOI,2023,Quantity study on a novel quantum neural network with alternately controlled gates for binary image classification,10.1007/s11128-023-03929-y
+R0496,B,OpenAlex,https://openalex.org/W4384470533,DOI,2023,QNMF: A quantum neural network based multimodal fusion system for intelligent diagnosis,10.1016/j.inffus.2023.101913
+R1530,B,OpenAlex,https://openalex.org/W7129099054,DOI,2026,Enhanced hybrid quantum classical neural networks with novel encoding techniques for image recognition,10.1016/j.asoc.2026.114856
+R1527,B,OpenAlex,https://openalex.org/W7127969306,DOI,2026,Enhanced Brain Tumor Segmentation and Classification Based on Quantum-Classical Attention-Guided Hybrid Framework with Zebra Optimization Algorithm,10.1007/s11265-025-01973-8
+R0966,B,OpenAlex,https://openalex.org/W4403271225,DOI,2024,HQNet: A hybrid quantum network for multi-class MRI brain classification via quantum computing,10.1016/j.eswa.2024.125537
+R1730,B,OpenAlex,https://openalex.org/W7167977979,DOI,2026,Performance analysis of quantum-enhanced medical X-ray image processing using hybrid quantum algorithms,10.1016/j.asoc.2026.115953
+R1975,B,OpenAlex,https://openalex.org/W7169755595,DOI,2026,Selective feature re-encoded quantum convolutional neural network with joint optimization for image classification,10.1007/s42484-026-00410-8
+R0780,B,OpenAlex,https://openalex.org/W4390501135,DOI,2024,Shallow quantum neural networks (SQNNs) with application to crack identification,10.1007/s10489-023-05192-1
+R2022,B,OpenAlex,https://openalex.org/W7221558603,DOI,2026,AS-DQCNN: Angle superposition-augmented decreasing quantum convolutional neural network for image classification,10.1016/j.neunet.2026.109741
+R1055,B,OpenAlex,https://openalex.org/W7114997899,DOI,2025,MRI-based classification of lumbar spinal stenosis using a hybrid quantum and deep learning model,10.1140/epjp/s13360-025-07148-5
+R1051,B,OpenAlex,https://openalex.org/W4407764741,DOI,2025,Leveraging Radiomics and Hybrid Quantum–Classical Convolutional Networks for Non-Invasive Detection of Microsatellite Instability in Colorectal Cancer,10.1007/s11307-025-01990-w
+R1635,B,OpenAlex,https://openalex.org/W4411047772,DOI,2025,Hybrid quantum sparse coding and dynamic convolution capsule network for enhanced image classification,10.1016/j.patcog.2025.111974
+R1399,B,OpenAlex,https://openalex.org/W7134181233,DOI,2026,A qubit as a Kernel: an efficient quantum-classical network for image classification with Quantum Independent Convolution-like Kernel Layer,10.1007/s11227-026-08360-5
+R1897,B,OpenAlex,https://openalex.org/W7154057298,DOI,2026,Quantum transformers for image classification: integrating variational quantum circuits and quantum wavelet KAN,10.1007/s42484-026-00381-w
+R1568,B,OpenAlex,https://openalex.org/W7171975541,DOI,2026,H-QDCT: hierarchical quantum DCT for structural–textural feature fusion in medical imaging,10.1007/s11548-026-03764-3
+R1207,B,OpenAlex,https://openalex.org/W4404634922,DOI,2024,Quantum machine learning for recognition of defects in ultrasonic imaging,10.1016/j.ndteint.2024.103262
+R0444,B,OpenAlex,https://openalex.org/W4381951909,DOI,2023,Detection of brain space-occupying lesions using quantum machine learning,10.1007/s00521-023-08717-4
+R0692,B,OpenAlex,https://openalex.org/W4391280518,DOI,2024,Multi-class classification using quantum transfer learning,10.1007/s11128-023-04237-1
+R1771,B,OpenAlex,https://openalex.org/W7214554478,DOI,2026,QStat-PatchNet and QDyn-PatchNet: a static and a complexity-driven adaptive quantum patching with dynamic variational quantum circuits for breast cancer image classification,10.1007/s11227-026-08866-y
+R1104,B,OpenAlex,https://openalex.org/W4404643880,DOI,2024,QDCNN-DMN: A hybrid deep learning approach for brain tumor classification using MRI images,10.1016/j.bspc.2024.107199
+R1210,B,OpenAlex,https://openalex.org/W4405517766,DOI,2024,Quantum neural network-assisted learning for small medical datasets: a case study in emphysema detection,10.1007/s11227-024-06740-3
+R1407,B,OpenAlex,https://openalex.org/W7130510579,DOI,2026,AI driven quantum machine learning for predictive healthcare analytics,10.1016/j.bspc.2026.109937
+R1196,B,OpenAlex,https://openalex.org/W4412539571,DOI,2025,Quantum autoencoders for image classification,10.1007/s42484-025-00297-x
+R1209,B,OpenAlex,https://openalex.org/W4408476495,DOI,2025,Quantum machine learning: Breaking classical boundaries for cancer identification in next-generation artificial intelligence,10.1016/bs.adcom.2025.02.003
+R0642,B,OpenAlex,https://openalex.org/W4402133418,DOI,2024,FQPDR: federated quantum neural network for privacy-preserving early detection of diabetic retinopathy,10.1007/s12065-024-00971-2
+R1581,B,OpenAlex,https://openalex.org/W7212256875,DOI,2026,Harnessing quantum kernels for robust earthquake classification: a Mediterranean case study,10.1007/s42484-026-00443-z
+R1094,B,OpenAlex,https://openalex.org/W4409207168,DOI,2025,Predicting lattice constant in ABX3 perovskite via quantum machine learning,10.1016/j.commatsci.2025.113865
+R1204,B,OpenAlex,https://openalex.org/W4412387782,DOI,2025,Quantum infidelity codistillation for fast and accurate distributed quantum machine learning,10.1007/s11227-025-07614-y
+R0947,B,OpenAlex,https://openalex.org/W4409199626,DOI,2025,Exploring quantum neural networks for binary classification on MNIST dataset: A swap test approach,10.1016/j.neunet.2025.107442
+R0576,B,OpenAlex,https://openalex.org/W4387423731,DOI,2023,A quantum convolutional network and ResNet (50)-based classification architecture for the MNIST medical dataset,10.1016/j.bspc.2023.105560
+R1199,B,OpenAlex,https://openalex.org/W4417072532,DOI,2025,Quantum convolution image processing by quantum wavelet transform for extraction of features,10.1007/s42484-025-00324-x
+R0701,B,OpenAlex,https://openalex.org/W4403714051,DOI,2024,On-board classification of underwater images using hybrid classical-quantum CNN-based method,10.1007/s42484-024-00206-8
+R1632,B,OpenAlex,https://openalex.org/W7220858997,DOI,2026,Hybrid quantum and Bayesian approach for predictive modeling of masonry infilled RC frames under seismic loading,10.1016/j.istruc.2026.113218
+R1878,B,OpenAlex,https://openalex.org/W7143882287,DOI,2026,Quantum convolutional neural network for slum classification using sentinel-2 imagery,10.1007/s11128-026-05134-z
+R1098,B,OpenAlex,https://openalex.org/W4415385843,DOI,2025,Q-MIND: enhancing ADHD diagnosis using quantum machine learning for advanced neuroimaging analysis,10.1007/s00702-025-03035-6
+R1714,B,OpenAlex,https://openalex.org/W7168242429,DOI,2026,Novel Quantum-Classical Hybrid Circuits for Adaptive Hardware-Based Machine Learning,10.1007/s42979-026-05194-z
+R0447,B,OpenAlex,https://openalex.org/W4387122278,DOI,2023,EQNAS: Evolutionary Quantum Neural Architecture Search for Image Classification,10.1016/j.neunet.2023.09.040
+R0664,B,OpenAlex,https://openalex.org/W4387761457,DOI,2023,Hybrid framework for respiratory lung diseases detection based on classical CNN and quantum classifiers from chest X-rays,10.1016/j.bspc.2023.105567
+R1251,B,OpenAlex,https://openalex.org/W4399708595,DOI,2024,Recognition and Classification of Concrete Surface Cracks with an Inception Quantum Convolutional Neural Network Algorithm,10.1007/s11770-024-1101-z
+R1826,B,OpenAlex,https://openalex.org/W7143517855,DOI,2026,Quantum Kernel Layered Inception ResNet-Based Optimization Techniques for Early Detection of Diabetic Retinopathy and Liver Disease,10.1007/s11831-026-10562-2
+R0890,B,OpenAlex,https://openalex.org/W4413502575,DOI,2025,Bi-directional semi-3D network for accurate epicardial fat segmentation and quantification using reflection equivariant quantum neural networks,10.1016/j.compbiomed.2025.110941
+R1747,B,OpenAlex,https://openalex.org/W7202352627,DOI,2026,Q-ESVC: Quantum Machine Learning Model for COVID-19 Like Disease Detection Using C-Xray Images,10.1007/s42979-026-05263-3
+R0887,B,OpenAlex,https://openalex.org/W4412981665,DOI,2025,"Automated detection of stages, zones, and plus diseases of Retinopathy of Prematurity using quantum convolutional networks in neonatal fundus images",10.1016/j.engappai.2025.111938
+R1475,B,OpenAlex,https://openalex.org/W7134132985,DOI,2026,CQNAS: Convolutional quantum hybrid neural network architecture search for image classification,10.1016/j.neucom.2026.133236
+R1401,B,OpenAlex,https://openalex.org/W4415761238,DOI,2025,A speckle noise filtering method based on quantum–classical feature fusion neural networks with Monte Carlo Tree Search,10.1016/j.isprsjprs.2025.10.038
+R1516,B,OpenAlex,https://openalex.org/W4414107724,DOI,2025,Effective Diagnosis of Lung Cancer Using Pyramid Quantum Convolutional Neural Network with Migrating Walrus Algorithm on CT Scan Images,10.1007/s44174-025-00503-1
+R1976,B,OpenAlex,https://openalex.org/W7171743554,DOI,2026,SentriShield-VQ: An explainable variational quantum adversarial defense framework with interpretable attribution for secure computer vision under multi-vector attacks,10.1016/j.imavis.2026.106140
+R1431,B,OpenAlex,https://openalex.org/W7201846131,DOI,2026,An attention-guided deep learning framework for brain tumor diagnosis with quaternion feature representation and physics-inspired optimization,10.1016/j.measurement.2026.122791
+R1589,B,OpenAlex,https://openalex.org/W7204489207,DOI,2026,Hybrid Quantum Channel-Attention Network for Oral Cancer Detection using Multi-modal Data in Heterogeneous IoT Environment,10.1007/s11220-026-00849-w
+R0646,B,OpenAlex,https://openalex.org/W4390663558,DOI,2024,HQF-CC: hybrid framework for automated respiratory disease detection based on quantum feature extractor and custom classifier model using chest X-rays,10.1007/s41870-023-01681-1
+R1459,B,OpenAlex,https://openalex.org/W7203478893,DOI,2026,Brain MRI classification: when quantum dynamics improves classical neural network performance for perturbed inputs,10.1140/epjs/s11734-026-02556-9
+R1444,B,OpenAlex,https://openalex.org/W7204822417,DOI,2026,Artificial intelligence-enhanced quantum–Bernoulli framework for seismic forecasting,10.1007/s12040-026-02933-x
+R1866,B,OpenAlex,https://openalex.org/W7126163617,DOI,2026,Quantum Variational Autoencoder for Feature Compression and Classification of Cancer Images,10.1007/s42979-026-04742-x
+R1586,B,OpenAlex,https://openalex.org/W7222891987,DOI,2026,Hybrid QCNN Framework for Pneumonia Detection Using CXR Data,10.1007/s40745-026-00741-0
+R1213,B,OpenAlex,https://openalex.org/W4414002179,DOI,2025,Quantum splitting convolutional neural network-based distributed quantum disease detection model,10.1016/j.neucom.2025.131410
+R1884,B,OpenAlex,https://openalex.org/W7118826859,DOI,2026,"Quantum generative adversarial networks: architectures, use cases, and real-world implementations",10.1007/s11128-025-05044-6
+R1040,B,OpenAlex,https://openalex.org/W4411275241,DOI,2025,Knowledge-driven quantum architecture search through filtering and focusing,10.1016/j.ins.2025.122420
+R1124,B,OpenAlex,https://openalex.org/W4410374611,DOI,2025,QryptGen: a quantum GAN-based image encryption key generator using chaotic data distributions,10.1007/s11128-025-04750-5
+R1277,B,OpenAlex,https://openalex.org/W7103901522,DOI,2025,StegoSec-EHR: A blockchain-enabled IoTFramework for secure HER sharing via steganography in genetic disease diagnosis,10.1007/s12083-025-02147-w
+R1536,B,OpenAlex,https://openalex.org/W4415199419,DOI,2025,Ensemble quantum deep learning for segmentation and classification of central nervous system demyelinating diseases,10.1016/j.bspc.2025.108924
+R1106,B,OpenAlex,https://openalex.org/W4405200638,DOI,2024,QEFS: A novel plant disease prediction approach using quantum-inspired evolutionary feature selection,10.1007/s10489-024-05990-1
+R0453,B,OpenAlex,https://openalex.org/W4321601882,DOI,2023,Explainable quantum clustering method to model medical data,10.1016/j.knosys.2023.110413
+R1758,B,OpenAlex,https://openalex.org/W4416812806,DOI,2025,QENNA: A quantum-enhanced neural network for early Alzheimer's detection using magnetic resonance imaging,10.1016/j.artmed.2025.103322
+R1964,B,OpenAlex,https://openalex.org/W7165643657,DOI,2026,Room temperature reactive sputtering deposition of titanium nitride with high sheet kinetic inductance,10.1016/j.physb.2026.418921
+R1480,B,OpenAlex,https://openalex.org/W7225040387,DOI,2026,Chemical-state-resolved defect chemistry and quantum-predicted bandgaps in doped ZnO thin films,10.1007/s10853-026-13981-5
+R0139,A,arXiv,2407.14121v1,exact title,2024,Seismic Fault SAM: Adapting SAM with Lightweight Modules and 2.5D Strategy for Fault Detection,
+R0196,A,arXiv,2311.04361v3,exact title,2023,DeFault: Deep-learning-based Fault Delineation Using the IBDP Passive Seismic Data at the Decatur CO2 Storage Site,
+R0115,A,arXiv,2309.02930v2,exact title,2023,FaultSSL: Seismic Fault Detection via Semi-supervised learning,
+R1797,B,arXiv,2610.14126v1,exact title,2026,Quantum Annealing for Resource Allocation in Next-Generation Wireless Communication Networks: A QUBO Modeling Guide,
+R1553,B,arXiv,2609.15267v2,DOI,2026,Feature-Adaptive Fusion in Hybrid Quantum-Classical Neural Networks for Robust Biomedical Image Classification,10.1007/s42484-026-00467-5
+R1719,B,arXiv,2609.04744v1,exact title,2026,"Orientation selection and superconducting properties of epitaxial Al on ferromagnetic semiconductor (In,Fe)As",
+R1650,B,arXiv,2608.04379v1,exact title,2026,Image Classification Using CNN-QNN Hybrid Model with Optimized Correlated Features,
+R1674,B,arXiv,2607.27262v1,DOI,2026,LLM-Guided Initialization for Accelerated Hybrid Quantum-Classical Medical Image Classification,10.1109/iaict71158.2026.11620917
+R1675,B,arXiv,2605.17587v1,exact title,2026,Large-Scale Quantum Kernels for Hyperspectral Data Classification,
+R0642,B,arXiv,2605.08324v1,DOI,2026,FQPDR: Federated Quantum Neural Network for Privacy-preserving Early Detection of Diabetic Retinopathy,10.1007/s12065-024-00971-2
+R1061,B,arXiv,2605.06727v2,DOI,2026,Medical Imaging Classification with Cold-Atom Reservoir Computing using Auto-Encoders and Surrogate-Driven Training,10.1109/qai63978.2025.00064
+R1648,B,arXiv,2605.04388v1,DOI,2026,Hyperspectral Anomaly Detection Using Einstein Fuzzy Computing and Quantum Neural Network,10.1109/tgrs.2026.3691164
+R1727,B,arXiv,2604.26675v2,exact title,2026,Parameterized Quantum Circuits as Feature Maps: Representation Quality and Readout Effects in Multispectral Land-Cover Classification,
+R0986,B,arXiv,2604.16953v1,DOI,2026,Hybrid Quantum Neural Networks for Enhanced Breast Cancer Thermographic Classification: A Novel Quantum-Classical Integration Approach,10.1109/ibitec66306.2025.11473036
+R2029,B,arXiv,2604.11817v2,DOI,2026,QMC-Net: Data-Aware Quantum Representations for Remote Sensing Image Classification,10.1007/978-3-032-31441-3_1
+R1626,B,arXiv,2603.28995v1,exact title,2026,Hybrid Quantum-Classical AI for Industrial Defect Classification in Welding Images,
+R1585,B,arXiv,2603.16973v1,DOI,2026,Hybrid Classical-Quantum Transfer Learning with Noisy Quantum Circuits,10.32604/cmes.2026.082712
+R1940,B,arXiv,2603.15522v1,exact title,2026,Quantum-Inspired Unitary Pooling for Multispectral Satellite Image Classification,
+R1919,B,arXiv,2603.13689v1,exact title,2026,Quantum-Enhanced Vision Transformer for Flood Detection using Remote Sensing Imagery,
+R1994,B,arXiv,2603.00701v1,exact title,2026,Toward Quantum-Optimized Flow Scheduling in Multi-Beam Digital Satellites,
+R1811,B,arXiv,2603.06644v1,exact title,2026,Quantum Deep Learning: A Comprehensive Review,
+R1448,B,arXiv,2602.18642v1,DOI,2026,Auto Quantum Machine Learning for Multisource Classification,10.1007/978-3-032-29918-5_2
+R1705,B,arXiv,2601.22195v1,exact title,2026,Multitask Learning for Earth Observation Data Classification with Hybrid Quantum Network,
+R1886,B,arXiv,2601.11775v1,exact title,2026,Quantum Kernel Machine Learning for Autonomous Materials Science,
+R0625,B,arXiv,2601.03375v1,DOI,2026,Enhancing Small Dataset Classification Using Projected Quantum Kernels with Convolutional Neural Networks,10.1109/slaai-icai63667.2024.10844961
+R1535,B,arXiv,2512.20448v1,exact title,2025,Enriching Earth Observation labeled data with Quantum Conditioned Diffusion Models,
+R0953,B,arXiv,2512.11499v2,DOI,2025,FRQI Pairs method for image classification using Quantum Recurrent Neural Network,10.1109/codit66093.2025.11321716
+R1722,B,arXiv,2512.02066v2,DOI,2025,Parallel Multi-Circuit Quantum Feature Fusion in Hybrid Quantum-Classical Convolutional Neural Networks for Breast Tumor Classification,10.1109/qcnc69040.2026.00172
+R1068,B,arXiv,2511.19246v1,exact title,2025,Neural Architecture Search for Quantum Autoencoders,
+R1690,B,arXiv,2511.06324v1,exact title,2025,Magnetic and structural properties of epitaxial Er-substituted yttrium iron garnet films grown by pulsed laser deposition,
+R1563,B,arXiv,2511.02051v1,DOI,2025,Towards Continuous-variable Quantum Neural Networks for Biomedical Imaging,10.1088/1402-4896/ae7bd1
+R1248,B,arXiv,2510.23660v1,DOI,2025,Quanvolutional Neural Networks for Pneumonia Detection: An Efficient Quantum-Assisted Feature Extraction Paradigm,10.1109/ncim65934.2025.11160275
+R1169,B,arXiv,2510.23659v1,DOI,2025,Quantum Machine Learning for Image Classification: A Hybrid Model of Residual Network with Quantum Support Vector Machine,10.1109/ncim65934.2025.11160179
+R1414,B,arXiv,2510.16301v1,exact title,2025,Adversarially Robust Quantum Transfer Learning,
+R1977,B,arXiv,2510.13138v2,DOI,2025,Software-enhanced simultaneous quantum-classical communication protocol with Gaussian post-selection,10.1103/46rd-4mws
+R1309,B,arXiv,2509.15726v1,exact title,2025,Training Variational Quantum Circuits Using Particle Swarm Optimization,
+R1028,B,arXiv,2509.15722v1,exact title,2025,Impact of Single Rotations and Entanglement Topologies in Quantum Neural Networks,
+R1964,B,arXiv,2509.14133v1,exact title,2025,Room temperature reactive sputtering deposition of titanium nitride with high sheet kinetic inductance,
+R1537,B,arXiv,2509.06873v3,exact title,2025,Entanglement and Classical Simulability in Quantum Extreme Learning Machines,
+R1991,B,arXiv,2509.05727v1,exact title,2025,Topological robustness of classical and quantum optical skyrmions in atmospheric turbulence,
+R1217,B,arXiv,2509.03561v1,DOI,2025,Quantum-Assisted Correlation Clustering,10.1109/qai63978.2025.00009
+R1963,B,arXiv,2508.15230v1,fuzzy title (99),2025,Robust and Efficient Quantum Reservoir Computing with Discrete Time Crystal,
+R1980,B,arXiv,2508.08630v1,exact title,2025,Stokes Parameters and Dual Classical-Quantum Signaling,
+R1076,B,arXiv,2507.23695v1,exact title,2025,On the Achievable Rate of Satellite Quantum Communication Channel using Deep Autoencoder Gaussian Mixture Model,
+R1310,B,arXiv,2507.23346v1,DOI,2025,Transfer entropy and O-information to detect grokking in tensor network multi-class classification problems,10.3390/technologies13100438
+R1135,B,arXiv,2507.14116v2,exact title,2025,Quantum Boltzmann Machines using Parallel Annealing for Medical Image Classification,
+R0841,B,arXiv,2507.13852v1,exact title,2025,A Quantum-assisted Attention U-Net for Building Segmentation over Tunis using Sentinel-1 Data,
+R1278,B,arXiv,2507.11401v1,DOI,2025,Stochastic Entanglement Configuration for Constructive Entanglement Topologies in Quantum Machine Learning with Application to Cardiac MRI,10.1109/qce65121.2025.00221
+R1130,B,arXiv,2507.11217v1,exact title,2025,Quantum Adaptive Excitation Network with Variational Quantum Circuits for Channel Attention,
+R1190,B,arXiv,2507.12485v1,exact title,2025,Quantum Transfer Learning to Boost Dementia Detection,
+R1168,B,arXiv,2507.05589v1,DOI,2025,Quantum Machine Learning for Identifying Transient Events in X-ray Light Curves,10.3847/1538-4357/adda43
+R1543,B,arXiv,2507.05120v1,exact title,2025,Experimental data re-uploading with provable enhanced learning capabilities,
+R1975,B,arXiv,2507.02086v1,exact title,2025,Selective Feature Re-Encoded Quantum Convolutional Neural Network with Joint Optimization for Image Classification,
+R1737,B,arXiv,2506.20355v2,exact title,2025,"Practical insights on the effect of different encodings, ansätze and measurements in quantum and hybrid convolutional neural networks",
+R1231,B,arXiv,2505.09395v1,exact title,2025,Quantum-Enhanced Parameter-Efficient Learning for Typhoon Trajectory Forecasting,
+R1522,B,arXiv,2505.05957v2,exact title,2025,Efficient Quantum Convolutional Neural Networks for Image Classification: Overcoming Hardware Constraints,
+R1187,B,arXiv,2505.05249v1,exact title,2025,Quantum Surrogate-Driven Image Classifier: A Gradient-Free Approach to Avoid Barren Plateaus,
+R1072,B,arXiv,2505.03378v1,exact title,2025,Noisy HQNNs: A Comprehensive Analysis of Noise Robustness in Hybrid Quantum Neural Networks,
+R1090,B,arXiv,2504.20989v1,DOI,2025,Photonic Quantum Convolutional Neural Networks with Adaptive State Injection,10.1117/1.ap.7.6.066012
+R1308,B,arXiv,2504.14995v1,DOI,2025,Trainable Quantum Neural Network for Multiclass Image Classification with the Power of Pre-trained Tree Tensor Networks,10.1109/qce65121.2025.00171
+R1020,B,arXiv,2504.11782v1,exact title,2025,HyperKING: Quantum-Classical Generative Adversarial Networks for Hyperspectral Image Restoration,
+R1418,B,arXiv,2504.10542v1,exact title,2025,An Efficient Quantum Classifier Based on Hamiltonian Representations,
+R1043,B,arXiv,2504.00793v1,exact title,2025,Light-cone feature selection in methane hyperspectral images,
+R0865,B,arXiv,2504.13910v1,DOI,2025,Advancements and Challenges in Quantum Machine Learning for Medical Image Classification: A Comprehensive Review,10.1109/isacc65211.2025.10969166
+R1021,B,arXiv,2503.01400v1,DOI,2025,Hyperspectral image segmentation with a machine learning model trained using quantum annealer,10.1007/978-3-031-97570-7_16
+R1194,B,arXiv,2502.19201v1,exact title,2025,Quantum Annealing Feature Selection on Light-weight Medical Image Datasets,
+R1196,B,arXiv,2502.15254v2,DOI,2025,Quantum autoencoders for image classification,10.1007/s42484-025-00297-x
+R1454,B,arXiv,2502.13056v2,exact title,2025,Benchmarking MedMNIST dataset on real quantum hardware,
+R1738,B,arXiv,2502.03808v1,exact title,2025,Pre-stack and post-stack seismic inversion using quantum computing,
+R1789,B,arXiv,2501.13165v2,DOI,2025,QuFeX: Quantum feature extraction module for hybrid quantum-classical deep neural networks,10.1088/2058-9565/ae24a8
+R1134,B,arXiv,2412.19843v2,DOI,2024,Quantum Bayesian Networks for Machine Learning in Oil-Spill Detection,10.1109/ijcnn64981.2025.11228312
+R1267,B,arXiv,2412.06611v3,exact title,2024,Seismic Traveltime Inversion with Quantum Annealing,
+R1045,B,arXiv,2412.02059v3,DOI,2024,Lean classical-quantum hybrid neural network model for image classification,10.1002/qute.202400703
+R1211,B,arXiv,2411.19276v3,DOI,2024,Quantum Neural Networks in Practice: A Comparative Study with Classical Models from Standard Data Sets to Industrial Images,10.1007/s42484-025-00336-7
+R0923,B,arXiv,2411.11870v2,DOI,2024,Designing Robust Quantum Neural Networks via Optimized Circuit Metrics,10.1002/qute.202400601
+R0588,B,arXiv,2410.10713v1,exact title,2024,"Benefiting from Quantum? A Comparative Study of Q-Seg, Quantum-Inspired Techniques, and U-Net for Crack Segmentation",
+R1259,B,arXiv,2409.20356v2,DOI,2024,Satellite image classification with neural quantum kernels,10.1088/2632-2153/ada86c
+R0928,B,arXiv,2409.19869v1,exact title,2024,Edge Intelligence in Satellite-Terrestrial Networks with Hybrid Quantum Computing,
+R1046,B,arXiv,2409.17583v1,exact title,2024,Let the Quantum Creep In: Designing Quantum Neural Network Models by Gradually Swapping Out Classical Components,
+R1421,B,arXiv,2409.15958v1,exact title,2024,An ensemble framework approach of hybrid Quantum convolutional neural networks for classification of breast cancer images,
+R0913,B,arXiv,2409.08584v3,exact title,2024,CompressedMediQ: Hybrid Quantum Machine Learning Pipeline for High-Dimensional Neuroimaging Data,
+R0973,B,arXiv,2409.00998v3,DOI,2024,Harnessing Quantum Extreme Learning Machines for image classification,10.1103/physrevapplied.23.044024
+R0725,B,arXiv,2408.06007v1,DOI,2024,Quantum Annealing-Based Algorithm for Efficient Coalition Formation Among LEO Satellites,10.1109/qce60285.2024.10279
+R0749,B,arXiv,2408.05784v1,DOI,2024,Quantum Support Vector Machine-Based Classification of GPS Signal Reception Conditions,10.1109/qce60285.2024.10390
+R0708,B,arXiv,2408.12615v2,exact title,2024,Pediatric TSC-Related Epilepsy Classification from Clinical MR Images Using Quantum Neural Network,
+R1247,B,arXiv,2407.17108v1,exact title,2024,Quanv4EO: Empowering Earth Observation by means of Quanvolutional Neural Networks,
+R0944,B,arXiv,2407.02224v2,DOI,2024,Exploiting Spatial Diversity in Earth-to-Satellite Quantum-Classical Communications,10.1109/tcomm.2025.3573448
+R1202,B,arXiv,2406.13196v2,DOI,2024,Quantum Generative Learning for High-Resolution Medical Image Generation,10.1088/2632-2153/add1a9
+R1718,B,arXiv,2406.07681v2,DOI,2024,Optimized QUBO formulation methods for quantum computing,10.1088/2058-9565/ae3b70
+R0766,B,arXiv,2405.14405v1,DOI,2024,Qubit-efficient Variational Quantum Algorithms for Image Segmentation,10.1109/qce60285.2024.00059
+R1270,B,arXiv,2405.14245v2,DOI,2024,Simple Hamiltonian dynamics is a powerful quantum processing resource,10.1103/physreva.111.052432
+R0622,B,arXiv,2405.11150v4,fuzzy title (100),2024,Enforcing exact permutation and rotational symmetries in the application of quantum neural network on point cloud datasets,
+R0798,B,arXiv,2405.03027v1,exact title,2024,Understanding the effects of data encoding on quantum-classical convolutional neural networks,
+R0614,B,arXiv,2405.00548v1,DOI,2024,Digital-analog quantum convolutional neural networks for image classification,10.1103/physrevresearch.6.l042060
+R0633,B,arXiv,2405.00156v2,exact title,2024,Expanding the Horizon: Enabling Hybrid Quantum Transfer Learning for Long-Tailed Chest X-Ray Classification,
+R0726,B,arXiv,2404.18521v1,DOI,2024,Quantum Backbone Networks for Hybrid Quantum Dataframe Transmission,10.1109/mcom.002.2300818
+R0701,B,arXiv,2404.13130v1,DOI,2024,On-board classification of underwater images using hybrid classical-quantum CNN based method,10.1007/s42484-024-00206-8
+R1429,B,arXiv,2404.08993v2,exact title,2024,An Unsupervised Machine Learning to Optimize Hybrid Quantum Noise Clusters for Gaussian Quantum Channel,
+R0746,B,arXiv,2404.05516v1,DOI,2024,Quantum Optimization Methods for Satellite Mission Planning,10.1109/access.2024.3402990
+R0566,B,arXiv,2404.02447v1,exact title,2024,A Novel Approach to Breast Cancer Histopathological Image Classification Using Cross-Colour Space Feature Fusion and Quantum-Classical Stack Ensemble Method,
+R0707,B,arXiv,2404.01359v1,fuzzy title (99),2024,Parallel Proportional Fusion of Spiking Quantum Neural Network for Optimizing Image Classification,
+R1253,B,arXiv,2403.16839v3,DOI,2024,Remote Cooling of Spin-ensembles through a Spin-mechanical Hybrid Interface,10.1038/s41534-025-00968-4
+R1026,B,arXiv,2403.15031v2,DOI,2024,Image Classification with Rotation-Invariant Variational Quantum Circuits,10.1103/physrevresearch.7.013082
+R0683,B,arXiv,2403.08584v1,DOI,2024,Local Binary and Multiclass SVMs Trained on a Quantum Annealer,10.1109/tqe.2024.3475875
+R1283,B,arXiv,2402.10605v2,exact title,2024,Studying the Impact of Quantum-Specific Hyperparameters on Hybrid Quantum-Classical Neural Networks,
+R0811,B,arXiv,2402.10540v2,exact title,2024,A Comparative Analysis of Hybrid-Quantum Classical Neural Networks,
+R0716,B,arXiv,2402.08261v1,exact title,2024,QuApprox: A Framework for Benchmarking the Approximability of Variational Quantum Circuit,
+R0718,B,arXiv,2402.01235v1,exact title,2024,QSpeckleFilter: a Quantum Machine Learning approach for SAR speckle filtering,
+R0626,B,arXiv,2401.15871v1,exact title,2024,Enhancing the expressivity of quantum neural networks with residual connections,
+R0632,B,arXiv,2401.12132v1,fuzzy title (98),2024,Evaluation of QCNN-LSTM for Disability Forecasting in Multiple Sclerosis Using Sequential Multisequence MRI,
+R0727,B,arXiv,2401.01588v2,exact title,2024,Quantum Bayes Classifiers and Their Application in Image Classification,
+R1219,B,arXiv,2312.15808v2,exact title,2023,Quantum-Assisted Online Task Offloading and Resource Allocation in MEC-Enabled Satellite-Aerial-Terrestrial Integrated Networks,
+R0804,B,arXiv,2312.15276v1,exact title,2023,VIOLET: Visual Analytics for Explainable Quantum Neural Networks,
+R0757,B,arXiv,2312.14448v1,DOI,2023,Quantum-Assisted Joint Caching and Power Allocation for Integrated Satellite-Terrestrial Networks,10.1109/tnse.2024.3435444
+R0698,B,arXiv,2312.13497v2,DOI,2023,An occupation number quantum subspace expansion approach to compute the single-particle Green function: an opportunity for noise filtering,10.1103/physreva.110.032624
+R0575,B,arXiv,2312.07932v2,exact title,2023,A Novel Image Classification Framework Based on Variational Quantum Algorithms,
+R1951,B,arXiv,2312.07821v1,DOI,2023,Radio Signal Classification by Adversarially Robust Quantum Machine Learning,10.1155/que2/2148816
+R0555,B,arXiv,2311.15966v1,DOI,2023,Towards Transfer Learning for Large-Scale Image Classification Using Annealing-based Quantum Boltzmann Machines,10.1109/qce57702.2023.10182
+R0714,B,arXiv,2311.12912v4,DOI,2023,Q-Seg: Quantum Annealing-Based Unsupervised Image Segmentation,10.1109/mcg.2024.3455012
+R0652,B,arXiv,2311.02402v2,DOI,2023,Hybrid quantum image classification and federated learning for hepatic steatosis diagnosis,10.3390/diagnostics14050558
+R0486,B,arXiv,2311.01028v1,DOI,2023,Nonnegative/Binary Matrix Factorization for Image Classification using Quantum Annealing,10.1038/s41598-023-43729-z
+R0464,B,arXiv,2310.02748v1,DOI,2023,Hybrid Quantum Machine Learning Assisted Classification of COVID-19 from Computed Tomography Scans,10.1109/qce57702.2023.00048
+R0418,B,arXiv,2310.02323v1,DOI,2023,Approximately Equivariant Quantum Neural Network for $p4m$ Group Symmetries in Images,10.1109/qce57702.2023.00033
+R0867,B,arXiv,2309.06377v1,exact title,2023,Adversarial attacks on hybrid classical-quantum Deep Learning models for Histopathological Cancer Detection,
+R0666,B,arXiv,2308.16005v1,exact title,2023,Hybrid Quantum Neural Network Structures for Image Multi-classification,
+R1290,B,arXiv,2308.14930v2,DOI,2023,Application of Quantum Pre-Processing Filter for Binary Image Classification with Small Samples,10.47852/bonviewjdsis42024229
+R0634,B,arXiv,2308.09453v2,exact title,2023,Exploiting the Quantum Advantage for Satellite Image Processing: Review and Assessment,
+R0395,B,arXiv,2308.00029v1,DOI,2023,A Hybrid Classical Quantum Computing Approach to the Satellite Mission Planning Problem,10.1109/qce57702.2023.00079
+R0433,B,arXiv,2307.07281v1,exact title,2023,Cloud Detection in Multispectral Satellite Images Using Support Vector Machines With Quantum Kernels,
+R0737,B,arXiv,2306.15415v1,exact title,2023,Quantum Fourier Networks for Solving Parametric PDEs,
+R0556,B,arXiv,2306.11974v3,DOI,2023,Universal adversarial perturbations for multiple classification tasks with quantum classifiers,10.1088/2632-2153/acffa3
+R0788,B,arXiv,2305.17954v2,exact title,2023,Synthetic Aperture Radar Image Segmentation with Quantum Annealing,
+R0493,B,arXiv,2305.05603v1,exact title,2023,Pooling techniques in hybrid quantum-classical convolutional neural networks,
+R0754,B,arXiv,2304.09224v2,DOI,2023,Quantum machine learning for image classification,10.1088/2632-2153/ad2aef
+R0572,B,arXiv,2303.11705v1,exact title,2023,A Single-Step Multiclass SVM based on Quantum Annealing for Remote Sensing Data Classification,
+R0469,B,arXiv,2303.03707v1,exact title,2023,Hybrid quantum-classical convolutional neural network for phytoplankton classification,
+R0442,B,arXiv,2302.08270v1,exact title,2023,Detecting Clouds in Multispectral Satellite Images Using Quantum-Kernel Support Vector Machines,
+R0477,B,arXiv,2301.12505v2,exact title,2023,Implementing a Hybrid Quantum-Classical Neural Network by Utilizing a Variational Quantum Circuit for Detection of Dementia,
+R0554,B,arXiv,2301.09106v2,DOI,2023,The state of quantum computing applications in health and medicine,10.1017/qut.2023.4
+R0533,B,arXiv,2301.07528v1,exact title,2023,Quantum-inspired tensor network for Earth science,
+R0547,B,arXiv,2301.02601v2,DOI,2023,SEQUENT: Towards Traceable Quantum Machine Learning using Sequential Quantum Enhanced Training,10.5220/0011772400003393
+R0445,B,arXiv,2301.01860v1,DOI,2023,Dynamical mean-field theory for the Hubbard-Holstein model on a quantum device,10.1103/physrevb.107.165155

@@ -1,0 +1,8 @@
+Second-reviewer screening, round 2 (computed 2026-12-03)
+Sample: blind stratified random 10%, 203 records not used in round 1; 202 with a decision (1 strand A row left blank)
+Overall: agreement 87.6%, Cohen's kappa 0.753 (n=202)
+Strand A: agreement 89.5%, kappa 0.78 (n=38)
+Strand B: agreement 87.2%, kappa 0.743 (n=164)
+Disagreements: 25, all resolved by discussion (Round2_Disagreements.xlsx): 15 kept Reviewer 1's decision, 10 Reviewer 2's; Reviewer 2 confirmed all final decisions on 3 Dec 2026.
+R0021 (blank in Reviewer 2 file, code X1) filled as Exclude; kappa is reported on the 202 records decided blind; R0021 was completed afterwards and is not counted.
+Round 1 (kappa -0.02) is reported as a calibration round.

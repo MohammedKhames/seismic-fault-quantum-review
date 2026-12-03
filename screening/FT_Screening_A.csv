@@ -1,0 +1,116 @@
+record_id,title,ft_decision,ft_code,ft_reason,note,pages
+R0003,"A Multi-Task Learning Method for Relative Geologic Time, Horizons, and Faults With Prior Information and Transformer",include,,,"quantitative metrics (SSIM, HEERV) for RGT; fault results visual",21
+R0011,"Application of a Pre-Trained CNN Model for Fault Interpretation in the Structurally Complex Browse Basin, Australia",exclude,FT3,no quantitative evaluation against reference labels (visual results only),,17
+R0012,Artificial Intelligence Minor Fault Identification Technology and Its Application in BD1 Area,exclude,FT3,no quantitative evaluation against reference labels (visual results only),,8
+R0015,Automatic identification of seismic faults via integrating Residual Network-50 residual blocks and convolutional block a,include,,,,17
+R0016,CNN Based Automatic Fault Detection in 3D Seismic Images,exclude,FT5,"duplicate: same authors, title and content as the journal version R0017",,6
+R0017,CNN based Automatic Fault Detection in 3D Seismic Images,include,,,,6
+R0025,Fault Detection via 2.5D Transformer U-Net with Seismic Data Pre-Processing,exclude,FT3,no quantitative evaluation against reference labels (visual results only),,21
+R0026,Fault Identification of U-Net Based on Enhanced Feature Fusion and Attention Mechanism,include,,,,18
+R0031,Fault surface tracing automation using computer vision algorithms,exclude,FT1,full text not in English (English abstract only),,2
+R0032,Fault-Seg-Net: A method for seismic fault segmentation based on multi-scale feature fusion with imbalanced classificatio,include,,,,11
+R0033,Fault2SeisGAN: A method for the expansion of fault datasets based on generative adversarial networks,exclude,FT3,no quantitative evaluation against reference labels (visual results only),,10
+R0038,Generating Paired Seismic Training Data with Cycle-Consistent Adversarial Networks,include,,,"quantitative evaluation of generated data (SSIM, MSE)",13
+R0050,Performance Analysis of SegFormer for Fault Prediction,include,,,,14
+R0056,Seismic Fault Identification Based on Multi-Scale Dense Convolution and Improved Long Short-Term Memory Network,include,,,,13
+R0063,Transformer Model for Fault Detection from Brazilian Pre-salt Seismic Data,include,,,,16
+R0064,Transformer assisted dual U-net for seismic fault detection,include,,,,12
+R0065,Understanding the Effect of Different Prior Knowledge on CNN Fault Interpreter,include,,,,12
+R0069,3D seismic Fault Detection via Contrastive-Reconstruction Representation Learning,include,,,,17
+R0070,3D-Xception-UNet: An Improved Lightweight U-Net Variant for 3D Seismic Fault Segmentation,include,,,,7
+R0071,A Comparative Study of Vision Transformer and Convolutional Neural Network Models in Geological Fault Detection,include,,,,13
+R0073,A method for intelligent identification of faults in seismic using an attention-based ES-UNet network with model re-trai,include,,,,16
+R0074,A method for seismic fault identification based on self-training with high-stability pseudo-labels,include,,,,12
+R0079,Application of Artificial Intelligence Fracture Detection in Hechuan Area,exclude,FT3,no quantitative evaluation against reference labels (visual results only),,9
+R0095,Data augmentation for 3D seismic fault interpretation using deep learning,include,,,,16
+R0104,Fault Delineation On Syntetic Seismic 3D Data Using Artificial Intelligence,include,,,,11
+R0105,Fault Detection From a Large Perspective With Transformers,include,,,,16
+R0111,Fault-Seg-LNet: A method for seismic fault identification based on lightweight and dynamic scalable network,include,,,,13
+R0114,Fault3DNnet: A lightweight 3D seismic fault detection network with bidirectional decoding,include,,,,14
+R0115,FaultSSL: Seismic fault detection via semisupervised learning,include,,,,13
+R0119,High-Resolution Detection of Earth Structural Heterogeneities from Seismic Amplitudes using Convolutional Neural Network,include,,,faults and fractures,10
+R0121,Improving Seismic Fault Recognition with Self-Supervised Pre-Training: A Study of 3D Transformer-Based with Multi-Scale ,include,,,,10
+R0122,Improving fault resolution from multiple angle stacks by latent feature analysis with deep learning,exclude,FT3,no quantitative evaluation against reference labels (visual results only),,5
+R0129,MultiURNet for 3D seismic fault attributes fusion detection combined with PCA,include,,,,21
+R0133,ResACEUnet: An Improved Transformer Unet Model for 3D Seismic Fault Detection,include,,,,19
+R0134,Research and Application of Intelligent Fault Detection Method Based on Multi-scale Fusion and Enhancement,exclude,FT3,no quantitative evaluation against reference labels (visual results only),,12
+R0139,Seismic Fault SAM: Adapting SAM with Lightweight Modules and 2.5D Strategy for Fault Detection,include,,,,7
+R0149,The Fault Detection Method of the Seismic Image Based on Semantic Segmentation,include,,,,12
+R0153,"Unravel Complex Strike-Slip System in Frontier Collision Margin of Banggai-Sula Basin, Eastern Indonesia: A Machine-Lear",exclude,FT3,no quantitative evaluation against reference labels (visual results only),,4
+R0160,"3D U-Net assisted fault probability prediction from seismic volume in Dibrugarh oil field, upper Assam shelf, NE India",include,,,,16
+R0161,3D fault detection method using TransVNet,include,,,,10
+R0164,"A Large-scale Benchmark on Geological Fault Delineation Models: Domain Shift, Training Dynamics, Generalizability, Evalu",include,,,,25
+R0171,A pretraining and fine-tuning framework for 3D fault detection based on global-local feature learning,include,,,,19
+R0173,AG-Net3D: Embedding Attention Gate Into U-Net for 3D Seismic Data Fault Detection,include,,,,9
+R0176,Advancing 3D Seismic Fault Identification with SwiftSeis-AWNet: A Lightweight Architecture Featuring Attention-Weighted ,include,,,,31
+R0179,An end-to-end fault interpretation method driven by visual foundation model with domain adaptation fine-tuning,include,,,,26
+R0180,An intelligent three-dimensional fault detection method based on multitask learning and multi-scale feature fusion,include,,,,17
+R0184,AttentionFaultFormer: An attention-enhanced 3D CNN & transformer model for seismic fault detection,include,,,,15
+R0185,Automated fault network extraction in complex tectonic regimes: A hybrid machine learning and structural attributes appr,include,,,,20
+R0186,Automating fault detection in seismic data: integrating image processing with deep learning,include,,,,12
+R0189,Buried-hill seismic fault identification based on an anisotropic feature-enhanced transfer learning method,include,,,,20
+R0191,Characterization of fault-karst reservoirs based on deep learning and attribute fusion,exclude,FT2,not deep-learning fault interpretation in seismic data,"target is fracture dissolution / karst, not faults",15
+R0193,ConSeisDiff: A conditional diffusion approach to mitigate synthetic-real disparities in seismic fault detection,include,,,,10
+R0195,De-risking overburden and caprocks for CO2 storage using machine-learning seismic fault attributes,include,,,,15
+R0208,Fault Identification of Seismic Data Based on SEU-Net Approach,include,,,,15
+R0209,Fault Recognition Method and Application Based on Generative Adversarial Network,exclude,FT3,no quantitative evaluation against reference labels (visual results only),,12
+R0211,Fault detection based on U-Net and GNN integration,include,,,,14
+R0216,FaultVitNet: A Vision Transformer Assisted Network for 3D Fault Segmentation,include,,,,32
+R0224,Innovative Application of High-Precision Seismic Interpretation Technology in Coalbed Methane Exploration,exclude,FT2,not deep-learning fault interpretation in seismic data,AI attribute fusion not described as a deep network; paper is mainly seismic processing,21
+R0227,Integrating multiple seismic attributes for fault detection using a new hybrid machine learning,exclude,FT2,not deep-learning fault interpretation in seismic data,"shallow MLP + SVM on attributes, not deep learning",11
+R0228,Interactive Identification of Seismic Faults with the Segment Anything Model,include,,,,11
+R0229,LightGEUnet: A Lightweight U-Net for 3D Seismic Fault Detection,include,,,,19
+R0231,MS-Unet: A Multi-Scale Feature Fusion U-Net for 3D Seismic Fault Detection,include,,,,16
+R0244,STA-Fault3D: A Lightweight 3D Seismic Fault Detection Network Based on Spatial–Temporal Asymmetric Convolution Set,include,,,,21
+R0252,Seismic fault identification of deep fault-karst carbonate reservoir using transfer learning,exclude,FT3,no quantitative evaluation against reference labels (visual results only),,13
+R0253,Seismicity-constrained fault detection and characterization with a multitask machine learning model,include,,,,25
+R0259,Synthetic Training Data Optimization for Enhanced Fault Detection in Seismic Images,exclude,FT3,no quantitative evaluation against reference labels (visual results only),,20
+R0260,Synthetic seismic data generation with pix2pix for enhanced fault detection model training,include,,,"quantitative evaluation of generated data (FID, MSE)",19
+R0266,TopSUMseg: A Topology-Aware Swin Transformer-Mamba Framework for 3D Seismic Fault Image Segmentation,include,,,,9
+R0270,3-D Seismic fault identification using dual-decoder network with multi-feature fusion,include,,,,32
+R0271,3D CSFM: Cross-domain adaptation of visual foundation models for 3D seismic fault segmentation,include,,,,21
+R0272,3D seismic fault detection via volume-level contrastive pre-training,include,,,,19
+R0274,A Fault Network Synthesis Optimization Model for Automatic Generation of Seismic Fault Datasets With Diverse Geological ,include,,,,20
+R0277,A Seismic Foundation Model for Dense Feature Extraction,include,,,,21
+R0278,A dual geological constraint deep learning method for fault identification using ResU-Net,include,,,,13
+R0279,A gradient-prior-guided background feature modulation attention U-shaped network for seismic fault detection,include,,,,17
+R0285,An AI-assisted conditioning and geological interpretation workflow for usage in implicit geological modeling,exclude,FT3,no quantitative evaluation against reference labels (visual results only),,18
+R0294,"Automated seismic fault mapping using convolutional neural networks for the Berenice Field, Western Desert, Egypt",include,,,,14
+R0297,CFN: A Coarse-to-Fine 3D FaultSeg Network with directional modeling,include,,,,15
+R0299,Coal seam fault identification based on improved U-Net,include,,,,13
+R0300,Collaborative characterization of sub-salt carbonate fractures using LightGEUnet and seismic frequency division: A case ,include,,,fractures and small-scale faults,18
+R0301,Comparison of Seismic Attribute Techniques for Fault Detection with Machine Learning Workflows: A Case Study from the Si,exclude,FT3,no quantitative evaluation against reference labels (visual results only),,10
+R0302,Computational efficiency of deep learning-based seismic fault interpretation considering context window and input resolu,include,,,,17
+R0303,Consensus-gated Multi-Agent Neural Architecture Search for Seismic Fault Segmentation,include,,,,6
+R0307,DISTANCE TRANSFORM LOSS: Boundary-aware segmentation of seismic data,exclude,FT2,not deep-learning fault interpretation in seismic data,experiments on facies segmentation only,15
+R0309,Deep learning for three-dimensional seismic fault prediction using convolutional neural networks,include,,,,21
+R0311,Detailed 3D characterization of fault geometric attributes: Insights from deep learning-based fault imaging in seismic d,exclude,FT3,no quantitative evaluation against reference labels (visual results only),,19
+R0315,"Effects of seismic filters on pretrained CNN models for fault detection: application to the Delft 3D seismic volume, the",exclude,FT3,no quantitative evaluation against reference labels (visual results only),,16
+R0317,Enhancing seismic fault segmentation for geological and engineering applications using the Boundary Deformable Convoluti,include,,,,14
+R0320,Fault detection in seismic data using a true 3D global attention convolutional network with self-supervised denoising pr,include,,,,34
+R0322,Fault identification and enhancement using residual U-Net: Application to field seismic data,include,,,,17
+R0323,Fault identification method based on WT-U-Net network and seismic images; [基于 WT-U-Net 网络与地震图像的断层识别方法],exclude,FT1,full text not in English (English abstract only),,12
+R0324,Fault intelligent identification of seismic data using two-stage method based on coherent attribute,include,,,,19
+R0325,Fault prediction method for coalfields based on an SVD–ResCBAM–U-Net framework,include,,,,17
+R0328,Fault-SAM: An interactive cross-domain foundation model for 3D seismic fault segmentation,include,,,,18
+R0329,Fault-conditioned Seismic Image Generation using Denoising Diffusion Probabilistic Modeling and Neural Style Transfer,include,,,,29
+R0330,FaultEdgeFormer: an edge enhanced transformer model for 3D seismic fault detection,include,,,,28
+R0331,FaultUKAN: A Kolmogorov–Arnold network-enhanced U-Net for seismic fault detection,include,,,,17
+R0334,GenSeg-Seismic: A task-guided generation-segmentation framework for 3D seismic fault detection,include,,,,17
+R0335,Generation of random geological models using multi-randomization for machine learning,exclude,FT3,no quantitative evaluation against reference labels (visual results only),,25
+R0337,GeoSSL: A geology-aware self-supervised framework for fault detection in 3D seismic data,include,,,,31
+R0338,Geological fault identification via multi-knowledge causally embedding graph representation applied in underground gas s,include,,,,19
+R0343,"Improving seismic fault detection through fault-balanced patch extraction and deep learning networks (UNet, Efficient-UN",include,,,,50
+R0346,Intelligent fault detection in seismic data using U-shaped residual network-temporal-spatial attention mechanism with fo,include,,,,24
+R0349,Low-grade fault detection via vision transformer and U-net fusion model,include,,,,16
+R0351,MSDA-UNet: A lightweight multi-scale deformable attention network for seismic fault interpretation,include,,,,12
+R0356,Multi-dimensional kernel two-stage deep-learning high-precision seismic fault recognition method,include,,,,26
+R0359,OFC,not retrieved,,"downloaded file is the journal cover page, not the article",,2
+R0368,Research on Identification Method of Gypsum Salt Layer and Subsalt Faults Based on Transformer Enhanced U-Net++ Network,include,,,,23
+R0372,Seismic Overthrust Fault Detection via Weakly Supervised Active Learning,include,,,,23
+R0375,Seismic lithofacies classification and fault detection using self-organizing maps and convolutional neural networks in t,include,,,,21
+R0376,Seismic-scale fault characterization for geologic carbon storage using legacy data and machine learning,exclude,FT3,no quantitative evaluation against reference labels (visual results only),,16
+R0381,Structure-constrained UMamba3D for seismic fault segmentation and application in the Sichuan Basin,include,,,,16
+R0384,URAL: Uncertainty-driven Region-based Active Learning for data-efficient fault interpretation,include,,,,21
+R0386,Wavelet-convolutional neural network for fault prediction in coal mine seismic data,include,,,,36
+R0387,An attribute-guided 3D U-Net-based paradigm for joint fault and horizon prediction in seismic volume,include,,,,16

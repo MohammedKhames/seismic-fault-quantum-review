@@ -1,0 +1,91 @@
+record_id,architecture_family,dimension,contribution
+R0003,CNN-Transformer hybrid,2D,new architecture (multi-task fault + RGT)
+R0015,U-Net variant (attention/residual),2D?,new architecture
+R0017,plain CNN,3D,new architecture
+R0026,U-Net variant (attention/residual),3D,new architecture
+R0032,U-Net variant (attention/residual),2.5D,new architecture
+R0038,GAN / diffusion,2D,training-data generation
+R0050,Transformer,2D,comparison of models
+R0056,CNN + recurrent (BiLSTM),2D,new architecture
+R0063,CNN-Transformer hybrid,2D,comparison of models
+R0064,CNN-Transformer hybrid,2D,new architecture
+R0065,CNN (DeepLabV3),2D,training strategy (transfer learning)
+R0069,CNN-Transformer hybrid,3D,training strategy (self-supervised)
+R0070,U-Net variant (attention/residual),3D,new architecture
+R0071,several (CNN vs Transformer),2D,comparison of models
+R0073,U-Net variant (attention/residual),3D,new architecture
+R0074,U-Net variant (attention/residual),2D,training strategy (semi-supervised)
+R0095,U-Net (plain),2D,training strategy (data augmentation)
+R0104,U-Net (plain),3D,field application
+R0105,Transformer,3D?,new architecture
+R0111,lightweight CNN,2D,new architecture
+R0114,U-Net variant (lightweight),3D,new architecture
+R0115,CNN (HRNet),3D,training strategy (semi-supervised)
+R0119,CNN with attention,2D,new architecture
+R0121,Transformer,3D,training strategy (self-supervised)
+R0129,U-Net variant (attention/residual),3D,new architecture (attribute fusion)
+R0133,CNN-Transformer hybrid,3D,new architecture
+R0139,foundation model (SAM),2.5D,training strategy (foundation-model adaptation)
+R0149,U-Net variant (attention/residual),2D,new architecture
+R0160,U-Net (plain),3D,field application
+R0161,CNN-Transformer hybrid,3D,new architecture
+R0164,several (benchmark),2D/3D,comparison of models (benchmark)
+R0171,CNN-Transformer hybrid,3D,training strategy (self-supervised)
+R0173,U-Net variant (attention/residual),3D,new architecture
+R0176,U-Net variant (lightweight),3D,new architecture
+R0179,foundation model (detection backbone),2D,training strategy (foundation-model adaptation)
+R0180,CNN multitask,3D,new architecture
+R0184,CNN-Transformer hybrid,3D,new architecture
+R0185,U-Net (plain),3D,field application
+R0186,plain CNN,2D?,field application
+R0189,plain CNN,3D?,training strategy (transfer learning)
+R0193,GAN / diffusion,2D,training-data generation
+R0195,U-Net variant (lightweight),3D,field application
+R0208,U-Net variant (attention/residual),2D?,new architecture
+R0211,graph neural network + U-Net,2D,new architecture
+R0216,CNN-Transformer hybrid,3D,new architecture
+R0228,foundation model (SAM),2D,training strategy (foundation-model adaptation)
+R0229,U-Net variant (lightweight),3D,new architecture
+R0231,U-Net variant (attention/residual),3D,new architecture
+R0244,lightweight CNN,3D,new architecture
+R0253,CNN multitask,2D?,new architecture (seismic image + seismicity)
+R0260,GAN / diffusion,2D,training-data generation
+R0266,Transformer-Mamba hybrid,3D,new architecture
+R0270,U-Net variant (multitask),3D,new architecture
+R0271,foundation model,3D,training strategy (foundation-model adaptation)
+R0272,CNN-Transformer hybrid,3D,training strategy (self-supervised)
+R0274,procedural synthesis (no network),3D,training-data generation
+R0277,foundation model,2D+3D,training strategy (foundation model)
+R0278,U-Net variant (attention/residual),3D?,field application
+R0279,U-Net variant (attention/residual),2D?,new architecture
+R0294,plain CNN,3D,field application
+R0297,U-Net variant (attention/residual),3D,new architecture
+R0299,U-Net variant (attention/residual),2D?,new architecture
+R0300,U-Net variant (lightweight),3D,field application
+R0302,U-Net (plain),2D?,training strategy (input design / efficiency)
+R0303,searched CNN (NAS),2D,training strategy (architecture search)
+R0309,plain CNN,3D,field application
+R0317,CNN (deformable convolution),2D,new architecture
+R0320,CNN with global attention,3D,new architecture
+R0322,U-Net variant (attention/residual),2D,new architecture
+R0324,U-Net (plain),2D?,training strategy (attribute-guided two-stage)
+R0325,U-Net variant (attention/residual),2D?,new architecture
+R0328,foundation model (SAM),3D,training strategy (foundation-model adaptation)
+R0329,GAN / diffusion,2D,training-data generation
+R0330,Transformer,3D,new architecture
+R0331,U-Net + Kolmogorov-Arnold,2D,new architecture
+R0334,GAN / diffusion,3D,training-data generation
+R0337,CNN-Transformer hybrid,3D,training strategy (self-supervised)
+R0338,graph neural network,3D?,new architecture
+R0343,several (U-Net variants),2D,comparison of models
+R0346,U-Net variant (attention/residual),2D?,new architecture
+R0349,CNN-Transformer hybrid,2D?,new architecture
+R0351,U-Net variant (attention/residual),2D?,new architecture
+R0356,plain CNN,2D+3D,new architecture
+R0368,CNN-Transformer hybrid,2D,new architecture
+R0372,U-Net variant (attention/residual),2D,training strategy (weak supervision / active learning)
+R0375,U-Net (plain),3D,field application
+R0381,Mamba + U-Net,3D,new architecture
+R0384,U-Net variant (attention/residual),2D,training strategy (active learning)
+R0386,CNN (wavelet),2D,new architecture
+R0387,U-Net (plain),3D,field application

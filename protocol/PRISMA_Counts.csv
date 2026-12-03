@@ -1,0 +1,18 @@
+stage,strand_A,strand_B,total,note
+Records identified: Scopus,304,1173,1477,
+Records identified: OpenAlex,201,815,1016,
+Records identified: arXiv,51,270,321,
+Records identified: all,556,2258,2814,
+Duplicates removed,,,778,"DOI 687, exact title 87, near-identical title 4; 5 records were in both strands"
+Records after deduplication,388,1645,2036,"total = 388 strand A only + 1645 strand B only + 3 found by both; peer-reviewed 1822, preprints and repository copies 214; 44 without abstract"
+Records screened (title and abstract),391,1645,2036,strand A column includes the 3 records found by both strands
+Records excluded at title and abstract,164,900,1064,"A: X1 121, X2 19, X3 18, X4 6; B: XB1 218, XB2 75, XB3 241, XB4 89, XB5 74, X3 158, X4 45 (B includes 56 records moved from the mapped set by the re-check, amendment 7)"
+Reports sought for retrieval,227,745,972,"include 815 + unclear 157; peer-reviewed 895, preprints and repository copies 77"
+Strand B records mapped from abstract only (amendment 5),,379,379,medical image classification; not sought for full text; 435 before the re-check (amendment 7) moved 56 to exclusion
+Reports sought for full text after amendment 5,227,366,593,
+Full texts retrieved automatically (open access; three passes),28,123,151,"OpenAlex OA locations and title search, arXiv, Semantic Scholar, Europe PMC; 442 left for manual download via Google Scholar and EKB (Full_Texts_To_Download.xlsx)"
+"Full texts downloaded manually by the first author (EKB, Google Scholar)",87,101,188,"sorted by sort_inbox.py; 8 conference chapters extracted from full proceedings volumes; total retrieved 339 (A 115, B 224)"
+Reports not retrieved,113,143,256,"A includes R0359 (file was the journal cover only); B includes R1217 (empty PDF); mostly EAGE, SEG and SPE conference papers and IEEE papers outside the EKB subscription"
+Reports assessed for eligibility,114,223,337,
+Reports excluded (with reasons),24,39,63,"A: no quantitative evaluation 17, not DL fault interpretation 4, not in English 2, duplicate 1. B: no quantitative evaluation 10 (one found during extraction: R1408 reports illustrative numbers), no quantum model 8, not image data 7, review or perspective 5, no learned model 4, generic benchmark only 3, extended abstract 2 (9 found by the re-check, amendment 7; R1814, SVHN digits only, found in the second-reviewer extraction check)"
+Studies included,90,184,274,B includes 23 preprints or repository reports (reported separately); plus 379 strand B records mapped from abstracts

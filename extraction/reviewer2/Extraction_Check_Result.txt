@@ -1,0 +1,28 @@
+Second-reviewer check of data extraction (computed 3 Dec 2026)
+Blind random sample of included studies: 18 strand A, 35 strand B (4 of the original 39 were excluded by the re-check, amendment 7).
+Agreement (proportion) and Cohen's kappa per criterion, Reviewer 1 first-pass coding vs Reviewer 2:
+  Architecture family: agreement 0.78, kappa 0.62
+  Input dimension: agreement 0.78, kappa 0.55
+  C1 Baselines trained under the same protocol (stated): agreement 0.67, kappa 0.4
+  C2 Training repeated (seeds/trials/folds) with variability reported: agreement 0.89, kappa 0.61
+  C3 Statistical test or confidence interval on the difference: agreement 0.94, kappa 0.0
+  C4 Field data with expert/manual labels used for evaluation: agreement 0.72, kappa 0.44
+  C5 Metrics on a survey not used for training: agreement 0.56, kappa 0.16
+  C6 Public benchmark (FaultSeg3D, Thebe, F3, Kerry): agreement 0.78, kappa 0.22
+  C7 Authors release their own code: agreement 0.94, kappa 0.85
+  C8 Ablation of the proposed component: agreement 0.78, kappa 0.56
+  C9 Computational cost reported: agreement 0.83, kappa 0.62
+  Domain: agreement 0.97, kappa 0.95
+  Task: agreement 0.89, kappa 0.74
+  Q1 Run on a real quantum processor/annealer: agreement 0.89, kappa 0.61
+  Q2 Noise studied (noise model, shots, robustness): agreement 0.63, kappa 0.25
+  Q3 Gradient method stated: agreement 0.69, kappa 0.29
+  Q4 Classical control with matched parameters: agreement 0.80, kappa 0.44
+  Q5 Training repeated or k-fold cross-validation: agreement 0.74, kappa 0.49
+  Q6 Statistical test or confidence interval: agreement 0.89, kappa 0.64
+  Q7 Named public dataset: agreement 0.77, kappa 0.52
+  Q8 Authors release their own code: agreement 0.91, kappa 0.75
+106 disagreements, all resolved by discussion (Extraction_Disagreements.xlsx): 79 kept Reviewer 2's answer, 26 Reviewer 1's, 1 neither (R1814: SVHN digits only, to be excluded at full text, XB3).
+Reviewer 2 confirmed all final decisions on 3 Dec 2026 (R2026 Q7: earlier 'no' was a mix-up, confirmed yes in chat).
+Kappa for C3 is 0 with 94% agreement because almost all studies are 'no' (prevalence effect).
+Verification of the re-check (3 Dec 2026): Reviewer 2 checked 10 values changed by the re-check (4 strand A, 6 strand B) against the full texts and agreed with all 10 (Recheck_Verification_Sample.xlsx).
