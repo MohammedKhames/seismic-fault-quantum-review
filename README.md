@@ -3,6 +3,8 @@
 Data, decisions and scripts for the systematic review by M. K. Atwa, S. S. Azab and H. A. Hafny
 (Faculty of Graduate Studies for Statistical Research, Cairo University). Reported following PRISMA 2020.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24769424.svg)](https://doi.org/10.5281/zenodo.24769424)
+
 ## Contents
 | Folder | What is in it |
 |---|---|
@@ -24,4 +26,4 @@ Full texts and abstracts are not redistributed (copyright and database licence t
 Data and documents: CC BY 4.0. Code: MIT. See `LICENSE`.
 
 ## Citation
-Please cite the article (details to be added) and this archive (Zenodo DOI to be added).
+Please cite the article (details to be added) and this archive: doi:10.5281/zenodo.24769424
